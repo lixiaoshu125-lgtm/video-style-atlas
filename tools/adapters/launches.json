@@ -1,0 +1,570 @@
+{
+ "source": "launches",
+ "styles": [
+  {
+   "id": "launches-hf-heygen-stripe",
+   "name_cn": "真人口播加品牌合作片",
+   "name_en": "HeyGen x Stripe A-roll cut",
+   "look_cn": "真人主讲人在木条背景前口播，窗口从小放大；接品牌联名字卡、绿色光标、白色终端卡片和滚动动词，下方白字幕，约39秒。",
+   "uses": [
+    "产品发布",
+    "宣传广告",
+    "数字人口播"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "主讲人开场和收尾当全屏或圆角窗口，中段让位给字卡和界面演示",
+   "ad_tip_cn": "口播人先占满屏几秒，再缩成窗口让位给联名字卡和命令演示，最后回到人收尾，数字人片可直接套这个节奏。",
+   "doc": "hyperframes-launches/HF-heygen-stripe/HANDOFF-V7.md",
+   "files": [
+    "hyperframes-launches/HF-heygen-stripe/index.html",
+    "hyperframes-launches/HF-heygen-stripe/compositions/open-aroll.html",
+    "hyperframes-launches/HF-heygen-stripe/compositions/captions.html",
+    "hyperframes-launches/HF-heygen-stripe/STUDY-V12-vs-TAKE6.md"
+   ],
+   "preview": {
+    "type": "none",
+    "path": "",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/heygen-com/hyperframes-launches/tree/main/HF-heygen-stripe"
+  },
+  {
+   "id": "launches-claude-design-send-hyperframes-launch",
+   "name_cn": "方形纸感发布片",
+   "name_en": "Claude Design send-to-HyperFrames launch",
+   "look_cn": "1080方形、无声、约49秒；米色纸底配深色渐变场景，网格墙展示一堆会话，关键词用绿色强调，文字主导的发布片。",
+   "uses": [
+    "产品发布",
+    "社媒短片",
+    "宣传广告"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "方形画幅适合信息流；用一个强调色只点亮一个关键词，其余保持克制，再靠无声字幕完成叙事。",
+   "doc": "hyperframes-launches/claude-design-send-hyperframes-launch/README.md",
+   "files": [
+    "hyperframes-launches/claude-design-send-hyperframes-launch/index.html",
+    "hyperframes-launches/claude-design-send-hyperframes-launch/BRIEF.md",
+    "hyperframes-launches/claude-design-send-hyperframes-launch/STORYBOARD.md"
+   ],
+   "preview": {
+    "type": "image",
+    "path": "hyperframes-launches/claude-design-send-hyperframes-launch/snapshots/pub/contact-sheet.jpg",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/heygen-com/hyperframes-launches/tree/main/claude-design-send-hyperframes-launch"
+  },
+  {
+   "id": "launches-claude-paper-launch",
+   "name_cn": "奶油纸聊天界面片",
+   "name_en": "Claude Paper MCP launch",
+   "look_cn": "奶油色纸底、暖炭黑字、赭红色只点一处；Hanken无衬线加等宽字，画面是聊天窗口、任务清单、回答滚动，带配音和音乐。",
+   "uses": [
+    "产品发布",
+    "品牌片",
+    "宣传广告"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "把聊天窗口留出一角，主讲人半身放在右下角画中画",
+   "ad_tip_cn": "品牌色用一套四色规矩（纸、墨、灰、一点主色），整片只让主色出现在一个元素上，显得克制高级。",
+   "doc": "hyperframes-launches/claude-paper-launch/FRAME-claude.md",
+   "files": [
+    "hyperframes-launches/claude-paper-launch/index.html",
+    "hyperframes-launches/claude-paper-launch/FRAME-claude.md",
+    "hyperframes-launches/claude-paper-launch/compositions/chat-response.html",
+    "hyperframes-launches/claude-paper-launch/compositions/outro.html"
+   ],
+   "preview": {
+    "type": "none",
+    "path": "",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/heygen-com/hyperframes-launches/tree/main/claude-paper-launch"
+  },
+  {
+   "id": "launches-cloud-render-launch",
+   "name_cn": "暖纸聊天加云渲染片",
+   "name_en": "Cloud Render launch",
+   "look_cn": "整片在暖纸底上，一个持续增长的聊天窗口带像素小宠物，渲染进度条和薄荷到青色的渲染网格；无配音，靠屏上文字，约30秒。",
+   "uses": [
+    "产品发布",
+    "宣传广告",
+    "社媒短片"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "先演痛点（本机慢到1%）再接解法（交给云），前后对照式结构做广告很直白；全程只用屏上字，静音也看得懂。",
+   "doc": "hyperframes-launches/cloud-render-launch/STORYBOARD.md",
+   "files": [
+    "hyperframes-launches/cloud-render-launch/index.html",
+    "hyperframes-launches/cloud-render-launch/STORYBOARD.md",
+    "hyperframes-launches/cloud-render-launch/design-system/frame.md"
+   ],
+   "preview": {
+    "type": "none",
+    "path": "",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/heygen-com/hyperframes-launches/tree/main/cloud-render-launch"
+  },
+  {
+   "id": "launches-codex-five-hour-limit-replica",
+   "name_cn": "白底梗图复刻片",
+   "name_en": "Codex five-hour-limit replica",
+   "look_cn": "纯白底、4K 60帧一镜到底，约10秒；翻页牌式文字切换，粗黑体标题，替身举拳头举喇叭的人物抠像，玩梗幽默。",
+   "uses": [
+    "社媒短片",
+    "品牌片"
+   ],
+   "method": "代码渲染",
+   "pace": "快",
+   "can_avatar": true,
+   "avatar_how_cn": "人物抠像本身就是出镜人，可换成数字人半身抠像站在大字旁",
+   "ad_tip_cn": "一镜到底加翻牌换字的玩法适合蹭热点的短梗图广告；人物用生成视频抠成透明底再叠字。",
+   "doc": "hyperframes-launches/codex-five-hour-limit-replica/STORYBOARD.md",
+   "files": [
+    "hyperframes-launches/codex-five-hour-limit-replica/index.html",
+    "hyperframes-launches/codex-five-hour-limit-replica/STORYBOARD.md",
+    "hyperframes-launches/codex-five-hour-limit-replica/HANDOFF.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "hyperframes-launches/codex-five-hour-limit-replica/codex-five-hour-limit-replica.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/heygen-com/hyperframes-launches/tree/main/codex-five-hour-limit-replica"
+  },
+  {
+   "id": "launches-figma-launch",
+   "name_cn": "黑底绿光玻璃发布片",
+   "name_en": "Figma integration launch",
+   "look_cn": "黑色摄影背景，米白字，亮绿、青、粉三个强调色；磨砂玻璃卡片、等宽小标签，约49秒无配音的文字主导发布片，节奏快。",
+   "uses": [
+    "产品发布",
+    "宣传广告",
+    "社媒短片"
+   ],
+   "method": "代码渲染",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "先讲痛点再一句话给解法，最后快节奏蒙太奇收功能；玻璃卡片加亮绿字适合科技类品牌。",
+   "doc": "hyperframes-launches/figma-launch/STORYBOARD.md",
+   "files": [
+    "hyperframes-launches/figma-launch/index.html",
+    "hyperframes-launches/figma-launch/STORYBOARD.md",
+    "hyperframes-launches/figma-launch/HANDOFF.md"
+   ],
+   "preview": {
+    "type": "image",
+    "path": "hyperframes-launches/figma-launch/assets/poster.jpg",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/heygen-com/hyperframes-launches/tree/main/figma-launch"
+  },
+  {
+   "id": "launches-frame-md-launch-storyboard",
+   "name_cn": "镜头语言说明片",
+   "name_en": "frame.md launch",
+   "look_cn": "约60秒完整成片，带真人口播抠像片段；用大字、留白和镜头推拉讲从网页思维转向电影镜头思维，反对卡片和面板。",
+   "uses": [
+    "产品发布",
+    "知识解说",
+    "数字人口播"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "口播人物抠像叠在大字场景里，字在人物后面或旁边",
+   "ad_tip_cn": "让大字和留白当主角，避免堆卡片面板；口播人物抠成透明底再叠进字场景，是现成的数字人排版做法。",
+   "doc": "hyperframes-launches/frame-md-launch-storyboard/HANDOFF.md",
+   "files": [
+    "hyperframes-launches/frame-md-launch-storyboard/index.html",
+    "hyperframes-launches/frame-md-launch-storyboard/HANDOFF.md",
+    "hyperframes-launches/frame-md-launch-storyboard/DESIGN (1).md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "hyperframes-launches/frame-md-launch-storyboard/frame-md-launch-render.mp4",
+    "start": 5
+   },
+   "upstream_url": "https://github.com/heygen-com/hyperframes-launches/tree/main/frame-md-launch-storyboard"
+  },
+  {
+   "id": "launches-heygen-apple-motion",
+   "name_cn": "苹果式界面小动效",
+   "name_en": "HeyGen Apple-style UI motion",
+   "look_cn": "四支方形短片（10到13秒）：登录卡、数字滚动、导航点击、弹性聊天；全用一套缓动曲线，不回弹，质感像苹果发布会。",
+   "uses": [
+    "产品发布",
+    "社媒短片",
+    "片头片尾"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "整条片只用一组缓动曲线，入场和出场互为镜像，就算每个镜头没细调也显得同源；适合做功能小片。",
+   "doc": "hyperframes-launches/heygen-apple-motion/README.md",
+   "files": [
+    "hyperframes-launches/heygen-apple-motion/README.md",
+    "hyperframes-launches/heygen-apple-motion/hero/index.html",
+    "hyperframes-launches/heygen-apple-motion/01-ui-sting/index.html",
+    "hyperframes-launches/heygen-apple-motion/02-bouncy-ui/index.html"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "hyperframes-launches/heygen-apple-motion/hero/assets/clips/c01.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/heygen-com/hyperframes-launches/tree/main/heygen-apple-motion"
+  },
+  {
+   "id": "launches-hyperframes-launch",
+   "name_cn": "多世界发布大片",
+   "name_en": "HyperFrames launch film",
+   "look_cn": "约50秒，17个子场景拼成，每一幕换字体和配色世界，亮暖为主；含着色器、三维、实拍合成、字幕，配沉稳男声。",
+   "uses": [
+    "产品发布",
+    "品牌片",
+    "宣传广告"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "配音类片可在某一幕放主讲人半身，其余幕用字和界面",
+   "ad_tip_cn": "每一幕换一种审美世界和字体，保持节奏不闷；配一个平稳沉着的旁白，句间留静音。",
+   "doc": "hyperframes-launches/hyperframes-launch/README.md",
+   "files": [
+    "hyperframes-launches/hyperframes-launch/index.html",
+    "hyperframes-launches/hyperframes-launch/STORYBOARD.md",
+    "hyperframes-launches/hyperframes-launch/SCRIPT.md",
+    "hyperframes-launches/hyperframes-launch/README.md"
+   ],
+   "preview": {
+    "type": "gif",
+    "path": "hyperframes-launches/hyperframes-launch/docs/preview.gif",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/heygen-com/hyperframes-launches/tree/main/hyperframes-launch"
+  },
+  {
+   "id": "launches-inspector-launch",
+   "name_cn": "网点底板发布片",
+   "name_en": "Inspector launch",
+   "look_cn": "一整张持续变化的绿青半调点阵当舞台，上面叠暖纸色卡片和字，每次切镜前0.1秒背景先变；精确、平静、可编辑的质感。",
+   "uses": [
+    "产品发布",
+    "品牌片",
+    "宣传广告"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "背景提前0.1秒变化来预告切镜，让转场有预感；全片共用一个活的背景，不拼散卡片。",
+   "doc": "hyperframes-launches/inspector-launch/DESIGN.md",
+   "files": [
+    "hyperframes-launches/inspector-launch/index.html",
+    "hyperframes-launches/inspector-launch/DESIGN.md",
+    "hyperframes-launches/inspector-launch/STORYBOARD.md"
+   ],
+   "preview": {
+    "type": "image",
+    "path": "hyperframes-launches/inspector-launch/snapshots/frame-01-at-27.8s.png",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/heygen-com/hyperframes-launches/tree/main/inspector-launch"
+  },
+  {
+   "id": "launches-k3-promo",
+   "name_cn": "黑底终端字复刻片",
+   "name_en": "K3 promo replica",
+   "look_cn": "黑底浅灰字，大号标题带轻微红蓝色差，刻度尺条和加号标记做装饰，节点场里打字；约17秒，冷静的技术产品调性。",
+   "uses": [
+    "宣传广告",
+    "产品发布",
+    "片头片尾"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "用极细的标尺、加号、十字这类小装饰点缀纯黑底，文字加一点色差，做硬科技预告很出效果。",
+   "doc": "hyperframes-launches/k3-promo/index.html",
+   "files": [
+    "hyperframes-launches/k3-promo/index.html",
+    "hyperframes-launches/k3-promo/meta.json"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "hyperframes-launches/k3-promo/k3-promo.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/heygen-com/hyperframes-launches/tree/main/k3-promo"
+  },
+  {
+   "id": "launches-liquid-brand-refraction",
+   "name_cn": "液态棱镜品牌动标",
+   "name_en": "Liquid brand refraction sting",
+   "look_cn": "浅米底上一个三维棱镜折射环境，液体弹出后凝成品牌标志；WebGL加视频贴图，约8秒的品牌开场动标，质感通透。",
+   "uses": [
+    "片头片尾",
+    "品牌片",
+    "产品发布"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "给客户做一个八秒品牌片头：商标变成玻璃或液体质感再落定，可单独用作所有片子的统一开场。",
+   "doc": "hyperframes-launches/liquid-brand-refraction/shot-plan.json",
+   "files": [
+    "hyperframes-launches/liquid-brand-refraction/index.html",
+    "hyperframes-launches/liquid-brand-refraction/shot-plan.json",
+    "hyperframes-launches/liquid-brand-refraction/compositions/liquid-pop-v2.html"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "hyperframes-launches/liquid-brand-refraction/assets/heygen-prism-sting-8s.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/heygen-com/hyperframes-launches/tree/main/liquid-brand-refraction"
+  },
+  {
+   "id": "launches-pr-to-video-launch",
+   "name_cn": "浅灰纸功能清单片",
+   "name_en": "PR to Video launch",
+   "look_cn": "30秒，浅灰米底，开场、功能一二三四、结尾行动号召共十个场景；讲头像评论、代码、流程、讨论、点数等功能，带背景音乐。",
+   "uses": [
+    "产品发布",
+    "宣传广告",
+    "知识解说"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "功能说明场景右侧放数字人半身讲解",
+   "ad_tip_cn": "先把难读的东西摆出来再给总结，再逐个功能一屏一点，最后行动号召；结构清楚，可直接当功能介绍广告的模板。",
+   "doc": "hyperframes-launches/pr-to-video-launch/index.html",
+   "files": [
+    "hyperframes-launches/pr-to-video-launch/index.html",
+    "hyperframes-launches/pr-to-video-launch/meta.json",
+    "hyperframes-launches/pr-to-video-launch/compositions/opener.html",
+    "hyperframes-launches/pr-to-video-launch/compositions/cta.html"
+   ],
+   "preview": {
+    "type": "none",
+    "path": "",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/heygen-com/hyperframes-launches/tree/main/pr-to-video-launch"
+  },
+  {
+   "id": "launches-sfx-music-launch",
+   "name_cn": "静音梗转音效片",
+   "name_en": "SFX and Music launch",
+   "look_cn": "奶油纸底、深色终端窗，赭红只点一处；先在死寂里狂点鼠标说无聊，再用命令加音效、加音乐，片子自己听见自己，约36秒。",
+   "uses": [
+    "产品发布",
+    "宣传广告",
+    "社媒短片"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "用先无声再有声的反差展示功能，让片子自己演示卖点；音效点在每一次点击和命中上。",
+   "doc": "hyperframes-launches/sfx-music-launch/STORYBOARD.md",
+   "files": [
+    "hyperframes-launches/sfx-music-launch/index.html",
+    "hyperframes-launches/sfx-music-launch/STORYBOARD.md",
+    "hyperframes-launches/sfx-music-launch/compositions"
+   ],
+   "preview": {
+    "type": "image",
+    "path": "hyperframes-launches/sfx-music-launch/snapshots/contact-sheet-1.jpg",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/heygen-com/hyperframes-launches/tree/main/sfx-music-launch"
+  },
+  {
+   "id": "launches-spacex-launch",
+   "name_cn": "黑底聊天机器人片",
+   "name_en": "Grok x HyperFrames SpaceX launch",
+   "look_cn": "近黑底、暖白字，深色面板菜单，青和绿点缀；连接器变形、聊天提问、回答滚动、估值数字滚动的结果卡；约40秒，配音乐音效。",
+   "uses": [
+    "产品发布",
+    "宣传广告",
+    "数据新闻"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "结果卡出现前，数字人在右侧讲评",
+   "ad_tip_cn": "用黑底暗色面板演聊天对话，结尾落在一个会数字滚动的结果卡上，给数据型卖点收口。",
+   "doc": "hyperframes-launches/spacex-launch/README.md",
+   "files": [
+    "hyperframes-launches/spacex-launch/index.html",
+    "hyperframes-launches/spacex-launch/FRAME-grok.md",
+    "hyperframes-launches/spacex-launch/design.md",
+    "hyperframes-launches/spacex-launch/compositions"
+   ],
+   "preview": {
+    "type": "none",
+    "path": "",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/heygen-com/hyperframes-launches/tree/main/spacex-launch"
+  },
+  {
+   "id": "launches-texture-launch-video",
+   "name_cn": "材质纹理文字片",
+   "name_en": "Texture mask text launch",
+   "look_cn": "文字被沥青、砖墙、混凝土、金属等真实材质贴图填充，背景是着色器霜冻视频，场景间用域扭曲溶解转场；粗粝有触感。",
+   "uses": [
+    "片头片尾",
+    "品牌片",
+    "宣传广告"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "标题字不用纯色，换成石头或金属纹理填满，做建材、硬件、户外类品牌片开场很抓眼。",
+   "doc": "hyperframes-launches/texture-launch-video/README.md",
+   "files": [
+    "hyperframes-launches/texture-launch-video/index.html",
+    "hyperframes-launches/texture-launch-video/DESIGN.md",
+    "hyperframes-launches/texture-launch-video/compositions/domain-warp-dissolve.html"
+   ],
+   "preview": {
+    "type": "none",
+    "path": "",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/heygen-com/hyperframes-launches/tree/main/texture-launch-video"
+  },
+  {
+   "id": "launches-timeline-launch",
+   "name_cn": "痛点梗时间线片",
+   "name_en": "Timeline Editor launch",
+   "look_cn": "约34秒，字词传送带加铃铛，调音效的聊天越滚越长，再一刀切到干净的时间线编辑器；先夸张后清爽，自嘲。",
+   "uses": [
+    "产品发布",
+    "社媒短片",
+    "宣传广告"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "配音段落可让数字人在聊天滚动间隙出现",
+   "ad_tip_cn": "先把痛点夸张演到离谱，再一刀切成干净画面，对照感强；适合讲效率类产品。",
+   "doc": "hyperframes-launches/timeline-launch/STORYBOARD.md",
+   "files": [
+    "hyperframes-launches/timeline-launch/index.html",
+    "hyperframes-launches/timeline-launch/STORYBOARD.md",
+    "hyperframes-launches/timeline-launch/HANDOFF.md"
+   ],
+   "preview": {
+    "type": "none",
+    "path": "",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/heygen-com/hyperframes-launches/tree/main/timeline-launch"
+  },
+  {
+   "id": "launches-variables-launch",
+   "name_cn": "变量扩散竖屏钩子片",
+   "name_en": "Variables launch with hook variants",
+   "look_cn": "约44秒九个场景：拨盘、证明、提问、变量、倍增、云端并发、进度条；另有九条十秒竖屏口播钩子，大字藏在真人身后。",
+   "uses": [
+    "宣传广告",
+    "社媒短片",
+    "数字人口播"
+   ],
+   "method": "代码渲染",
+   "pace": "快",
+   "can_avatar": true,
+   "avatar_how_cn": "钩子变体里本身就是真人口播，大字在人物身后，换成数字人即可",
+   "ad_tip_cn": "同一条口播素材配九种开头文字批量出，挑转化好的；开头三秒用文字藏在人物后面做钩子。",
+   "doc": "hyperframes-launches/variables-launch/HANDOFF-HOOK-VARIANTS.md",
+   "files": [
+    "hyperframes-launches/variables-launch/index.html",
+    "hyperframes-launches/variables-launch/HANDOFF-HOOK-VARIANTS.md",
+    "hyperframes-launches/variables-launch/storyboard.html",
+    "hyperframes-launches/variables-launch/compositions/scene-01.html"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "hyperframes-launches/variables-launch/assets/hook-a.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/heygen-com/hyperframes-launches/tree/main/variables-launch"
+  },
+  {
+   "id": "launches-vfx-heygen-combined",
+   "name_cn": "手机屏幕特效片",
+   "name_en": "HeyGen iPhone canvas VFX",
+   "look_cn": "暗色摄影棚里一台黑色手机悬浮，屏幕是网页首页采集，亮黄绿按钮；前段是打字光标特效，后接色散转场和一句“局面变了”。",
+   "uses": [
+    "宣传广告",
+    "产品发布",
+    "社媒短片"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "手机悬浮在暗棚里、屏幕里放你的网站，做APP或网站推广很直观；开头可接打字机文字。",
+   "doc": "hyperframes-launches/vfx-heygen-combined/DESIGN.md",
+   "files": [
+    "hyperframes-launches/vfx-heygen-combined/index.html",
+    "hyperframes-launches/vfx-heygen-combined/DESIGN.md",
+    "hyperframes-launches/vfx-heygen-combined/COMBINED_VIDEO_HANDOFF.md"
+   ],
+   "preview": {
+    "type": "none",
+    "path": "",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/heygen-com/hyperframes-launches/tree/main/vfx-heygen-combined"
+  },
+  {
+   "id": "launches-website-to-hyperframes",
+   "name_cn": "四个代理打同一句话片",
+   "name_en": "website-to-hyperframes demo",
+   "look_cn": "约42秒：四个AI编程代理同时打同一句话，再切到网站变视频的素材墙，卡鼓点，结尾是安装命令；黑底、动感字。",
+   "uses": [
+    "产品发布",
+    "宣传广告",
+    "社媒短片"
+   ],
+   "method": "代码渲染",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "同时展示四个窗口打同一句话，然后音乐落点切成素材墙，非常有说服力；适合讲生成能力的片。",
+   "doc": "hyperframes-launches/website-to-hyperframes/README.md",
+   "files": [
+    "hyperframes-launches/website-to-hyperframes/index.html",
+    "hyperframes-launches/website-to-hyperframes/STORYBOARD.md",
+    "hyperframes-launches/website-to-hyperframes/SCRIPT.md"
+   ],
+   "preview": {
+    "type": "none",
+    "path": "",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/heygen-com/hyperframes-launches/tree/main/website-to-hyperframes"
+  }
+ ]
+}

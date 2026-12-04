@@ -1,0 +1,1144 @@
+{
+  "source": "huashu",
+  "styles": [
+    {
+      "id": "huashu-cave",
+      "name_cn": "洞穴岩画",
+      "name_en": "Cave Painting",
+      "look_cn": "噪声浮雕岩壁上炭黑毛边的赭石动物，两姿态交替奔跑，火光摇曳",
+      "uses": [
+        "艺术动画",
+        "纪录叙事"
+      ],
+      "method": "代码渲染",
+      "pace": "慢",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "做起源、远古、第一次类的品牌故事开场；火光和岩纹当质感底，人物用剪影不抢戏。",
+      "doc": "huashu-art-motion/references/风格配方/01_cave.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/scenes/01_cave.js"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/全风格总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/01_cave.md"
+    },
+    {
+      "id": "huashu-egypt",
+      "name_cn": "埃及墓室壁画",
+      "name_en": "Egyptian Tomb Mural",
+      "look_cn": "侧脸正眼的程式化人物，平涂加细勾线，手写象形字逐笔重写，挂毯落下转场",
+      "uses": [
+        "艺术动画",
+        "纪录叙事"
+      ],
+      "method": "代码渲染",
+      "pace": "慢",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "象形字逐笔写出适合做标题卡；做历史、传承、古老工艺类品牌片。",
+      "doc": "huashu-art-motion/references/风格配方/02_egypt.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/scenes/02_egypt.js"
+      ],
+      "preview": {
+        "type": "gif",
+        "path": "huashu-art-motion/assets/showcase/egypt.gif",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/02_egypt.md"
+    },
+    {
+      "id": "huashu-greek",
+      "name_cn": "希腊黑绘陶瓶",
+      "name_en": "Attic Black-figure",
+      "look_cn": "陶土橙底黑剪影加刻线，紫红带白点，回纹带反向滚动，陶瓶滚筒转面",
+      "uses": [
+        "艺术动画",
+        "纪录叙事"
+      ],
+      "method": "代码渲染",
+      "pace": "慢",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "回纹滚动条可当字幕装饰或章节分隔；讲神话、竞技、起源类内容。",
+      "doc": "huashu-art-motion/references/风格配方/03_greek.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/scenes/03_greek.js"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/全风格总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/03_greek.md"
+    },
+    {
+      "id": "huashu-roman",
+      "name_cn": "庞贝马赛克",
+      "name_en": "Pompeii Mosaic",
+      "look_cn": "沿轮廓排出的小石块加灰浆缝，波浪纹边框流动，砖块翻面扩散转场",
+      "uses": [
+        "艺术动画",
+        "片头片尾"
+      ],
+      "method": "代码渲染",
+      "pace": "慢",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "砖块翻面转场适合做 logo 揭晓；窄用途，小尺寸下细节会糊，放大标志图形用。",
+      "doc": "huashu-art-motion/references/风格配方/04_roman.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/scenes/04_roman.js"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/全风格总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/04_roman.md"
+    },
+    {
+      "id": "huashu-gothic",
+      "name_cn": "哥特金箔手抄本",
+      "name_en": "Illuminated Manuscript",
+      "look_cn": "逐像素金箔压花加高光斜扫，羊皮纸翻页转场，藤蔓摇、蜗牛爬、老鼠跑",
+      "uses": [
+        "艺术动画",
+        "品牌片"
+      ],
+      "method": "代码渲染",
+      "pace": "慢",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "金箔高光扫过适合奢侈品或典藏类 logo 与标题；翻页转场做章节。",
+      "doc": "huashu-art-motion/references/风格配方/05_gothic.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/scenes/05_gothic.js"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/全风格总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/05_gothic.md"
+    },
+    {
+      "id": "huashu-renaissance",
+      "name_cn": "文艺复兴晕涂",
+      "name_en": "Renaissance Sfumato",
+      "look_cn": "整层轻柔晕涂加龟裂画布纹和黄釉，窗口神光转场，浮尘与河面碎光",
+      "uses": [
+        "艺术动画",
+        "纪录叙事"
+      ],
+      "method": "代码渲染",
+      "pace": "慢",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "做博物馆、人文、教育类片子的开场，画面偏静，适合配长旁白。",
+      "doc": "huashu-art-motion/references/风格配方/06_renaissance.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/scenes/06_renaissance.js"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/全风格总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/06_renaissance.md"
+    },
+    {
+      "id": "huashu-impressionism",
+      "name_cn": "印象派笔触",
+      "name_en": "Impressionism",
+      "look_cn": "区域粉彩短笔触拼出窗景，光斑漂移明灭，笔触色点铺满画面转场",
+      "uses": [
+        "艺术动画",
+        "品牌片"
+      ],
+      "method": "代码渲染",
+      "pace": "慢",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "柔光暖调适合生活方式、咖啡、旅行类品牌片；人脸会被笔触打碎，别放近景数字人。",
+      "doc": "huashu-art-motion/references/风格配方/08_impressionism.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/scenes/08_impressionism.js"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/全风格总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/08_impressionism.md"
+    },
+    {
+      "id": "huashu-van-gogh",
+      "name_cn": "梵高漩涡笔触",
+      "name_en": "Van Gogh Swirl",
+      "look_cn": "流场笔触分三遍叠出厚涂感，星空漩涡、灯晕外扩，漩涡卷入转场",
+      "uses": [
+        "艺术动画",
+        "品牌片"
+      ],
+      "method": "代码渲染",
+      "pace": "中",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "这套里最成熟的一种；做夜景、情绪、灵感主题的品牌片，渲染较慢要留时间。",
+      "doc": "huashu-art-motion/references/风格配方/09_postimp.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/scenes/09_postimp.js"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/全风格总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/09_postimp.md"
+    },
+    {
+      "id": "huashu-nouveau",
+      "name_cn": "慕夏新艺术",
+      "name_en": "Art Nouveau Mucha",
+      "look_cn": "可变线宽的外粗内细轮廓，装饰光环，花摇、S 形热气、卷发波，金边生长转场",
+      "uses": [
+        "品牌片",
+        "艺术动画"
+      ],
+      "method": "代码渲染",
+      "pace": "慢",
+      "can_avatar": true,
+      "avatar_how_cn": "半身抠像",
+      "ad_tip_cn": "海报式构图，人物放进装饰光环里像慕夏海报，适合美妆、茶饮、花艺品牌。",
+      "doc": "huashu-art-motion/references/风格配方/10_nouveau.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/scenes/10_nouveau.js"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/全风格总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/10_nouveau.md"
+    },
+    {
+      "id": "huashu-cubism",
+      "name_cn": "立体主义碎面",
+      "name_en": "Analytic Cubism",
+      "look_cn": "半透明渐变几何面叠出空间，窗格碎面滑动，几何碎片错位拼合转场",
+      "uses": [
+        "艺术动画",
+        "社媒短片"
+      ],
+      "method": "代码渲染",
+      "pace": "中",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "碎片拼合转场可做多信息拼图；整体偏暗偏棕，不适合明亮的产品片。",
+      "doc": "huashu-art-motion/references/风格配方/11_cubism.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/scenes/11_cubism.js"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/全风格总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/11_cubism.md"
+    },
+    {
+      "id": "huashu-bauhaus",
+      "name_cn": "包豪斯几何",
+      "name_en": "Bauhaus",
+      "look_cn": "纯几何构成加红黄蓝，施莱默人偶关节盘，格子换色，红黄蓝几何旋转放大转场",
+      "uses": [
+        "品牌片",
+        "知识解说"
+      ],
+      "method": "代码渲染",
+      "pace": "中",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "几何色块做信息排版很稳，适合设计、教育、工具类品牌；人物用几何人偶代替。",
+      "doc": "huashu-art-motion/references/风格配方/12_bauhaus.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/scenes/12_bauhaus.js"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/全风格总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/12_bauhaus.md"
+    },
+    {
+      "id": "huashu-pop",
+      "name_cn": "波普漫画网点",
+      "name_en": "Pop Art Lichtenstein",
+      "look_cn": "本戴网点加粗黑描边平涂，沃霍尔四格轮流换色，拟声爆炸框抖动，闪电网点化转场",
+      "uses": [
+        "社媒短片",
+        "宣传广告"
+      ],
+      "method": "代码渲染",
+      "pace": "快",
+      "can_avatar": true,
+      "avatar_how_cn": "画中画",
+      "ad_tip_cn": "四格换色适合新品多色款展示；数字人可放进漫画格或对话框里讲话。",
+      "doc": "huashu-art-motion/references/风格配方/13_pop.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/scenes/13_pop.js"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/全风格总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/13_pop.md"
+    },
+    {
+      "id": "huashu-8bit",
+      "name_cn": "8 位像素",
+      "name_en": "8-bit Pixel",
+      "look_cn": "240×135 逐像素和 14 色板，部件一像素黑边，HUD 心闪、问号块顶金币",
+      "uses": [
+        "游戏预告",
+        "社媒短片"
+      ],
+      "method": "代码渲染",
+      "pace": "快",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "做游戏感、复古、怀旧类宣传；步进帧率自带节奏，配芯片音乐最合拍。",
+      "doc": "huashu-art-motion/references/风格配方/14_8bit.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/scenes/14_8bit.js"
+      ],
+      "preview": {
+        "type": "gif",
+        "path": "huashu-art-motion/assets/showcase/pixel.gif",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/14_8bit.md"
+    },
+    {
+      "id": "huashu-raytrace",
+      "name_cn": "早期光追 CGI",
+      "name_en": "Early Raytrace CGI",
+      "look_cn": "统一塑料着色、逐像素棋盘倒影、铬球环境映射，绿色线框扫描渲染转场",
+      "uses": [
+        "游戏预告",
+        "片头片尾"
+      ],
+      "method": "代码渲染",
+      "pace": "中",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "八九十年代 CG 怀旧味，适合科技品牌回顾片或 logo 片头；角色偏僵。",
+      "doc": "huashu-art-motion/references/风格配方/15_raytrace.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/scenes/15_raytrace.js"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/全风格总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/15_raytrace.md"
+    },
+    {
+      "id": "huashu-flat-2026",
+      "name_cn": "当代扁平颗粒",
+      "name_en": "Contemporary Flat Grain",
+      "look_cn": "无描边色块加颗粒点彩密度，角色跳拍杯碎裂惊呼，三色同心环光圈转场",
+      "uses": [
+        "宣传广告",
+        "社媒短片",
+        "知识解说"
+      ],
+      "method": "代码渲染",
+      "pace": "中",
+      "can_avatar": true,
+      "avatar_how_cn": "画中画",
+      "ad_tip_cn": "当下最像互联网品牌插画的一种，角色有阻尼二次动作；数字人可放右下圆框配口播。",
+      "doc": "huashu-art-motion/references/风格配方/16_2026.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/scenes/16_2026.js"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/全风格总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/16_2026.md"
+    },
+    {
+      "id": "huashu-ink",
+      "name_cn": "水墨写意",
+      "name_en": "Chinese Ink Wash",
+      "look_cn": "毛笔飞白笔锋和墨晕洇开，大量留白加钤印，开场笔触自己写出来",
+      "uses": [
+        "品牌片",
+        "艺术动画"
+      ],
+      "method": "代码渲染",
+      "pace": "慢",
+      "can_avatar": true,
+      "avatar_how_cn": "画中画",
+      "ad_tip_cn": "留白处放数字人小窗或印章式头像；适合茶、文创、国风品牌，人物写意感还不够。",
+      "doc": "huashu-art-motion/references/风格配方/17_ink.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/scenes/17_ink.js"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/全风格总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/17_ink.md"
+    },
+    {
+      "id": "huashu-klimt",
+      "name_cn": "克里姆特金色",
+      "name_en": "Klimt Golden Period",
+      "look_cn": "金箔平面袍配写实脸，螺旋与眼形纹样轮流眨，金屑飘，金箔螺旋铺开转场",
+      "uses": [
+        "品牌片",
+        "艺术动画"
+      ],
+      "method": "代码渲染",
+      "pace": "慢",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "高端珠宝、香氛、典藏类品牌片；金色纹样可做 logo 背景。",
+      "doc": "huashu-art-motion/references/风格配方/18_klimt.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/scenes/18_klimt.js"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/全风格总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/18_klimt.md"
+    },
+    {
+      "id": "huashu-munch",
+      "name_cn": "蒙克扭曲表现",
+      "name_en": "Munch Expressionism",
+      "look_cn": "沿流场画长弯笔，按行正弦扭动整幅画面，血色天空流动，色带下压转场",
+      "uses": [
+        "艺术动画",
+        "社媒短片"
+      ],
+      "method": "代码渲染",
+      "pace": "中",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "整幅扭动适合表现焦虑、冲击类概念，品牌正向宣传里慎用。",
+      "doc": "huashu-art-motion/references/风格配方/19_munch.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/scenes/19_munch.js"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/全风格总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/19_munch.md"
+    },
+    {
+      "id": "huashu-dunhuang-old",
+      "name_cn": "敦煌壁画（实做）",
+      "name_en": "Dunhuang Mural",
+      "look_cn": "土红底矿物色，局部剥落斑，饱和度褪色，飞天飘带横扫、旧画剥落转场",
+      "uses": [
+        "品牌片",
+        "艺术动画"
+      ],
+      "method": "代码渲染",
+      "pace": "慢",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "国风文化类品牌、文旅宣传；飘带扫过当转场，飞天造型偏粗别放特写。",
+      "doc": "huashu-art-motion/references/风格配方/20_dunhuang.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/scenes/20_dunhuang.js"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/全风格总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/20_dunhuang.md"
+    },
+    {
+      "id": "huashu-kusama",
+      "name_cn": "草间波点",
+      "name_en": "Kusama Polka Dots",
+      "look_cn": "手绘不规则圆点铺满，六角网格按周期取模，波点从中心一圈圈胀缩，波点长出新画转场",
+      "uses": [
+        "宣传广告",
+        "艺术动画"
+      ],
+      "method": "代码渲染",
+      "pace": "中",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "新品发布做视觉冲击，波点胀缩可跟随产品出场；人物与墙同色时靠轮廓。",
+      "doc": "huashu-art-motion/references/风格配方/21_kusama.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/scenes/21_kusama.js"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/全风格总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/21_kusama.md"
+    },
+    {
+      "id": "huashu-constructivism",
+      "name_cn": "构成主义海报",
+      "name_en": "Constructivism",
+      "look_cn": "灰度网点照片加红楔黑圆，西里尔方块字，标语逐字盖章再波浪跳",
+      "uses": [
+        "宣传广告",
+        "社媒短片"
+      ],
+      "method": "代码渲染",
+      "pace": "快",
+      "can_avatar": true,
+      "avatar_how_cn": "半身抠像",
+      "ad_tip_cn": "红黑撞色海报感强，数字人半身抠像压在红楔上讲口号；窄用途，适合有态度的发布。",
+      "doc": "huashu-art-motion/references/风格配方/22_constructivism.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/scenes/22_constructivism.js"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/全风格总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/22_constructivism.md"
+    },
+    {
+      "id": "huashu-dali",
+      "name_cn": "达利超现实",
+      "name_en": "Dali Surrealism",
+      "look_cn": "软钟变形、长影子剪切、蚂蚁绕表，新画带圆头液滴往下流转场",
+      "uses": [
+        "艺术动画",
+        "社媒短片"
+      ],
+      "method": "代码渲染",
+      "pace": "慢",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "做时间、梦境、创意类概念片；人物偏矢量插画，主体用物件更稳。",
+      "doc": "huashu-art-motion/references/风格配方/23_dali.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/scenes/23_dali.js"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/全风格总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/23_dali.md"
+    },
+    {
+      "id": "huashu-hopper",
+      "name_cn": "霍珀光影",
+      "name_en": "Hopper Realism",
+      "look_cn": "亮暗两版按硬边光块裁切，阳光缓移扫过脸，墙上人影同步动作",
+      "uses": [
+        "品牌片",
+        "纪录叙事"
+      ],
+      "method": "代码渲染",
+      "pace": "慢",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "安静的都市孤独感，适合咖啡馆、酒店、房产类情绪片；光斑扫脸可配旁白。",
+      "doc": "huashu-art-motion/references/风格配方/24_hopper.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/scenes/24_hopper.js"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/全风格总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/24_hopper.md"
+    },
+    {
+      "id": "huashu-ghibli",
+      "name_cn": "吉卜力水彩",
+      "name_en": "Ghibli Watercolor",
+      "look_cn": "水彩洗染背景加赛璐璐月牙影，纱帘鼓风、草叶摆动，湿纸晕开转场",
+      "uses": [
+        "品牌片",
+        "艺术动画"
+      ],
+      "method": "代码渲染",
+      "pace": "慢",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "治愈系品牌片和儿童、食品、旅行宣传；背景好，人物比背景弱。",
+      "doc": "huashu-art-motion/references/风格配方/25_ghibli.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/scenes/25_ghibli.js"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/全风格总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/25_ghibli.md"
+    },
+    {
+      "id": "huashu-vaporwave",
+      "name_cn": "蒸汽波霓虹",
+      "name_en": "Vaporwave",
+      "look_cn": "霓虹双色辉光、透视网格、落日横条、VHS 通道分离，招牌闪烁",
+      "uses": [
+        "社媒短片",
+        "MV音乐",
+        "宣传广告"
+      ],
+      "method": "代码渲染",
+      "pace": "中",
+      "can_avatar": true,
+      "avatar_how_cn": "画中画",
+      "ad_tip_cn": "做潮流、音乐、科技新品；数字人可放老电视或复古窗口里，加 VHS 噪点。",
+      "doc": "huashu-art-motion/references/风格配方/26_vaporwave.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/scenes/26_vaporwave.js"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/全风格总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/26_vaporwave.md"
+    },
+    {
+      "id": "huashu-kirby",
+      "name_cn": "漫威 Kirby 银河",
+      "name_en": "Kirby Cosmic",
+      "look_cn": "四色网点、套色错位、黑块排线、能量点爆发，拟声大字和分格特写",
+      "uses": [
+        "游戏预告",
+        "社媒短片"
+      ],
+      "method": "代码渲染",
+      "pace": "快",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "漫画能量感，适合游戏、动作类预告；目前更像波普，缺 Kirby 透视。",
+      "doc": "huashu-art-motion/references/风格配方/27_kirby.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/scenes/27_kirby.js"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/全风格总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/27_kirby.md"
+    },
+    {
+      "id": "huashu-monet",
+      "name_cn": "莫奈睡莲",
+      "name_en": "Monet Water Lilies",
+      "look_cn": "短笔触水面倒影，光在水面颤动，睡莲漂、柳影晃，水波荡开转场",
+      "uses": [
+        "品牌片",
+        "艺术动画"
+      ],
+      "method": "代码渲染",
+      "pace": "慢",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "水光涟漪适合水、护肤、自然类品牌片；用作背景，前景放产品。",
+      "doc": "huashu-art-motion/references/风格配方/28_monet.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/scenes/28_monet.js"
+      ],
+      "preview": {
+        "type": "gif",
+        "path": "huashu-art-motion/assets/showcase/monet.gif",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/28_monet.md"
+    },
+    {
+      "id": "huashu-seurat",
+      "name_cn": "修拉点彩",
+      "name_en": "Seurat Pointillism",
+      "look_cn": "21 色纯色点按比例并置混色，补色点，光渗，画面结晶成圆点转场",
+      "uses": [
+        "艺术动画",
+        "品牌片"
+      ],
+      "method": "代码渲染",
+      "pace": "慢",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "点阵结晶转场适合 logo 揭晓；画面偏静，规整的点格像印刷网点。",
+      "doc": "huashu-art-motion/references/风格配方/29_seurat.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/scenes/29_seurat.js"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/全风格总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/29_seurat.md"
+    },
+    {
+      "id": "huashu-matisse",
+      "name_cn": "马蒂斯剪纸",
+      "name_en": "Matisse Cut-outs",
+      "look_cn": "饱和平涂剪纸，边缘不规则，钉纸投影，纸片飘动，蓝纸扫过转场",
+      "uses": [
+        "宣传广告",
+        "品牌片",
+        "社媒短片"
+      ],
+      "method": "代码渲染",
+      "pace": "中",
+      "can_avatar": true,
+      "avatar_how_cn": "画中画",
+      "ad_tip_cn": "明快好看，适合儿童、食品、设计类宣传；数字人放进剪纸圆形窗里。",
+      "doc": "huashu-art-motion/references/风格配方/30_matisse.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/scenes/30_matisse.js"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/全风格总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/30_matisse.md"
+    },
+    {
+      "id": "huashu-haring",
+      "name_cn": "凯斯·哈林小人",
+      "name_en": "Keith Haring",
+      "look_cn": "粗黑等宽线小人，放射动作线，八帧一格硬切跳舞，一切跟着鼓点弹",
+      "uses": [
+        "MV音乐",
+        "社媒短片"
+      ],
+      "method": "代码渲染",
+      "pace": "快",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "卡点音乐和活动宣传很合适；小人放大后身体里露出新画面可做转场。",
+      "doc": "huashu-art-motion/references/风格配方/31_haring.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/scenes/31_haring.js"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/全风格总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/31_haring.md"
+    },
+    {
+      "id": "huashu-rembrandt",
+      "name_cn": "伦勃朗明暗",
+      "name_en": "Rembrandt Chiaroscuro",
+      "look_cn": "整幅光照图相乘，窗光加烛光，光柱浮尘，老胶片光圈收放转场",
+      "uses": [
+        "纪录叙事",
+        "品牌片"
+      ],
+      "method": "代码渲染",
+      "pace": "慢",
+      "can_avatar": true,
+      "avatar_how_cn": "半身抠像",
+      "ad_tip_cn": "暗调戏剧光，人物扁平是短板；数字人半身抠像加一束侧光可做访谈感，但需重做。",
+      "doc": "huashu-art-motion/references/风格配方/32_rembrandt.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/scenes/32_rembrandt.js"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/全风格总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/32_rembrandt.md"
+    },
+    {
+      "id": "huashu-rubberhose",
+      "name_cn": "橡皮管老卡通",
+      "name_en": "1930s Rubber Hose",
+      "look_cn": "派切眼面条臂白手套，十二帧步进，胶片划痕闪烁，一切按节拍弹跳",
+      "uses": [
+        "社媒短片",
+        "品牌片"
+      ],
+      "method": "代码渲染",
+      "pace": "快",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "复古趣味，做食品、娱乐类宣传；适合吉祥物角色，节拍弹跳天然卡点。",
+      "doc": "huashu-art-motion/references/风格配方/33_rubberhose.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/scenes/33_rubberhose.js"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/全风格总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/33_rubberhose.md"
+    },
+    {
+      "id": "huashu-shadowpuppet",
+      "name_cn": "中国皮影",
+      "name_en": "Shadow Puppet",
+      "look_cn": "半透明牛皮镂空，铆钉关节，十帧步进，幕后油灯点亮转场",
+      "uses": [
+        "品牌片",
+        "纪录叙事"
+      ],
+      "method": "代码渲染",
+      "pace": "慢",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "非遗、国风、传统故事类；幕后点灯可作开场仪式，重叠处会发黑。",
+      "doc": "huashu-art-motion/references/风格配方/34_shadowpuppet.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/scenes/34_shadowpuppet.js"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/全风格总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/34_shadowpuppet.md"
+    },
+    {
+      "id": "huashu-shinkai",
+      "name_cn": "新海诚光影",
+      "name_en": "Shinkai Light",
+      "look_cn": "积雨云、丁达尔光柱、赛璐珞硬阴影带、光晕，光粒飘，斜向扫光转场",
+      "uses": [
+        "品牌片",
+        "MV音乐"
+      ],
+      "method": "代码渲染",
+      "pace": "慢",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "青春、旅行、情感类品牌片和 MV；室内背景密度偏低，多用天空外景。",
+      "doc": "huashu-art-motion/references/风格配方/35_shinkai.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/scenes/35_shinkai.js"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/全风格总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/35_shinkai.md"
+    },
+    {
+      "id": "huashu-picasso-blue",
+      "name_cn": "毕加索蓝色期",
+      "name_en": "Picasso Blue Period",
+      "look_cn": "单色蓝调宽笔触，普鲁士蓝粗轮廓，人体拉长，缓慢呼吸",
+      "uses": [
+        "艺术动画",
+        "纪录叙事"
+      ],
+      "method": "代码渲染",
+      "pace": "慢",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "忧郁克制，适合公益、情感类叙事；造型还不够忧郁，别用于欢快宣传。",
+      "doc": "huashu-art-motion/references/风格配方/36_picasso_blue.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/scenes/36_picasso_blue.js"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/全风格总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/36_picasso_blue.md"
+    },
+    {
+      "id": "huashu-rick-morty",
+      "name_cn": "瑞克莫蒂描边",
+      "name_en": "Rick and Morty Flat",
+      "look_cn": "圆角深灰细描边平涂卡通，背景斑驳，端杯、眨眼、摆尾，SVG 管线",
+      "uses": [
+        "社媒短片",
+        "艺术动画"
+      ],
+      "method": "代码渲染",
+      "pace": "中",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "科幻幽默感的扁平卡通；走独立 SVG 管线，不在主引擎里，没有行走骨架。",
+      "doc": "huashu-art-motion/references/风格配方/37_rick_morty.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/reference_films/rick_morty"
+      ],
+      "preview": {
+        "type": "none",
+        "path": "",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/风格配方/37_rick_morty.md"
+    },
+    {
+      "id": "huashu-3b1b",
+      "name_cn": "3B1B 概念可视化",
+      "name_en": "3Blue1Brown Style",
+      "look_cn": "黑底只放正在讲的那一个东西，平滑形变接下一个概念，颜色即概念名，几乎不切",
+      "uses": [
+        "知识解说",
+        "数据新闻"
+      ],
+      "method": "代码渲染",
+      "pace": "慢",
+      "can_avatar": true,
+      "avatar_how_cn": "画中画",
+      "ad_tip_cn": "讲技术原理、算法、产品机制；数字人放角落小窗口讲，主体让给图形变形。",
+      "doc": "huashu-art-motion/references/动画语法/t1_3b1b.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/clips/t1_3b1b.js",
+        "huashu-art-motion/scripts/engine/demos/t1_3b1b"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/动画语法/t1_3b1b_总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/动画语法/t1_3b1b.md"
+    },
+    {
+      "id": "huashu-keynote-ui",
+      "name_cn": "发布会界面动效",
+      "name_en": "Keynote UI Motion",
+      "look_cn": "一屏一件事，产品截图当主角，数字落定于口播，渐变光斑底和毛玻璃卡",
+      "uses": [
+        "产品发布",
+        "宣传广告"
+      ],
+      "method": "代码渲染",
+      "pace": "中",
+      "can_avatar": true,
+      "avatar_how_cn": "画中画",
+      "ad_tip_cn": "直接做新品发布和功能介绍片；数字人放右下角圆框，产品界面占主屏。",
+      "doc": "huashu-art-motion/references/动画语法/t2_keynote_ui.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/clips/t2_keynote_ui.js",
+        "huashu-art-motion/scripts/engine/demos/t2_keynote_ui"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/动画语法/t2_keynote_ui_总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/动画语法/t2_keynote_ui.md"
+    },
+    {
+      "id": "huashu-finance-chart",
+      "name_cn": "财经图表动画",
+      "name_en": "Finance Chart Animation",
+      "look_cn": "先搭坐标系再让数据长出来，只标一件事，主角一个颜色其余变灰，柱从零起",
+      "uses": [
+        "数据新闻",
+        "知识解说"
+      ],
+      "method": "代码渲染",
+      "pace": "中",
+      "can_avatar": true,
+      "avatar_how_cn": "新闻主播位",
+      "ad_tip_cn": "做业绩、市场数据类片子；数字人当财经主播站在图表一侧点评。",
+      "doc": "huashu-art-motion/references/动画语法/t3_finance_chart.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/clips/t3_finance_chart.js",
+        "huashu-art-motion/scripts/engine/demos/t3_finance_chart"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/动画语法/t3_finance_chart_总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/动画语法/t3_finance_chart.md"
+    },
+    {
+      "id": "huashu-kurzgesagt",
+      "name_cn": "扁平科普动画",
+      "name_en": "Kurzgesagt Flat Explainer",
+      "look_cn": "抽象概念画成具体的物，发光世界里相机在尺度间穿行，环境粒子常动",
+      "uses": [
+        "知识解说",
+        "艺术动画"
+      ],
+      "method": "代码渲染",
+      "pace": "中",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "做科普、健康、科技概念的解说；旁白驱动，不需要真人出镜。",
+      "doc": "huashu-art-motion/references/动画语法/y1_kurzgesagt.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/clips/y1_kurzgesagt.js",
+        "huashu-art-motion/scripts/engine/demos/y1_kurzgesagt"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/动画语法/y1_kurzgesagt_总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/动画语法/y1_kurzgesagt.md"
+    },
+    {
+      "id": "huashu-vox",
+      "name_cn": "Vox 拼贴解说",
+      "name_en": "Vox Collage Explainer",
+      "look_cn": "真实材料摆在桌面：剪报、照片、文件，相机像记者眼睛移动，线和笔顿挫画上",
+      "uses": [
+        "知识解说",
+        "纪录叙事",
+        "数据新闻"
+      ],
+      "method": "代码渲染",
+      "pace": "中",
+      "can_avatar": true,
+      "avatar_how_cn": "画中画",
+      "ad_tip_cn": "做调查、行业分析、事件复盘；数字人可当旁白小窗，桌面上摆证据。",
+      "doc": "huashu-art-motion/references/动画语法/y2_vox.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/clips/y2_vox.js",
+        "huashu-art-motion/scripts/engine/demos/y2_vox"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/动画语法/y2_vox_总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/动画语法/y2_vox.md"
+    },
+    {
+      "id": "huashu-whiteboard",
+      "name_cn": "白板手绘解说",
+      "name_en": "Whiteboard RSA Animate",
+      "look_cn": "一句话写一句、画一个图在大白板上，相机跟着论证移动，最后拉远看全图",
+      "uses": [
+        "知识解说",
+        "宣传广告"
+      ],
+      "method": "代码渲染",
+      "pace": "中",
+      "can_avatar": true,
+      "avatar_how_cn": "画中画",
+      "ad_tip_cn": "做课程、流程、方案讲解；数字人放白板一角，手绘随口播逐步画出。",
+      "doc": "huashu-art-motion/references/动画语法/y3_whiteboard.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/clips/y3_whiteboard.js",
+        "huashu-art-motion/scripts/engine/demos/y3_whiteboard"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/动画语法/y3_whiteboard_总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/动画语法/y3_whiteboard.md"
+    },
+    {
+      "id": "huashu-storytime",
+      "name_cn": "故事简笔动画",
+      "name_en": "YouTube Storytime Animation",
+      "look_cn": "口播当主角，简笔角色几个姿势快切再定住，笑点靠反应大特写",
+      "uses": [
+        "社媒短片",
+        "纪录叙事"
+      ],
+      "method": "代码渲染",
+      "pace": "快",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "做幽默故事、用户故事类短视频；需要先备角色帧库，不太适合严肃品牌。",
+      "doc": "huashu-art-motion/references/动画语法/y4_storytime.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/clips/y4_storytime.js",
+        "huashu-art-motion/scripts/engine/demos/y4_storytime"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/动画语法/y4_storytime_总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/动画语法/y4_storytime.md"
+    },
+    {
+      "id": "huashu-kinetic-type",
+      "name_cn": "动态文字排版",
+      "name_en": "Kinetic Typography",
+      "look_cn": "字就是演员，关键词踩重音砸入，画面一个焦点，字落定后不动，底纹常动",
+      "uses": [
+        "社媒短片",
+        "宣传广告",
+        "片头片尾"
+      ],
+      "method": "代码渲染",
+      "pace": "快",
+      "can_avatar": true,
+      "avatar_how_cn": "画中画",
+      "ad_tip_cn": "做口号、清单、数据开场；数字人缩在角落，大字踩着口播重音出现。",
+      "doc": "huashu-art-motion/references/动画语法/y5_kinetic_type.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/clips/y5_kinetic_type.js",
+        "huashu-art-motion/scripts/engine/demos/y5_kinetic_type"
+      ],
+      "preview": {
+        "type": "image",
+        "path": "huashu-art-motion/assets/动画语法/y5_kinetic_type_总览.jpg",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/动画语法/y5_kinetic_type.md"
+    },
+    {
+      "id": "huashu-presenter",
+      "name_cn": "讲解员财经科普",
+      "name_en": "Presenter Explainer",
+      "look_cn": "卡通讲解员在纸面、图表、关键词之间串联信息，侧身讲解、满屏数字、反应特写切换",
+      "uses": [
+        "知识解说",
+        "数据新闻",
+        "数字人口播"
+      ],
+      "method": "代码渲染",
+      "pace": "中",
+      "can_avatar": true,
+      "avatar_how_cn": "数字人当讲解员",
+      "ad_tip_cn": "最适合数字人口播：数字人当讲解员，版式在侧身讲解、满屏数字、对比之间换，别全片固定人左图右。",
+      "doc": "huashu-art-motion/references/动画语法/y6_presenter_explainer.md",
+      "files": [
+        "huashu-art-motion/scripts/engine/reference_films/spacex/spacex_lin"
+      ],
+      "preview": {
+        "type": "none",
+        "path": "",
+        "start": 0
+      },
+      "upstream_url": "https://github.com/alchaincyf/huashu-art-motion/blob/main/references/动画语法/y6_presenter_explainer.md"
+    }
+  ]
+}

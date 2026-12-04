@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>视频风格图鉴</title>
+<style>
+:root{--bg:#0d0f12;--bg1:#15181d;--bg2:#1d2128;--line:#2a2f38;--t1:#f2f4f7;--t2:#b7bec9;--t3:#7f8794;--acc:#c6f36b;--acc2:#5ee1d0;--warn:#ffcf5a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--t1);font:14.5px/1.6 "PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif}
+a{color:var(--acc2)}
+.app{display:grid;grid-template-columns:236px 1fr;min-height:100vh}
+aside{background:var(--bg1);border-right:1px solid var(--line);padding:22px 14px;position:sticky;top:0;height:100vh;overflow:auto}
+.logo{font-weight:800;font-size:19px}.logo b{color:var(--acc)}
+.sub{color:var(--t3);font-size:12px;margin:3px 0 14px}
+.grp{color:var(--t3);font-size:11.5px;letter-spacing:2px;margin:16px 6px 4px}
+.nav button{display:flex;justify-content:space-between;width:100%;background:none;border:0;color:var(--t2);padding:5px 10px;border-radius:7px;cursor:pointer;font:inherit;font-size:13.5px;text-align:left}
+.nav button:hover{background:var(--bg2)}
+.nav button.on{background:rgba(198,243,107,.12);color:var(--acc);font-weight:700}
+.nav .n{color:var(--t3);font-size:12px}
+main{padding:24px 28px 60px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+h1{margin:0;font-size:26px}h1 span{color:var(--acc)}
+#q{background:var(--bg1);border:1px solid var(--line);color:var(--t1);border-radius:10px;padding:9px 14px;width:320px;font:inherit}
+.hint{color:var(--t3);margin:6px 0 16px;font-size:13px}
+.how{background:var(--bg1);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;font-size:13px;color:var(--t2)}
+.how b{color:var(--t1);display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.card{background:var(--bg1);border:1px solid var(--line);border-radius:12px;overflow:hidden;cursor:pointer;transition:transform .12s,border-color .12s}
+.card:hover{transform:translateY(-2px);border-color:var(--acc)}
+.thumb{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden}
+.thumb video,.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb .none{height:100%;display:flex;align-items:center;justify-content:center;color:var(--t3);font-size:12.5px;background:linear-gradient(150deg,var(--bg2),var(--bg))}
+.badge{position:absolute;top:7px;left:7px;font-size:11px;padding:1px 8px;border-radius:20px;background:rgba(13,15,18,.82);color:var(--t2)}
+.av{position:absolute;top:7px;right:7px;font-size:11px;padding:1px 8px;border-radius:20px;background:rgba(198,243,107,.9);color:#111;font-weight:700}
+.meta{padding:9px 12px 11px}
+.meta h3{margin:0;font-size:14.5px}.meta h3 small{color:var(--t3);font-weight:400;font-size:11.5px;margin-left:6px}
+.meta p{margin:3px 0 0;color:var(--t3);font-size:12.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tags{display:flex;gap:5px;margin-top:7px;flex-wrap:wrap}
+.tag{font-size:11px;color:var(--t2);border:1px solid var(--line);border-radius:20px;padding:0 7px}
+.more{display:block;margin:22px auto;background:var(--bg2);border:1px solid var(--line);color:var(--t1);border-radius:10px;padding:8px 22px;cursor:pointer;font:inherit}
+.mask{position:fixed;inset:0;background:rgba(0,0,0,.78);display:none;align-items:center;justify-content:center;padding:22px;z-index:9}
+.mask.on{display:flex}
+.panel{position:relative;background:var(--bg1);border:1px solid var(--line);border-radius:14px;max-width:1180px;width:100%;max-height:92vh;display:grid;grid-template-columns:minmax(320px,520px) 1fr;overflow:hidden}
+.pv{background:#000;padding:10px;overflow:auto}
+.pv video,.pv img{width:100%;border-radius:8px;display:block}
+.doc{padding:24px 28px;overflow:auto}
+.doc h2{margin:0;font-size:21px}.doc .en{color:var(--t3);font-size:13px}
+.doc h4{color:var(--acc);margin:16px 0 4px;font-size:14px}
+.doc p{color:var(--t2);margin:4px 0}
+.doc code{background:var(--bg);border:1px solid var(--line);border-radius:5px;padding:1px 5px;font-size:12px;color:#dfe;word-break:break-all}
+.ask{margin-top:18px;background:var(--bg);border:1px dashed var(--line);border-radius:10px;padding:10px 13px;font-size:13px;color:var(--t2)}
+.ask b{color:var(--acc)}
+pre.raw{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px;font-size:12px;color:var(--t2);max-height:420px;overflow:auto}
+.btn{background:var(--bg2);border:1px solid var(--line);color:var(--t1);border-radius:8px;padding:5px 12px;cursor:pointer;font:inherit;font-size:13px}
+.x{position:absolute;top:12px;right:18px;background:none;border:0;color:var(--t2);font-size:28px;cursor:pointer;z-index:2}
+.lic{color:var(--t3);font-size:12px;margin-top:10px}
+@media (max-width:860px){.app{grid-template-columns:1fr}aside{position:static;height:auto}.panel{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="app">
+  <aside>
+    <div class="logo">视频<b>风格图鉴</b></div>
+    <div class="sub">开源视频风格整合 · 宣传广告 / 发布片 / 数字人</div>
+    <div class="nav" id="nav"></div>
+  </aside>
+  <main>
+    <div class="top"><h1>挑风格，<span>不开盲盒</span></h1>
+      <input id="q" placeholder="搜：玻璃 产品、水墨、新闻主播、HUD…"></div>
+    <div class="hint" id="count"></div>
+    <div class="how">
+      <div><b>① 我挑你做</b>看中一张卡，跟 AI 说「用风格图鉴里的 <code>卡号</code> 给我的产品做一条 15 秒广告」。</div>
+      <div><b>② 你挑我看</b>把主题或脚本丢给 AI：「去风格图鉴挑 3 个合适的，列卡名和理由」，回这里看预览拍板。</div>
+      <div><b>③ 混着用</b>「A 的文字 + B 的配色 + C 的动效」，或前半段 A、后半段 B。</div>
+    </div>
+    <div class="grid" id="grid"></div>
+    <button class="more" id="more">再显示 60 张</button>
+  </main>
+</div>
+<div class="mask" id="mask"><div class="panel" id="panel"></div></div>
+<script src="catalog.js"></script>
+<script>
+const C = window.CATALOG || [];
+const USES = ["宣传广告","产品发布","品牌片","数字人口播","知识解说","数据新闻","社媒短片","MV音乐","游戏预告","片头片尾","艺术动画","纪录叙事","运镜参考"];
+const METHODS = ["代码渲染","视频模型","数字人包装","混合"];
+let f = {use:"全部", method:"全部", source:"全部", avatar:false}, q = "", shown = 60;
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const sources = [...new Map(C.map(s => [s.source, s.source_name])).entries()];
+
+function match(s){
+  return (f.use==="全部" || (s.uses||[]).includes(f.use)) && (f.method==="全部" || s.method===f.method) &&
+    (f.source==="全部" || s.source===f.source) && (!f.avatar || s.can_avatar) &&
+    (!q || q.toLowerCase().split(/\s+/).every(w => [s.id,s.name_cn,s.name_en,s.look_cn,s.ad_tip_cn,(s.uses||[]).join(" ")].join(" ").toLowerCase().includes(w)));
+}
+function btn(kind, val, label, n){ return `<button data-k="${kind}" data-v="${esc(val)}" class="${f[kind]===val?'on':''}">${esc(label)}<span class="n">${n}</span></button>` }
+function nav(){
+  const cnt = fn => C.filter(fn).length;
+  let h = `<div class="grp">用途</div>` + btn("use","全部","全部",C.length);
+  for (const u of USES){ const n = cnt(s => (s.uses||[]).includes(u)); if(n) h += btn("use",u,u,n) }
+  h += `<div class="grp">做法</div>` + btn("method","全部","全部",C.length);
+  for (const m of METHODS){ const n = cnt(s => s.method===m); if(n) h += btn("method",m,m,n) }
+  h += `<div class="grp">来源</div>` + btn("source","全部","全部",C.length);
+  for (const [k,name] of sources) h += btn("source",k,name,cnt(s => s.source===k));
+  h += `<div class="grp">筛选</div><button data-k="avatar" class="${f.avatar?'on':''}">只看能放数字人<span class="n">${cnt(s=>s.can_avatar)}</span></button>`;
+  $("#nav").innerHTML = h;
+}
+function thumb(s){
+  const m = s.media || {};
+  const badges = `<span class="badge">${esc(s.method)}</span>${s.can_avatar?'<span class="av">可放数字人</span>':''}`;
+  if (m.video) return `<div class="thumb"><video src="${m.video}" ${m.poster?`poster="${m.poster}"`:""} muted loop playsinline preload="none"></video>${badges}</div>`;
+  if (m.poster) return `<div class="thumb"><img src="${m.poster}" loading="lazy">${badges}</div>`;
+  return `<div class="thumb"><div class="none">${s.preview_url?"预览在外链（点开看）":"暂无预览"}</div>${badges}</div>`;
+}
+function render(){
+  const list = C.filter(match);
+  $("#count").textContent = `${list.length} 种风格 · 鼠标放上去播放，点开看做法`;
+  $("#grid").innerHTML = list.slice(0, shown).map(s => `<div class="card" data-id="${s.id}">${thumb(s)}
+    <div class="meta"><h3>${esc(s.name_cn)}<small>${esc(s.source_name)}</small></h3><p>${esc(s.look_cn)}</p>
+    <div class="tags">${(s.uses||[]).slice(0,3).map(u=>`<span class="tag">${u}</span>`).join("")}${s.pace?`<span class="tag">节奏${esc(s.pace)}</span>`:""}</div></div></div>`).join("");
+  $("#more").style.display = list.length > shown ? "block" : "none";
+  nav();
+}
+async function openCard(id){
+  const s = C.find(x => x.id===id); if(!s) return;
+  const m = s.media || {};
+  let pv = m.video ? `<video src="${m.video}" autoplay muted loop playsinline controls></video>` : m.poster ? `<img src="${m.poster}">` : "";
+  if (s.preview_url) pv += `<p style="color:#aaa;font-size:12.5px;margin:8px 4px">外链预览：<a href="${esc(s.preview_url)}" target="_blank" rel="noopener">${esc(s.preview_url)}</a></p>`;
+  if (!pv) pv = `<div style="color:#888;padding:40px;text-align:center">暂无预览</div>`;
+  const row = (t, v) => v ? `<h4>${t}</h4><p>${esc(v)}</p>` : "";
+  $("#panel").innerHTML = `<button class="x" onclick="closeP()">×</button><div class="pv">${pv}</div><div class="doc">
+    <h2>${esc(s.name_cn)}</h2><div class="en">${esc(s.name_en)} · ${esc(s.source_name)} · ${esc(s.method)}${s.pace?" · 节奏"+esc(s.pace):""}</div>
+    <div class="tags" style="margin-top:8px">${(s.uses||[]).map(u=>`<span class="tag">${u}</span>`).join("")}</div>
+    ${row("长什么样", s.look_cn)}${row("做广告 / 数字人片怎么用", s.ad_tip_cn)}${s.can_avatar?row("怎么放数字人", s.avatar_how_cn||"可以"):""}
+    ${s.prompt_en?`<h4>提示词原文</h4><pre class="raw">${esc(s.prompt_en)}</pre>`:""}
+    <h4>文件</h4><p><code>sources/${esc(s.doc||"")}</code></p>${(s.files||[]).filter(x=>x!==s.doc).map(x=>`<p><code>sources/${esc(x)}</code></p>`).join("")}
+    <p><a href="${esc(s.upstream_url)}" target="_blank" rel="noopener">在 GitHub 上看原作 ↗</a></p>
+    <p><button class="btn" id="showdoc">展开风格文档原文</button></p><div id="docbox"></div>
+    <div class="ask">跟 AI 这样说：<b>用风格图鉴里的 ${esc(s.id)}（${esc(s.name_cn)}），给我的〔主题〕做一条〔时长〕的〔广告/发布片/数字人口播〕</b></div>
+    <div class="lic">许可：${esc(s.license)}<br>署名：${esc(s.credit)}</div></div>`;
+  $("#mask").classList.add("on");
+  $("#showdoc").onclick = async () => {
+    try { const r = await fetch("../sources/" + s.doc.split("/").map(encodeURIComponent).join("/")); if(!r.ok) throw 0;
+      $("#docbox").innerHTML = `<pre class="raw">${esc(await r.text())}</pre>`; }
+    catch(e){ $("#docbox").innerHTML = `<p>读不到本地文档：要用 <code>python tools/serve.py</code> 打开看板，并先拉取来源仓库。</p>` }
+  };
+}
+function closeP(){ if(location.hash) history.replaceState(null,"",location.pathname); $("#mask").classList.remove("on"); $("#panel").innerHTML=""; }
+$("#nav").addEventListener("click", e => { const b = e.target.closest("button"); if(!b) return;
+  if (b.dataset.k==="avatar") f.avatar = !f.avatar; else f[b.dataset.k] = b.dataset.v; shown = 60; render(); });
+$("#q").addEventListener("input", e => { q = e.target.value.trim(); shown = 60; render(); });
+$("#more").onclick = () => { shown += 60; render(); };
+$("#grid").addEventListener("click", e => { const c = e.target.closest(".card"); if(c) location.hash = c.dataset.id; });
+$("#grid").addEventListener("mouseover", e => { const v = e.target.closest(".card")?.querySelector("video"); if(v && v.paused) v.play().catch(()=>{}); });
+$("#grid").addEventListener("mouseout", e => { const c = e.target.closest(".card"); if(c && !c.contains(e.relatedTarget)){ const v=c.querySelector("video"); if(v) v.pause(); } });
+$("#mask").addEventListener("click", e => { if(e.target.id==="mask") closeP(); });
+document.addEventListener("keydown", e => { if(e.key==="Escape") closeP(); });
+const fromHash = () => { const h = decodeURIComponent(location.hash.slice(1)); if(h) openCard(h); else closeP(); };
+window.addEventListener("hashchange", fromHash); render(); fromHash();
+</script>
+</body>
+</html>

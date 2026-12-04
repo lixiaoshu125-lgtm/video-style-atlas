@@ -1,0 +1,195 @@
+"""视频风格图鉴 MCP 插件（不依赖第三方包，标准输入输出 JSON-RPC）。
+
+给 Claude / Codex / Antigravity 等 AI 客户端用：按用途搜风格、按卡号取完整做法（含上游风格文档原文）。
+注册（Claude Code / Claude 桌面版 Code 页）：
+  claude mcp add --scope user video-style-atlas -- python -I -X utf8 <本仓库>/mcp/server.py
+"""
+import io, json, re, sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SRC = ROOT / "sources"
+BOARD = "http://127.0.0.1:8770/site/index.html"
+DOC_LIMIT = 24000
+
+sys.stdin = io.TextIOWrapper(sys.stdin.buffer, encoding="utf-8")
+sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", newline="\n")
+
+_cat = None
+
+
+def catalog():
+    global _cat
+    if _cat is None:
+        _cat = json.loads((ROOT / "catalog.json").read_text(encoding="utf-8"))
+    return _cat
+
+
+def brief(s):
+    return {
+        "id": s["id"], "名字": s.get("name_cn"), "英文": s.get("name_en"), "长什么样": s.get("look_cn"),
+        "用途": s.get("uses"), "做法": s.get("method"), "节奏": s.get("pace"),
+        "能放数字人": s.get("can_avatar"), "来源": s.get("source_name"),
+        "看预览": f"{BOARD}#{s['id']}",
+    }
+
+
+def score(s, words):
+    hay = " ".join(str(s.get(k) or "") for k in
+                   ("id", "name_cn", "name_en", "look_cn", "ad_tip_cn", "avatar_how_cn", "uses", "prompt_en")).lower()
+    return sum(hay.count(w) for w in words)
+
+
+def search_styles(query="", use="", method="", can_avatar=None, source="", limit=20):
+    items = catalog()
+    if use:
+        items = [s for s in items if use in (s.get("uses") or [])]
+    if method:
+        items = [s for s in items if s.get("method") == method]
+    if source:
+        items = [s for s in items if s.get("source") == source or source in (s.get("source_name") or "")]
+    if can_avatar is not None:
+        items = [s for s in items if bool(s.get("can_avatar")) == bool(can_avatar)]
+    words = [w for w in re.split(r"[\s,，、;；/]+", (query or "").lower()) if w]
+    if words:
+        ranked = sorted(((score(s, words), s) for s in items), key=lambda x: -x[0])
+        hits = [s for sc, s in ranked if sc > 0]
+        items = hits or [s for _, s in ranked]  # 没有字面命中就返回过滤后的全部，让 AI 自己挑
+    if use != "运镜参考":  # 运镜条目只是镜头怎么动，不是整体风格：没专门找运镜时排到后面
+        items = [s for s in items if (s.get("uses") or [""])[0] != "运镜参考"] + \
+                [s for s in items if (s.get("uses") or [""])[0] == "运镜参考"]
+    limit = max(1, min(int(limit or 20), 60))
+    return {"共找到": len(items), "列出": [brief(s) for s in items[:limit]],
+            "下一步": "挑中后用 get_style(id) 取完整做法；把候选的「看预览」链接给用户看再拍板。"}
+
+
+def get_style(id, include_doc=True):
+    s = next((x for x in catalog() if x["id"] == id), None)
+    if not s:
+        cands = [x["id"] for x in catalog() if id.lower() in x["id"].lower() or id in (x.get("name_cn") or "")]
+        return {"错误": f"没有卡号 {id}", "可能是": cands[:10]}
+    out = {k: v for k, v in s.items() if k != "media"}
+    out["看预览"] = f"{BOARD}#{s['id']}"
+    out["本地文件"] = {"文档": str(SRC / s["doc"]) if s.get("doc") else None,
+                     "关键文件": [str(SRC / f) for f in s.get("files") or []]}
+    if include_doc and s.get("prompt_en"):
+        out["风格文档原文"] = "（这是一条视频模型提示词，见 prompt_en；按用户主题替换主体、产品、场景后用）"
+    elif include_doc and s.get("doc"):
+        p = SRC / s["doc"]
+        if p.exists():
+            text = p.read_text(encoding="utf-8", errors="replace")
+            out["风格文档原文"] = text[:DOC_LIMIT] + (f"\n…（截断，全文 {len(text)} 字，读本地文件）" if len(text) > DOC_LIMIT else "")
+        else:
+            out["风格文档原文"] = "本地没有这个文件：先运行 tools/fetch_sources.py 拉取来源仓库。"
+    out["做片规矩"] = ("1) 只学风格的做法，构图、角色、文案按用户的主题重新设计，不照搬演示片内容；"
+                   "2) 先出静图或 3–4 秒小样给用户看，认可再做整条；"
+                   "3) 用视频模型（花钱）的一律先报哪几段、多少钱，等用户同意；"
+                   "4) 成片里不要出现上游作者的品牌、角色（如 Clawd）和第三方商标。")
+    return out
+
+
+def list_facets():
+    from collections import Counter
+    c = catalog()
+    return {"总数": len(c),
+            "按用途": Counter(u for s in c for u in s.get("uses") or []).most_common(),
+            "按做法": Counter(s.get("method") for s in c).most_common(),
+            "按来源": Counter(s.get("source_name") for s in c).most_common(),
+            "能放数字人": sum(1 for s in c if s.get("can_avatar")),
+            "看板": BOARD}
+
+
+def mix_styles(ids, plan=""):
+    """混搭：返回几张卡的要点，方便 AI 组合（A 的字、B 的色、C 的动效）。"""
+    got = []
+    for i in ids or []:
+        s = next((x for x in catalog() if x["id"] == i), None)
+        if s:
+            got.append({"id": i, "名字": s.get("name_cn"), "长什么样": s.get("look_cn"),
+                        "广告用法": s.get("ad_tip_cn"), "做法": s.get("method"), "文档": str(SRC / s["doc"]) if s.get("doc") else None})
+    return {"混搭的卡": got, "用户的分配": plan or "（没说，就按前半段 / 后半段，或字 / 色 / 动效分配，并先问用户）",
+            "提醒": "做法不同（代码渲染 vs 视频模型）的卡混搭时，通常用代码做字幕、版式、动效层，视频模型出实拍感画面，最后合成。先出 30 秒样片。"}
+
+
+TOOLS = [
+    {"name": "search_styles",
+     "description": "在视频风格图鉴里搜风格（约 400 多种：代码做片风格、发布片、数字人口播包装、Seedance 运镜和提示词）。按主题关键词和用途过滤，返回卡号、中文名、长什么样、预览链接。做片前先用它挑 3–5 个候选给用户看预览。",
+     "inputSchema": {"type": "object", "properties": {
+         "query": {"type": "string", "description": "主题或画面关键词，中英文都行，如『玻璃 产品 科技感』『水墨』『新闻主播』"},
+         "use": {"type": "string", "enum": ["宣传广告", "产品发布", "品牌片", "数字人口播", "知识解说", "数据新闻", "社媒短片", "MV音乐", "游戏预告", "片头片尾", "艺术动画", "纪录叙事", "运镜参考"]},
+         "method": {"type": "string", "enum": ["代码渲染", "视频模型", "数字人包装", "混合"]},
+         "can_avatar": {"type": "boolean", "description": "只要能放数字人的风格"},
+         "source": {"type": "string", "description": "来源短名：opuscar / mg / huashu / launches / htmlvideo / koubo / seedcam / seedprompt"},
+         "limit": {"type": "integer", "default": 20}}}},
+    {"name": "get_style",
+     "description": "按卡号取一种风格的完整做法：画面描述、广告用法、怎么放数字人、本地文件路径、怎么照着做片、许可，以及上游风格文档原文。用户说了卡名或你选定风格后调用，然后照文档按用户主题出片。",
+     "inputSchema": {"type": "object", "required": ["id"], "properties": {
+         "id": {"type": "string", "description": "卡号，如 opuscar-glass-product"},
+         "include_doc": {"type": "boolean", "default": True}}}},
+    {"name": "list_facets",
+     "description": "列出图鉴里有哪些用途、做法、来源，各有多少种，以及看板地址。",
+     "inputSchema": {"type": "object", "properties": {}}},
+    {"name": "mix_styles",
+     "description": "混搭几种风格（如 A 的文字、B 的配色、C 的动效，或前半段 A 后半段 B），返回各卡要点和组合提醒。",
+     "inputSchema": {"type": "object", "required": ["ids"], "properties": {
+         "ids": {"type": "array", "items": {"type": "string"}},
+         "plan": {"type": "string", "description": "怎么分配，如『A 的字、B 的色、C 的动效』"}}}},
+]
+FUNCS = {"search_styles": search_styles, "get_style": get_style, "list_facets": list_facets, "mix_styles": mix_styles}
+
+
+def reply(id_, result=None, error=None):
+    msg = {"jsonrpc": "2.0", "id": id_}
+    if error:
+        msg["error"] = error
+    else:
+        msg["result"] = result
+    sys.stdout.write(json.dumps(msg, ensure_ascii=False) + "\n")
+    sys.stdout.flush()
+
+
+def handle(req):
+    m, id_ = req.get("method"), req.get("id")
+    if id_ is None:  # 通知，不回
+        return
+    if m == "initialize":
+        ver = (req.get("params") or {}).get("protocolVersion") or "2025-06-18"
+        reply(id_, {"protocolVersion": ver, "capabilities": {"tools": {}},
+                    "serverInfo": {"name": "video-style-atlas", "version": "1.0.0"},
+                    "instructions": "视频风格图鉴：做宣传广告、产品发布片、数字人视频时，先 search_styles 挑候选给用户看预览，选定后 get_style 取完整做法照着做。"})
+    elif m == "ping":
+        reply(id_, {})
+    elif m == "tools/list":
+        reply(id_, {"tools": TOOLS})
+    elif m == "tools/call":
+        p = req.get("params") or {}
+        fn = FUNCS.get(p.get("name"))
+        if not fn:
+            reply(id_, error={"code": -32602, "message": f"没有这个工具：{p.get('name')}"})
+            return
+        try:
+            res = fn(**(p.get("arguments") or {}))
+            reply(id_, {"content": [{"type": "text", "text": json.dumps(res, ensure_ascii=False, indent=1)}]})
+        except Exception as e:  # 工具出错也要回给客户端
+            reply(id_, {"content": [{"type": "text", "text": f"出错：{e}"}], "isError": True})
+    elif m in ("resources/list", "prompts/list"):
+        reply(id_, {"resources": []} if m == "resources/list" else {"prompts": []})
+    else:
+        reply(id_, error={"code": -32601, "message": f"不支持 {m}"})
+
+
+def main():
+    for line in sys.stdin:
+        line = line.strip()
+        if not line:
+            continue
+        try:
+            req = json.loads(line)
+        except json.JSONDecodeError:
+            reply(None, error={"code": -32700, "message": "不是 JSON"})
+            continue
+        handle(req)
+
+
+if __name__ == "__main__":
+    main()

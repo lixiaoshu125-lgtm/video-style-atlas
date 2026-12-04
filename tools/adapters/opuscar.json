@@ -1,0 +1,2867 @@
+{
+ "source": "opuscar",
+ "styles": [
+  {
+   "id": "opuscar-archive-lighttable",
+   "name_cn": "档案看片台",
+   "name_en": "Archive Light Table",
+   "look_cn": "冷白背光看片台上摆着真实底片、电报、信件，放大镜落下，物件在镜里变正片、数字浮起，安静克制。",
+   "uses": [
+    "品牌片",
+    "纪录叙事",
+    "知识解说"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": true,
+   "avatar_how_cn": "半身数字人站在看片台旁，像馆长讲解",
+   "ad_tip_cn": "品牌老故事、周年片：把老照片、老文件放上看片台，配数字人当\"馆长\"讲来历。",
+   "doc": "lemo-opuscar/styles/archive-lighttable/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/archive-lighttable/STYLE.md",
+    "lemo-opuscar/styles/archive-lighttable/DEMO.md",
+    "lemo-opuscar/styles/archive-lighttable/demo/index.html",
+    "lemo-opuscar/styles/archive-lighttable/demo/film.js",
+    "lemo-opuscar/styles/archive-lighttable/demo/timeline.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/archive-lighttable.mp4",
+    "start": 20.3
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/archive-lighttable"
+  },
+  {
+   "id": "opuscar-art-deco",
+   "name_cn": "装饰艺术",
+   "name_en": "Art Deco",
+   "look_cn": "黑漆底配金线雕刻与喷绘几何，画面中轴对称，灯泡一盏盏亮起，像会动的三十年代海报。",
+   "uses": [
+    "品牌片",
+    "宣传广告",
+    "片头片尾"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "高端酒店、酒水、晚宴邀请这类奢华调性的宣传；开合转场很适合做片头。",
+   "doc": "lemo-opuscar/styles/art-deco/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/art-deco/STYLE.md",
+    "lemo-opuscar/styles/art-deco/DEMO.md",
+    "lemo-opuscar/styles/art-deco/demo/index.html",
+    "lemo-opuscar/styles/art-deco/demo/main.js",
+    "lemo-opuscar/styles/art-deco/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/art-deco.mp4",
+    "start": 15.5
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/art-deco"
+  },
+  {
+   "id": "opuscar-ascii-crt",
+   "name_cn": "CRT 字符终端",
+   "name_en": "CRT ASCII Terminal",
+   "look_cn": "整个画面由等宽字符组成，绿色荧光 CRT 终端质感，有光标和状态行，像老电脑黑屏。",
+   "uses": [
+    "游戏预告",
+    "片头片尾",
+    "知识解说"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "开发者工具、极客品牌的发布预热；字符打字机效果适合做开场悬念。",
+   "doc": "lemo-opuscar/styles/ascii-crt/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/ascii-crt/STYLE.md",
+    "lemo-opuscar/styles/ascii-crt/DEMO.md",
+    "lemo-opuscar/styles/ascii-crt/demo/index.html",
+    "lemo-opuscar/styles/ascii-crt/demo/main.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/ascii-crt.mp4",
+    "start": 48.2
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/ascii-crt"
+  },
+  {
+   "id": "opuscar-assembly-line-diagram",
+   "name_cn": "流水线图解",
+   "name_en": "Assembly-Line Diagram",
+   "look_cn": "把一个人体、机器或城市纵切成多层房间，每间是带编号的工位，彩色管道送货，小工人忙碌。",
+   "uses": [
+    "知识解说",
+    "宣传广告"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "讲产品背后的流程、供应链或服务如何运转；一层层工位适合做\"我们怎么做到\"的介绍。",
+   "doc": "lemo-opuscar/styles/assembly-line-diagram/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/assembly-line-diagram/STYLE.md",
+    "lemo-opuscar/styles/assembly-line-diagram/DEMO.md",
+    "lemo-opuscar/styles/assembly-line-diagram/demo/index.html",
+    "lemo-opuscar/styles/assembly-line-diagram/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/assembly-line-diagram.mp4",
+    "start": 6.2
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/assembly-line-diagram"
+  },
+  {
+   "id": "opuscar-backrooms",
+   "name_cn": "后室录像带",
+   "name_en": "Liminal Found Footage",
+   "look_cn": "90 年代摄像机录像带质感，空旷无尽的荧光灯空间，靠规则制造不安，没有怪物。",
+   "uses": [
+    "游戏预告",
+    "艺术动画"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "悬疑游戏预告或 ARG 玩法预热；不适合常规商业宣传。",
+   "doc": "lemo-opuscar/styles/backrooms/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/backrooms/STYLE.md",
+    "lemo-opuscar/styles/backrooms/DEMO.md",
+    "lemo-opuscar/styles/backrooms/demo/index.html",
+    "lemo-opuscar/styles/backrooms/demo/main.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/backrooms.mp4",
+    "start": 7.0
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/backrooms"
+  },
+  {
+   "id": "opuscar-bauhaus-shapes",
+   "name_cn": "包豪斯几何",
+   "name_en": "Bauhaus Shapes",
+   "look_cn": "只用圆、方、三角、弧线和直线，不透明色块铺在哑光浅色纸上，面积就是数量，有细构造网格。",
+   "uses": [
+    "知识解说",
+    "数据新闻",
+    "片头片尾"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "金融、经济原理类解说和章节卡；色块动画干净，品牌配色容易套用。",
+   "doc": "lemo-opuscar/styles/bauhaus-shapes/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/bauhaus-shapes/STYLE.md",
+    "lemo-opuscar/styles/bauhaus-shapes/DEMO.md",
+    "lemo-opuscar/styles/bauhaus-shapes/demo/index.html",
+    "lemo-opuscar/styles/bauhaus-shapes/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/bauhaus-shapes.mp4",
+    "start": 7.4
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/bauhaus-shapes"
+  },
+  {
+   "id": "opuscar-blueprint",
+   "name_cn": "工程蓝图",
+   "name_en": "Blueprint",
+   "look_cn": "普鲁士蓝氰版纸上，白色技术线按制图顺序画出，标注跟着动，像钢铁侠片尾的工程图。",
+   "uses": [
+    "产品发布",
+    "知识解说",
+    "宣传广告"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "硬件、设备发布时展示结构与参数；可做产品技术亮点段，再叠数字人讲解。",
+   "doc": "lemo-opuscar/styles/blueprint/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/blueprint/STYLE.md",
+    "lemo-opuscar/styles/blueprint/DEMO.md",
+    "lemo-opuscar/styles/blueprint/demo/index.html",
+    "lemo-opuscar/styles/blueprint/demo/main.js",
+    "lemo-opuscar/styles/blueprint/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/blueprint.mp4",
+    "start": 31.3
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/blueprint"
+  },
+  {
+   "id": "opuscar-brick-toy",
+   "name_cn": "积木玩具",
+   "name_en": "Brick Toy",
+   "look_cn": "积木定格动画，圆点凸粒塑料块搭成世界，像桌面微距拍摄，一帧一姿。",
+   "uses": [
+    "宣传广告",
+    "游戏预告",
+    "社媒短片"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "玩具、儿童、产品搭建过程类广告；搭积木式展示功能模块很讨喜。",
+   "doc": "lemo-opuscar/styles/brick-toy/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/brick-toy/STYLE.md",
+    "lemo-opuscar/styles/brick-toy/DEMO.md",
+    "lemo-opuscar/styles/brick-toy/demo/index.html",
+    "lemo-opuscar/styles/brick-toy/demo/main.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/brick-toy.mp4",
+    "start": 36.9
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/brick-toy"
+  },
+  {
+   "id": "opuscar-briefing-board",
+   "name_cn": "工程简报板",
+   "name_en": "Engineering Briefing Board",
+   "look_cn": "一整面真实白板被拍下，窗光打在珐琅面上，真物剪影贴上去，三色马克笔自己写画。",
+   "uses": [
+    "知识解说",
+    "宣传广告"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "半身数字人站在白板墙前汇报",
+   "ad_tip_cn": "工程方案对比、内部简报式的产品说明；数字人站白板前讲，贴图和标注跟着走。",
+   "doc": "lemo-opuscar/styles/briefing-board/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/briefing-board/STYLE.md",
+    "lemo-opuscar/styles/briefing-board/DEMO.md",
+    "lemo-opuscar/styles/briefing-board/demo/index.html"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/briefing-board.mp4",
+    "start": 37.9
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/briefing-board"
+  },
+  {
+   "id": "opuscar-caption-news",
+   "name_cn": "字幕新闻",
+   "name_en": "Caption News",
+   "look_cn": "无声也能看懂的社媒新闻：真实素材打底，巨大字幕分块砸出，关键词黄底，数字滚动，来源标签滑入。",
+   "uses": [
+    "社媒短片",
+    "数据新闻",
+    "知识解说",
+    "数字人口播"
+   ],
+   "method": "代码渲染",
+   "pace": "快",
+   "can_avatar": true,
+   "avatar_how_cn": "画中画放数字人头像，大字幕占主屏",
+   "ad_tip_cn": "做行业快讯、数据短视频；数字人缩在角落口播，大字幕当主角，适合视频号。",
+   "doc": "lemo-opuscar/styles/caption-news/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/caption-news/STYLE.md",
+    "lemo-opuscar/styles/caption-news/DEMO.md",
+    "lemo-opuscar/styles/caption-news/demo/index.html",
+    "lemo-opuscar/styles/caption-news/demo/main.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/caption-news.mp4",
+    "start": 20.3
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/caption-news"
+  },
+  {
+   "id": "opuscar-cel-anime-80s",
+   "name_cn": "80 年代赛璐璐动画",
+   "name_en": "80s Cel Anime",
+   "look_cn": "八十年代日本 OVA 赛璐璐风，两色平涂配喷绘背景、霓虹背光，像 CRT 里放的录像带。",
+   "uses": [
+    "MV音乐",
+    "游戏预告",
+    "艺术动画"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "怀旧向的游戏预告、MV 或潮牌短片；复古情绪强。",
+   "doc": "lemo-opuscar/styles/cel-anime-80s/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/cel-anime-80s/STYLE.md",
+    "lemo-opuscar/styles/cel-anime-80s/DEMO.md",
+    "lemo-opuscar/styles/cel-anime-80s/demo/index.html",
+    "lemo-opuscar/styles/cel-anime-80s/demo/main.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/cel-anime-80s.mp4",
+    "start": 11.2
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/cel-anime-80s"
+  },
+  {
+   "id": "opuscar-chalkboard",
+   "name_cn": "黑板粉笔",
+   "name_en": "Chalkboard",
+   "look_cn": "真实教室黑板，粉笔按笔顺自己写，不见手和板擦，先写错误想法擦掉再写正确的。",
+   "uses": [
+    "知识解说"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "辟谣、词源、科普课；\"误区 vs 真相\"结构放在宣传里做痛点反转也行。",
+   "doc": "lemo-opuscar/styles/chalkboard/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/chalkboard/STYLE.md",
+    "lemo-opuscar/styles/chalkboard/DEMO.md",
+    "lemo-opuscar/styles/chalkboard/demo/index.html"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/chalkboard.mp4",
+    "start": 42.2
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/chalkboard"
+  },
+  {
+   "id": "opuscar-circuit-board",
+   "name_cn": "电路板",
+   "name_en": "Circuit Board",
+   "look_cn": "俯视电路板，绿色阻焊层加铜线，白色丝印字，光沿铜线奔跑代表电力或信号。",
+   "uses": [
+    "知识解说",
+    "品牌片",
+    "产品发布"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "科技、能源、设备类品牌片，可把产品流程画成电路；适合讲连接与流转。",
+   "doc": "lemo-opuscar/styles/circuit-board/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/circuit-board/STYLE.md",
+    "lemo-opuscar/styles/circuit-board/DEMO.md",
+    "lemo-opuscar/styles/circuit-board/demo/index.html"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/circuit-board.mp4",
+    "start": 56.0
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/circuit-board"
+  },
+  {
+   "id": "opuscar-city-symphony",
+   "name_cn": "城市交响曲",
+   "name_en": "City Symphony",
+   "look_cn": "像极简音乐般剪辑的城市影片：延时拍摄让车流人潮变光河，剪切跟着节拍加密，最后卡点黑场。",
+   "uses": [
+    "品牌片",
+    "片头片尾",
+    "纪录叙事"
+   ],
+   "method": "代码渲染",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "城市、园区、品牌形象片；无旁白靠音乐推进，适合开场或结尾。",
+   "doc": "lemo-opuscar/styles/city-symphony/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/city-symphony/STYLE.md",
+    "lemo-opuscar/styles/city-symphony/DEMO.md",
+    "lemo-opuscar/styles/city-symphony/demo/index.html"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/city-symphony.mp4",
+    "start": 9.2
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/city-symphony"
+  },
+  {
+   "id": "opuscar-colored-pencil",
+   "name_cn": "彩铅科普插画",
+   "name_en": "Colored-Pencil Science Illustration",
+   "look_cn": "3D 剖面世界被重绘成彩铅画，纸面有齿，石头泥土层和生物，标签写在奶油色纸条上。",
+   "uses": [
+    "知识解说",
+    "艺术动画"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "讲看不见的结构和过程，比如土壤、农业、食品原料来源；亲和温暖。",
+   "doc": "lemo-opuscar/styles/colored-pencil/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/colored-pencil/STYLE.md",
+    "lemo-opuscar/styles/colored-pencil/DEMO.md",
+    "lemo-opuscar/styles/colored-pencil/demo/index.html",
+    "lemo-opuscar/styles/colored-pencil/demo/main.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/colored-pencil.mp4",
+    "start": 48.1
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/colored-pencil"
+  },
+  {
+   "id": "opuscar-comic-history",
+   "name_cn": "搞笑历史卡通",
+   "name_en": "Comic History Cartoon",
+   "look_cn": "国家是铜钉连接的纸偶，站在印刷地图上，夺地就剪纸片贴上，整片像一页漫画逐格移动。",
+   "uses": [
+    "知识解说",
+    "社媒短片",
+    "艺术动画"
+   ],
+   "method": "代码渲染",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "轻松讲格局变化、市场份额争夺；可用来做\"谁抢了谁的地盘\"的竞品故事。",
+   "doc": "lemo-opuscar/styles/comic-history/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/comic-history/STYLE.md",
+    "lemo-opuscar/styles/comic-history/DEMO.md",
+    "lemo-opuscar/styles/comic-history/demo/index.html"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/comic-history.mp4",
+    "start": 7.9
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/comic-history"
+  },
+  {
+   "id": "opuscar-countdown",
+   "name_cn": "实时倒计时分屏",
+   "name_en": "Live Countdown Split-screen",
+   "look_cn": "同一事件的真实直播片段，屏幕时间等于事件时间，秒表跳动，分屏格越来越多，直到零点。",
+   "uses": [
+    "产品发布",
+    "社媒短片",
+    "纪录叙事"
+   ],
+   "method": "代码渲染",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "新品发布倒计时、直播预热；分屏堆叠能制造发布会的紧张感。",
+   "doc": "lemo-opuscar/styles/countdown/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/countdown/STYLE.md",
+    "lemo-opuscar/styles/countdown/DEMO.md",
+    "lemo-opuscar/styles/countdown/demo/index.html"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/countdown.mp4",
+    "start": 6.9
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/countdown"
+  },
+  {
+   "id": "opuscar-crayon-book",
+   "name_cn": "蜡笔儿童绘本",
+   "name_en": "Crayon Picture Book",
+   "look_cn": "蜡笔在粗纸上现画的绘本页，水彩洗过揭示蜡笔藏住的东西，质感温柔。",
+   "uses": [
+    "艺术动画",
+    "纪录叙事"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "儿童、母婴、温情品牌故事；偏艺术，不适合硬核产品。",
+   "doc": "lemo-opuscar/styles/crayon-book/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/crayon-book/STYLE.md",
+    "lemo-opuscar/styles/crayon-book/DEMO.md",
+    "lemo-opuscar/styles/crayon-book/demo/index.html",
+    "lemo-opuscar/styles/crayon-book/demo/main.js",
+    "lemo-opuscar/styles/crayon-book/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/crayon-book.mp4",
+    "start": 41.7
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/crayon-book"
+  },
+  {
+   "id": "opuscar-crayon-world",
+   "name_cn": "蜡笔立体世界",
+   "name_en": "Crayon World 3D",
+   "look_cn": "三维世界被重绘成蜡笔画，每秒十二帧，摄像机第一人称穿行，景深和视差真实。",
+   "uses": [
+    "艺术动画",
+    "纪录叙事",
+    "品牌片"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "品牌故事、公益短片的旅程感镜头；镜头运动可作运镜参考。",
+   "doc": "lemo-opuscar/styles/crayon-world/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/crayon-world/STYLE.md",
+    "lemo-opuscar/styles/crayon-world/DEMO.md",
+    "lemo-opuscar/styles/crayon-world/demo/index.html",
+    "lemo-opuscar/styles/crayon-world/demo/main.js",
+    "lemo-opuscar/styles/crayon-world/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/crayon-world.mp4",
+    "start": 30.5
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/crayon-world"
+  },
+  {
+   "id": "opuscar-dark-documentary",
+   "name_cn": "雷达扫描纪录片",
+   "name_en": "Radar Sweep Documentary",
+   "look_cn": "世界一片漆黑，一道光扫过，被扫到的地形和机器亮起，留下渐隐的等高线和测距圈。",
+   "uses": [
+    "纪录叙事",
+    "知识解说"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "科技、考古、航天类的纪录风叙事；读数式字幕很有仪器感。",
+   "doc": "lemo-opuscar/styles/dark-documentary/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/dark-documentary/STYLE.md",
+    "lemo-opuscar/styles/dark-documentary/DEMO.md",
+    "lemo-opuscar/styles/dark-documentary/demo/index.html",
+    "lemo-opuscar/styles/dark-documentary/demo/main.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/dark-documentary.mp4",
+    "start": 14.0
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/dark-documentary"
+  },
+  {
+   "id": "opuscar-dark-keynote",
+   "name_cn": "暗色科技发布",
+   "name_en": "Dark Tech Keynote",
+   "look_cn": "近黑渐变底、细网格、柔光和一个品牌强调色，界面元素按网格精确出现，一个巨大数字做主角。",
+   "uses": [
+    "产品发布",
+    "宣传广告",
+    "品牌片",
+    "数字人口播"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "画中画或右侧半身数字人讲解，左边放界面动效",
+   "ad_tip_cn": "最贴软件、SaaS 发布会：界面是主角，数字人放侧边当发布人讲解，一页一个大数字。",
+   "doc": "lemo-opuscar/styles/dark-keynote/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/dark-keynote/STYLE.md",
+    "lemo-opuscar/styles/dark-keynote/DEMO.md",
+    "lemo-opuscar/styles/dark-keynote/demo/index.html",
+    "lemo-opuscar/styles/dark-keynote/demo/main.js",
+    "lemo-opuscar/styles/dark-keynote/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/dark-keynote.mp4",
+    "start": 6.4
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/dark-keynote"
+  },
+  {
+   "id": "opuscar-data-physical",
+   "name_cn": "数据实物化",
+   "name_en": "Data Physicalization",
+   "look_cn": "统计数字被做成实物：一块板、一块砖、一枚币就是一个单位，在工作台上按比例堆叠，像产品棚拍。",
+   "uses": [
+    "数据新闻",
+    "产品发布",
+    "知识解说"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "年报、投资人资料、能源数据；把关键数字做成实物堆更有分量。",
+   "doc": "lemo-opuscar/styles/data-physical/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/data-physical/STYLE.md",
+    "lemo-opuscar/styles/data-physical/DEMO.md",
+    "lemo-opuscar/styles/data-physical/demo/index.html",
+    "lemo-opuscar/styles/data-physical/demo/film.js",
+    "lemo-opuscar/styles/data-physical/demo/timeline.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/data-physical.mp4",
+    "start": 35.8
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/data-physical"
+  },
+  {
+   "id": "opuscar-dataviz",
+   "name_cn": "数据叙事",
+   "name_en": "Data Storytelling",
+   "look_cn": "奶油色纸上，红蓝铅笔逐点画出真实数据，手写批注钉在数字上，图表本身就是镜头和节奏。",
+   "uses": [
+    "数据新闻",
+    "知识解说"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "数据新闻、报告类视频；做业绩增长故事很清楚。",
+   "doc": "lemo-opuscar/styles/dataviz/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/dataviz/STYLE.md",
+    "lemo-opuscar/styles/dataviz/DEMO.md",
+    "lemo-opuscar/styles/dataviz/demo/index.html",
+    "lemo-opuscar/styles/dataviz/demo/main.js",
+    "lemo-opuscar/styles/dataviz/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/dataviz.mp4",
+    "start": 40.0
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/dataviz"
+  },
+  {
+   "id": "opuscar-desktop-flythrough",
+   "name_cn": "桌面卡片穿梭",
+   "name_en": "Tabletop App Flythrough",
+   "look_cn": "应用界面是摆在阳光书桌上的纸卡片，像素小人变成体素玩具在卡片间搬运工作，镜头一镜到底。",
+   "uses": [
+    "产品发布",
+    "知识解说",
+    "宣传广告"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "App 介绍、工作流演示；一镜到底串起各功能，很适合产品发布。",
+   "doc": "lemo-opuscar/styles/desktop-flythrough/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/desktop-flythrough/STYLE.md",
+    "lemo-opuscar/styles/desktop-flythrough/DEMO.md",
+    "lemo-opuscar/styles/desktop-flythrough/demo/index.html"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/desktop-flythrough.mp4",
+    "start": 54.9
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/desktop-flythrough"
+  },
+  {
+   "id": "opuscar-double-exposure",
+   "name_cn": "双重曝光",
+   "name_en": "Double Exposure",
+   "look_cn": "剪影是一扇窗，里面是第二张照片，只有暖灯一点颜色，其余黑白，轮廓和内景各自运动。",
+   "uses": [
+    "品牌片",
+    "片头片尾",
+    "艺术动画",
+    "纪录叙事"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "品牌、城市、系列片头；双重曝光做品牌形象开场很有质感。",
+   "doc": "lemo-opuscar/styles/double-exposure/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/double-exposure/STYLE.md",
+    "lemo-opuscar/styles/double-exposure/DEMO.md",
+    "lemo-opuscar/styles/double-exposure/demo/index.html"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/double-exposure.mp4",
+    "start": 36.5
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/double-exposure"
+  },
+  {
+   "id": "opuscar-engraving",
+   "name_cn": "铜版画",
+   "name_en": "Copperplate Engraving",
+   "look_cn": "铜版画自己刻出来：刻刀割出渐粗的线，印出样张，轮廓、排线、交叉线逐步叠成，再加淡彩。",
+   "uses": [
+    "品牌片",
+    "知识解说",
+    "片头片尾"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "博物馆、老字号品牌、科学讲解；传承感强。",
+   "doc": "lemo-opuscar/styles/engraving/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/engraving/STYLE.md",
+    "lemo-opuscar/styles/engraving/DEMO.md",
+    "lemo-opuscar/styles/engraving/demo/index.html",
+    "lemo-opuscar/styles/engraving/demo/main.js",
+    "lemo-opuscar/styles/engraving/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/engraving.mp4",
+    "start": 32.0
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/engraving"
+  },
+  {
+   "id": "opuscar-firefly-pointillism",
+   "name_cn": "萤火光点",
+   "name_en": "Firefly Pointillism",
+   "look_cn": "成千上万呼吸般的光点在黑底上组成人、动物、月亮和字，点不生灭，只聚散成新形象。",
+   "uses": [
+    "艺术动画",
+    "MV音乐",
+    "纪录叙事"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "诗意的品牌或晚间叙事；偏艺术，数字人不适合。",
+   "doc": "lemo-opuscar/styles/firefly-pointillism/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/firefly-pointillism/STYLE.md",
+    "lemo-opuscar/styles/firefly-pointillism/DEMO.md",
+    "lemo-opuscar/styles/firefly-pointillism/demo/engine.py",
+    "lemo-opuscar/styles/firefly-pointillism/demo/film.py",
+    "lemo-opuscar/styles/firefly-pointillism/demo/mix.py"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/firefly-pointillism.mp4",
+    "start": 47.8
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/firefly-pointillism"
+  },
+  {
+   "id": "opuscar-flat-space-explainer",
+   "name_cn": "扁平尺度漫游",
+   "name_en": "Scale Zoom Explainer",
+   "look_cn": "深夜蓝底上的扁平几何，硬边光环，由一个小角色当镜头，连续缩放穿过数量级，旁边有尺度条。",
+   "uses": [
+    "知识解说",
+    "社媒短片"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "讲大小对比、规模，比如芯片、产能跨度；课堂感强。",
+   "doc": "lemo-opuscar/styles/flat-space-explainer/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/flat-space-explainer/STYLE.md",
+    "lemo-opuscar/styles/flat-space-explainer/DEMO.md",
+    "lemo-opuscar/styles/flat-space-explainer/demo/index.html",
+    "lemo-opuscar/styles/flat-space-explainer/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/flat-space-explainer.mp4",
+    "start": 6.9
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/flat-space-explainer"
+  },
+  {
+   "id": "opuscar-flow-field",
+   "name_cn": "流场风线",
+   "name_en": "Flow-field Wind Lines",
+   "look_cn": "数千条细墨流线刻在暖色纸上，沿风或水流弯曲，深色笔划以局部流速移动。",
+   "uses": [
+    "数据新闻",
+    "知识解说",
+    "艺术动画"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "物流、天气、交通流量的数据讲述；可视化气质高级。",
+   "doc": "lemo-opuscar/styles/flow-field/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/flow-field/STYLE.md",
+    "lemo-opuscar/styles/flow-field/DEMO.md",
+    "lemo-opuscar/styles/flow-field/demo/index.html",
+    "lemo-opuscar/styles/flow-field/demo/film.js",
+    "lemo-opuscar/styles/flow-field/demo/timeline.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/flow-field.mp4",
+    "start": 22.9
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/flow-field"
+  },
+  {
+   "id": "opuscar-game-show",
+   "name_cn": "节奏综艺",
+   "name_en": "Rhythm Game Show",
+   "look_cn": "扁平矢量的节奏综艺：粗描边吉祥物、糖果色条纹与放射光，每次命中落在固定节拍，赢了蹦评语。",
+   "uses": [
+    "游戏预告",
+    "社媒短片",
+    "MV音乐"
+   ],
+   "method": "代码渲染",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "年度回顾、技术时间线、活动预热；热闹，面向年轻人。",
+   "doc": "lemo-opuscar/styles/game-show/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/game-show/STYLE.md",
+    "lemo-opuscar/styles/game-show/DEMO.md",
+    "lemo-opuscar/styles/game-show/demo/index.html",
+    "lemo-opuscar/styles/game-show/demo/main.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/game-show.mp4",
+    "start": 72.4
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/game-show"
+  },
+  {
+   "id": "opuscar-gilded-illumination",
+   "name_cn": "金箔彩绘",
+   "name_en": "Gilded Illumination",
+   "look_cn": "整个画面是一幅金箔彩绘细密画，矿物颜料加墨线，真金箔只在画中光源扫过时发亮。",
+   "uses": [
+    "艺术动画",
+    "品牌片",
+    "纪录叙事"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "节庆、品牌起源故事；调性华贵，适合高端礼品。",
+   "doc": "lemo-opuscar/styles/gilded-illumination/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/gilded-illumination/STYLE.md",
+    "lemo-opuscar/styles/gilded-illumination/DEMO.md",
+    "lemo-opuscar/styles/gilded-illumination/demo/index.html",
+    "lemo-opuscar/styles/gilded-illumination/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/gilded-illumination.mp4",
+    "start": 39.1
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/gilded-illumination"
+  },
+  {
+   "id": "opuscar-glass-product",
+   "name_cn": "玻璃质感产品",
+   "name_en": "Glass Product Render",
+   "look_cn": "暗场棚拍的透明磨砂玻璃产品，条形光扫过，有色散焦散，爆炸视图在鼓点上合拢。",
+   "uses": [
+    "产品发布",
+    "宣传广告",
+    "品牌片"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "消费电子、美妆新品发布主镜头；做产品特写段，数字人另放前后段。",
+   "doc": "lemo-opuscar/styles/glass-product/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/glass-product/STYLE.md",
+    "lemo-opuscar/styles/glass-product/DEMO.md",
+    "lemo-opuscar/styles/glass-product/demo/index.html",
+    "lemo-opuscar/styles/glass-product/demo/main.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/glass-product.mp4",
+    "start": 17.2
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/glass-product"
+  },
+  {
+   "id": "opuscar-halftone-dossier",
+   "name_cn": "网点档案",
+   "name_en": "Halftone Dossier",
+   "look_cn": "复古印刷档案：奶油纸、套印网点、错位的大标题、啪地盖下的橡皮章、粗线人物，一件证物一件念。",
+   "uses": [
+    "社媒短片",
+    "宣传广告"
+   ],
+   "method": "代码渲染",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "搞笑、宠物、轻松社媒短片；做\"事件档案\"式梗广告。",
+   "doc": "lemo-opuscar/styles/halftone-dossier/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/halftone-dossier/STYLE.md",
+    "lemo-opuscar/styles/halftone-dossier/DEMO.md",
+    "lemo-opuscar/styles/halftone-dossier/demo/index.html"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/halftone-dossier.mp4",
+    "start": 7.0
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/halftone-dossier"
+  },
+  {
+   "id": "opuscar-hardcore-info",
+   "name_cn": "线稿剖面图解",
+   "name_en": "Line-Art Cutaway",
+   "look_cn": "真尺寸物体建模后实时描成黑线图，转动、拆开、剖切、飞入，编号引线和剖面线贴着零件。",
+   "uses": [
+    "知识解说",
+    "产品发布",
+    "宣传广告"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "硬件讲解、产品工程说明；强调结构可靠。",
+   "doc": "lemo-opuscar/styles/hardcore-info/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/hardcore-info/STYLE.md",
+    "lemo-opuscar/styles/hardcore-info/DEMO.md",
+    "lemo-opuscar/styles/hardcore-info/demo/index.html",
+    "lemo-opuscar/styles/hardcore-info/demo/main.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/hardcore-info.mp4",
+    "start": 12.5
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/hardcore-info"
+  },
+  {
+   "id": "opuscar-hd-2d",
+   "name_cn": "2.5D 像素",
+   "name_en": "2.5D Pixel Art",
+   "look_cn": "手工像素角色像纸片立在有雾有光的 3D 小景里，高角度移轴拍摄，灯会投真影子。",
+   "uses": [
+    "游戏预告",
+    "艺术动画"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "游戏、奇幻故事预告；不适合商务宣传。",
+   "doc": "lemo-opuscar/styles/hd-2d/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/hd-2d/STYLE.md",
+    "lemo-opuscar/styles/hd-2d/DEMO.md",
+    "lemo-opuscar/styles/hd-2d/demo/index.html",
+    "lemo-opuscar/styles/hd-2d/demo/main.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/hd-2d.mp4",
+    "start": 53.1
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/hd-2d"
+  },
+  {
+   "id": "opuscar-hologram-hud",
+   "name_cn": "科幻全息界面",
+   "name_en": "Sci-fi Hologram HUD",
+   "look_cn": "物体被扫成发光线框，目标框锁住部件，局部爆炸，引线拉出，乱码数字滚成真值，可亮成全息实体。",
+   "uses": [
+    "产品发布",
+    "宣传广告",
+    "知识解说"
+   ],
+   "method": "代码渲染",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "参数展示、发布会上的规格拆解段；科技感强。",
+   "doc": "lemo-opuscar/styles/hologram-hud/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/hologram-hud/STYLE.md",
+    "lemo-opuscar/styles/hologram-hud/DEMO.md",
+    "lemo-opuscar/styles/hologram-hud/demo/index.html",
+    "lemo-opuscar/styles/hologram-hud/demo/main.js",
+    "lemo-opuscar/styles/hologram-hud/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/hologram-hud.mp4",
+    "start": 23.5
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/hologram-hud"
+  },
+  {
+   "id": "opuscar-impasto",
+   "name_cn": "油画厚涂",
+   "name_en": "Impasto Oil Painting",
+   "look_cn": "调色刀刮出的厚油画，大块平整边硬的色面，光掠过颜料脊线，先明暗结构再质感。",
+   "uses": [
+    "MV音乐",
+    "艺术动画",
+    "宣传广告"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "情感向广告或 MV；适合文化艺术类品牌。",
+   "doc": "lemo-opuscar/styles/impasto/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/impasto/STYLE.md",
+    "lemo-opuscar/styles/impasto/DEMO.md",
+    "lemo-opuscar/styles/impasto/demo/index.html",
+    "lemo-opuscar/styles/impasto/demo/main.js",
+    "lemo-opuscar/styles/impasto/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/impasto.mp4",
+    "start": 26.6
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/impasto"
+  },
+  {
+   "id": "opuscar-ink-wash",
+   "name_cn": "中国水墨",
+   "name_en": "Chinese Ink Wash",
+   "look_cn": "宣纸上的写意水墨，留白就是空间，一笔是山、浪或一个动作，节奏像古琴。",
+   "uses": [
+    "品牌片",
+    "艺术动画",
+    "纪录叙事"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "文化品牌、茶酒、诗意宣传；中国风首选。",
+   "doc": "lemo-opuscar/styles/ink-wash/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/ink-wash/STYLE.md",
+    "lemo-opuscar/styles/ink-wash/DEMO.md",
+    "lemo-opuscar/styles/ink-wash/demo/index.html",
+    "lemo-opuscar/styles/ink-wash/demo/main.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/ink-wash.mp4",
+    "start": 32.6
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/ink-wash"
+  },
+  {
+   "id": "opuscar-instruction-manual",
+   "name_cn": "说明书插画",
+   "name_en": "Instruction Manual Art",
+   "look_cn": "印刷说明书：米白纸黑线等距图、白色零件、无脸小人，有步骤号、箭头、放大圈、对错框。",
+   "uses": [
+    "知识解说",
+    "产品发布"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "安装指南、使用上手、产品新手引导；图示清楚。",
+   "doc": "lemo-opuscar/styles/instruction-manual/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/instruction-manual/STYLE.md",
+    "lemo-opuscar/styles/instruction-manual/DEMO.md",
+    "lemo-opuscar/styles/instruction-manual/demo/index.html",
+    "lemo-opuscar/styles/instruction-manual/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/instruction-manual.mp4",
+    "start": 4.1
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/instruction-manual"
+  },
+  {
+   "id": "opuscar-ipad-sketch",
+   "name_cn": "平板速写讲解",
+   "name_en": "Tablet Sketch Explainer",
+   "look_cn": "平板上的奶油色画布，边画边讲：颗粒铅笔线先落，色块略偏出线，画布被捏放平移。",
+   "uses": [
+    "知识解说",
+    "社媒短片"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "生活方式、食品、手艺类讲解；亲切像博主手绘。",
+   "doc": "lemo-opuscar/styles/ipad-sketch/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/ipad-sketch/STYLE.md",
+    "lemo-opuscar/styles/ipad-sketch/DEMO.md",
+    "lemo-opuscar/styles/ipad-sketch/demo/index.html"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/ipad-sketch.mp4",
+    "start": 44.5
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/ipad-sketch"
+  },
+  {
+   "id": "opuscar-iso-infographic",
+   "name_cn": "等距信息图",
+   "name_en": "Isometric Infographic",
+   "look_cn": "系统图活起来：三色平涂的等距小场景，细墨标签与图形化数字，物体打开露出内部。",
+   "uses": [
+    "知识解说",
+    "数据新闻",
+    "产品发布"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "流程说明、年报、供应链图；一图讲清复杂系统。",
+   "doc": "lemo-opuscar/styles/iso-infographic/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/iso-infographic/STYLE.md",
+    "lemo-opuscar/styles/iso-infographic/DEMO.md",
+    "lemo-opuscar/styles/iso-infographic/demo/index.html",
+    "lemo-opuscar/styles/iso-infographic/demo/main.js",
+    "lemo-opuscar/styles/iso-infographic/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/iso-infographic.mp4",
+    "start": 33.3
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/iso-infographic"
+  },
+  {
+   "id": "opuscar-isometric-picture-book",
+   "name_cn": "等距小人场景",
+   "name_en": "Isometric People Scene",
+   "look_cn": "在一个真实场所里，等距平涂的无脸小人背对观众按顺序做事，衬线字像画在地上，屋顶被切开。",
+   "uses": [
+    "知识解说",
+    "社媒短片"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "讲规则、排队、流程比较，比如服务步骤、办事指南。",
+   "doc": "lemo-opuscar/styles/isometric-picture-book/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/isometric-picture-book/STYLE.md",
+    "lemo-opuscar/styles/isometric-picture-book/DEMO.md",
+    "lemo-opuscar/styles/isometric-picture-book/demo/index.html",
+    "lemo-opuscar/styles/isometric-picture-book/demo/main.js",
+    "lemo-opuscar/styles/isometric-picture-book/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/isometric-picture-book.mp4",
+    "start": 35.5
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/isometric-picture-book"
+  },
+  {
+   "id": "opuscar-kino-montage",
+   "name_cn": "构成主义蒙太奇",
+   "name_en": "Constructivist Montage",
+   "look_cn": "真实档案影像和文件印成一张单红油墨海报，斜条带字，窗口放影片，人像被剪出堆成结构，机械节拍切。",
+   "uses": [
+    "纪录叙事",
+    "品牌片",
+    "片头片尾"
+   ],
+   "method": "代码渲染",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "行业史、里程碑、团队协作的宣传片；强烈有力。",
+   "doc": "lemo-opuscar/styles/kino-montage/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/kino-montage/STYLE.md",
+    "lemo-opuscar/styles/kino-montage/DEMO.md",
+    "lemo-opuscar/styles/kino-montage/demo/index.html"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/kino-montage.mp4",
+    "start": 0.5
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/kino-montage"
+  },
+  {
+   "id": "opuscar-lidar-survey",
+   "name_cn": "点云测绘",
+   "name_en": "LiDAR Survey",
+   "look_cn": "真实机载激光点云在黑里漂浮，扫描线划过后聚成实体，再用细线仪器测量，一个镜头运动贯穿。",
+   "uses": [
+    "纪录叙事",
+    "知识解说",
+    "宣传广告"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "遗产、环境、园区勘测展示；技术可信感高。",
+   "doc": "lemo-opuscar/styles/lidar-survey/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/lidar-survey/STYLE.md",
+    "lemo-opuscar/styles/lidar-survey/DEMO.md",
+    "lemo-opuscar/styles/lidar-survey/demo/index.html",
+    "lemo-opuscar/styles/lidar-survey/demo/film.js",
+    "lemo-opuscar/styles/lidar-survey/demo/timeline.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/lidar-survey.mp4",
+    "start": 8.9
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/lidar-survey"
+  },
+  {
+   "id": "opuscar-living-screencast",
+   "name_cn": "像素小人录屏",
+   "name_en": "Mascot Screencast",
+   "look_cn": "像真屏幕录制：高清界面里住着低分辨率小人，演示软件在做什么，有自动放大、光标平滑、点击反馈。",
+   "uses": [
+    "产品发布",
+    "知识解说",
+    "宣传广告"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "画中画放数字人在录屏角落",
+   "ad_tip_cn": "软件教程、新功能发布；数字人放角落当讲解员，最像真实产品演示。",
+   "doc": "lemo-opuscar/styles/living-screencast/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/living-screencast/STYLE.md",
+    "lemo-opuscar/styles/living-screencast/DEMO.md",
+    "lemo-opuscar/styles/living-screencast/demo/index.html",
+    "lemo-opuscar/styles/living-screencast/demo/main.js",
+    "lemo-opuscar/styles/living-screencast/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/living-screencast.mp4",
+    "start": 3.9
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/living-screencast"
+  },
+  {
+   "id": "opuscar-lowpoly-island",
+   "name_cn": "低多边形等距",
+   "name_en": "Low-poly Isometric Island",
+   "look_cn": "小小的多面体等距岛，一切由几何块组成，出现时带弹跳和音符。",
+   "uses": [
+    "游戏预告",
+    "品牌片",
+    "艺术动画"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "游戏预告或轻松治愈的品牌小片。",
+   "doc": "lemo-opuscar/styles/lowpoly-island/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/lowpoly-island/STYLE.md",
+    "lemo-opuscar/styles/lowpoly-island/DEMO.md",
+    "lemo-opuscar/styles/lowpoly-island/demo/index.html",
+    "lemo-opuscar/styles/lowpoly-island/demo/main.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/lowpoly-island.mp4",
+    "start": 19.2
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/lowpoly-island"
+  },
+  {
+   "id": "opuscar-manga-panels",
+   "name_cn": "黑白漫画分格",
+   "name_en": "Manga Panels",
+   "look_cn": "黑白日漫页在动：G 笔线、网点、一个点缀色，格子随节拍打开，拟声字逐字砸下，镜头穿过格缝。",
+   "uses": [
+    "MV音乐",
+    "游戏预告",
+    "宣传广告"
+   ],
+   "method": "代码渲染",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "产品发布的热血短片、动漫向宣传；一格一个卖点。",
+   "doc": "lemo-opuscar/styles/manga-panels/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/manga-panels/STYLE.md",
+    "lemo-opuscar/styles/manga-panels/DEMO.md",
+    "lemo-opuscar/styles/manga-panels/demo/index.html",
+    "lemo-opuscar/styles/manga-panels/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/manga-panels.mp4",
+    "start": 38.2
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/manga-panels"
+  },
+  {
+   "id": "opuscar-map-explainer",
+   "name_cn": "立体地图解说",
+   "name_en": "3D Map Explainer",
+   "look_cn": "真实高程和影像做成夸张的立体地图，低暖阳打光，海按水深上色，数据沿真实地理发光流动。",
+   "uses": [
+    "数据新闻",
+    "知识解说",
+    "纪录叙事"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "地缘、能源、物流的新闻解说；一镜俯冲可作运镜参考。",
+   "doc": "lemo-opuscar/styles/map-explainer/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/map-explainer/STYLE.md",
+    "lemo-opuscar/styles/map-explainer/DEMO.md",
+    "lemo-opuscar/styles/map-explainer/demo/index.html"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/map-explainer.mp4",
+    "start": 11.8
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/map-explainer"
+  },
+  {
+   "id": "opuscar-marker-paper",
+   "name_cn": "马克笔白纸速写",
+   "name_en": "Marker on Paper",
+   "look_cn": "白纸本和一支黑色马克笔，蓝笔表示已知，红笔表示要求；一张一张画出推理，没有手出镜。",
+   "uses": [
+    "知识解说"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "做解题式讲解、原理说明；结论清楚。",
+   "doc": "lemo-opuscar/styles/marker-paper/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/marker-paper/STYLE.md",
+    "lemo-opuscar/styles/marker-paper/DEMO.md",
+    "lemo-opuscar/styles/marker-paper/demo/index.html",
+    "lemo-opuscar/styles/marker-paper/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/marker-paper.mp4",
+    "start": 4.9
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/marker-paper"
+  },
+  {
+   "id": "opuscar-memphis-diorama",
+   "name_cn": "孟菲斯微缩景观",
+   "name_en": "Memphis Diorama",
+   "look_cn": "暖白纸上长出有机颗粒边框，里面是孟菲斯平涂色的小世界，紫色硬阴影，慢镜头。",
+   "uses": [
+    "品牌片",
+    "社媒短片"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "网站首屏、循环背景、季节主题品牌片。",
+   "doc": "lemo-opuscar/styles/memphis-diorama/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/memphis-diorama/STYLE.md",
+    "lemo-opuscar/styles/memphis-diorama/DEMO.md",
+    "lemo-opuscar/styles/memphis-diorama/demo/index.html",
+    "lemo-opuscar/styles/memphis-diorama/demo/main.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/memphis-diorama.mp4",
+    "start": 23.0
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/memphis-diorama"
+  },
+  {
+   "id": "opuscar-microgame",
+   "name_cn": "微游戏快闪",
+   "name_en": "Microgame Frenzy",
+   "look_cn": "一个指令词几秒完成一个动作，每个小游戏画风完全不同，越来越快。",
+   "uses": [
+    "游戏预告",
+    "社媒短片",
+    "宣传广告"
+   ],
+   "method": "代码渲染",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "游戏预告、新手引导、社媒短片；快节奏玩梗。",
+   "doc": "lemo-opuscar/styles/microgame/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/microgame/STYLE.md",
+    "lemo-opuscar/styles/microgame/DEMO.md",
+    "lemo-opuscar/styles/microgame/demo/index.html",
+    "lemo-opuscar/styles/microgame/demo/main.js",
+    "lemo-opuscar/styles/microgame/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/microgame.mp4",
+    "start": 21.9
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/microgame"
+  },
+  {
+   "id": "opuscar-microscope",
+   "name_cn": "显微镜下",
+   "name_en": "Under the Microscope",
+   "look_cn": "真实显微镜影像，连续变倍从载玻片拉到一个细胞，焦点呼吸，有比例尺和视场标注。",
+   "uses": [
+    "知识解说",
+    "纪录叙事"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "生物医药、护肤成分的科学讲解；可信度高。",
+   "doc": "lemo-opuscar/styles/microscope/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/microscope/STYLE.md",
+    "lemo-opuscar/styles/microscope/DEMO.md",
+    "lemo-opuscar/styles/microscope/demo/index.html",
+    "lemo-opuscar/styles/microscope/demo/film.js",
+    "lemo-opuscar/styles/microscope/demo/timeline.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/microscope.mp4",
+    "start": 4.5
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/microscope"
+  },
+  {
+   "id": "opuscar-midcentury-toon",
+   "name_cn": "50s 扁平卡通",
+   "name_en": "Mid-century Cartoon",
+   "look_cn": "五十年代 UPA 式扁平卡通，色块偏离墨线几像素，身体不动手在做事，沉静旁白加爵士小乐队。",
+   "uses": [
+    "知识解说",
+    "宣传广告"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "安装指南、帮助中心、使用教程。",
+   "doc": "lemo-opuscar/styles/midcentury-toon/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/midcentury-toon/STYLE.md",
+    "lemo-opuscar/styles/midcentury-toon/DEMO.md",
+    "lemo-opuscar/styles/midcentury-toon/demo/index.html",
+    "lemo-opuscar/styles/midcentury-toon/demo/main.js",
+    "lemo-opuscar/styles/midcentury-toon/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/midcentury-toon.mp4",
+    "start": 1.2
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/midcentury-toon"
+  },
+  {
+   "id": "opuscar-neon-tubes",
+   "name_cn": "霓虹灯管",
+   "name_en": "Neon Tubes",
+   "look_cn": "雨夜街头的真霓虹灯，弯玻璃管加气体，闪烁点亮，湿墙与水洼倒影，吉祥物在灯牌间切换。",
+   "uses": [
+    "品牌片",
+    "宣传广告",
+    "MV音乐"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "新店开业、夜生活、城市节日形象；很吸睛。",
+   "doc": "lemo-opuscar/styles/neon-tubes/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/neon-tubes/STYLE.md",
+    "lemo-opuscar/styles/neon-tubes/DEMO.md",
+    "lemo-opuscar/styles/neon-tubes/demo/index.html",
+    "lemo-opuscar/styles/neon-tubes/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/neon-tubes.mp4",
+    "start": 14.8
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/neon-tubes"
+  },
+  {
+   "id": "opuscar-news-package",
+   "name_cn": "电视新闻包装",
+   "name_en": "Broadcast News Package",
+   "look_cn": "电视新闻包装：台标引入，当日要闻清单，永远在底部的字幕条，翻牌价格板，整体像真电视台。",
+   "uses": [
+    "宣传广告",
+    "数字人口播",
+    "数据新闻",
+    "知识解说"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "新闻主播位放数字人，下方三分之一条显示名字",
+   "ad_tip_cn": "行业播报、市场快讯；数字人当主播坐在新闻演播位，最自然的数字人风格之一。",
+   "doc": "lemo-opuscar/styles/news-package/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/news-package/STYLE.md",
+    "lemo-opuscar/styles/news-package/DEMO.md",
+    "lemo-opuscar/styles/news-package/demo/index.html",
+    "lemo-opuscar/styles/news-package/demo/main.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/news-package.mp4",
+    "start": 2.4
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/news-package"
+  },
+  {
+   "id": "opuscar-newsreel",
+   "name_cn": "1920s 新闻影片",
+   "name_en": "1920s Newsreel",
+   "look_cn": "二十年代新闻影片：探照灯与地球台标，旋进镜头的报纸，快嘴播音员，地点日期卡，划像、翻页、光圈转场。",
+   "uses": [
+    "纪录叙事",
+    "品牌片",
+    "片头片尾"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "数字人放进报亭或旁白位，当复古播音员",
+   "ad_tip_cn": "周年纪念、复古品牌回顾；数字人可扮老派播音员，做趣味人设。",
+   "doc": "lemo-opuscar/styles/newsreel/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/newsreel/STYLE.md",
+    "lemo-opuscar/styles/newsreel/DEMO.md",
+    "lemo-opuscar/styles/newsreel/demo/index.html"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/newsreel.mp4",
+    "start": 6.2
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/newsreel"
+  },
+  {
+   "id": "opuscar-one-bit-dither",
+   "name_cn": "1-bit 点阵",
+   "name_en": "1-bit Dither",
+   "look_cn": "真实 3D 世界只用两种墨，灰度变成固定在表面的点阵，镜头自由移动点阵不乱游。",
+   "uses": [
+    "知识解说",
+    "艺术动画",
+    "游戏预告"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "讲媒介或信号的历史、夜景太空；做复古科技感开场。",
+   "doc": "lemo-opuscar/styles/one-bit-dither/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/one-bit-dither/STYLE.md",
+    "lemo-opuscar/styles/one-bit-dither/DEMO.md",
+    "lemo-opuscar/styles/one-bit-dither/demo/index.html",
+    "lemo-opuscar/styles/one-bit-dither/demo/main.js",
+    "lemo-opuscar/styles/one-bit-dither/demo/timeline.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/one-bit-dither.mp4",
+    "start": 23.5
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/one-bit-dither"
+  },
+  {
+   "id": "opuscar-one-line",
+   "name_cn": "一笔画",
+   "name_en": "One-line Drawing",
+   "look_cn": "一条从不离开纸面的墨线，所有画面都是这条线在画，场景不切而是变形。",
+   "uses": [
+    "品牌片",
+    "社媒短片",
+    "艺术动画"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "品牌故事、极简广告、人生节点；一气呵成。",
+   "doc": "lemo-opuscar/styles/one-line/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/one-line/STYLE.md",
+    "lemo-opuscar/styles/one-line/DEMO.md",
+    "lemo-opuscar/styles/one-line/demo/index.html",
+    "lemo-opuscar/styles/one-line/demo/main.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/one-line.mp4",
+    "start": 45.2
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/one-line"
+  },
+  {
+   "id": "opuscar-oscilloscope-math",
+   "name_cn": "示波器数学",
+   "name_en": "Oscilloscope Math",
+   "look_cn": "电子束在荧光屏上画出的数学图形：近黑底绿色发光线，点状网格，等宽读数和公式。",
+   "uses": [
+    "知识解说",
+    "艺术动画"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "数学、电子信号讲解；极客风。",
+   "doc": "lemo-opuscar/styles/oscilloscope-math/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/oscilloscope-math/STYLE.md",
+    "lemo-opuscar/styles/oscilloscope-math/DEMO.md",
+    "lemo-opuscar/styles/oscilloscope-math/demo/film.py",
+    "lemo-opuscar/styles/oscilloscope-math/demo/make_fonts.py",
+    "lemo-opuscar/styles/oscilloscope-math/demo/mix.py"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/oscilloscope-math.mp4",
+    "start": 26.6
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/oscilloscope-math"
+  },
+  {
+   "id": "opuscar-paper-lantern",
+   "name_cn": "纸雕灯影",
+   "name_en": "Paper-cut Lightbox",
+   "look_cn": "6 到 9 层剪纸叠成的灯箱，暖光从背后透出，孔洞烧出窗和月，层层落影。",
+   "uses": [
+    "品牌片",
+    "艺术动画",
+    "纪录叙事"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "旅行、纪念、地方故事；温暖有手作感。",
+   "doc": "lemo-opuscar/styles/paper-lantern/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/paper-lantern/STYLE.md",
+    "lemo-opuscar/styles/paper-lantern/DEMO.md",
+    "lemo-opuscar/styles/paper-lantern/demo/index.html"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/paper-lantern.mp4",
+    "start": 7.6
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/paper-lantern"
+  },
+  {
+   "id": "opuscar-paper-popup",
+   "name_cn": "纸片立体书",
+   "name_en": "Paper Pop-up Book",
+   "look_cn": "桌上的立体书变成舞台，带白边的纸片演员在弹起的纸景前演，真灯光真微距。",
+   "uses": [
+    "游戏预告",
+    "艺术动画",
+    "品牌片"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "儿童书籍、游戏预告、故事片。",
+   "doc": "lemo-opuscar/styles/paper-popup/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/paper-popup/STYLE.md",
+    "lemo-opuscar/styles/paper-popup/DEMO.md",
+    "lemo-opuscar/styles/paper-popup/demo/index.html",
+    "lemo-opuscar/styles/paper-popup/demo/main.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/paper-popup.mp4",
+    "start": 14.0
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/paper-popup"
+  },
+  {
+   "id": "opuscar-papercut-red",
+   "name_cn": "红色窗花剪纸",
+   "name_en": "Red Paper-cut",
+   "look_cn": "中国窗花剪纸活起来，红色关节剪影在纸底上，镂空处透光。",
+   "uses": [
+    "宣传广告",
+    "艺术动画"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "春节、节日祝福、民俗故事的宣传；喜庆。",
+   "doc": "lemo-opuscar/styles/papercut-red/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/papercut-red/STYLE.md",
+    "lemo-opuscar/styles/papercut-red/DEMO.md",
+    "lemo-opuscar/styles/papercut-red/demo/index.html",
+    "lemo-opuscar/styles/papercut-red/demo/main.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/papercut-red.mp4",
+    "start": 33.3
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/papercut-red"
+  },
+  {
+   "id": "opuscar-pen-plotter",
+   "name_cn": "笔式绘图仪",
+   "name_en": "Pen Plotter",
+   "look_cn": "绘图仪在桌上一笔一笔画，地图、图表和文字是机器落下的折线，笔架换笔，镜头在桌面。",
+   "uses": [
+    "知识解说",
+    "数据新闻",
+    "艺术动画"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "地图、测量、生成式数据图；技术审美。",
+   "doc": "lemo-opuscar/styles/pen-plotter/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/pen-plotter/STYLE.md",
+    "lemo-opuscar/styles/pen-plotter/DEMO.md",
+    "lemo-opuscar/styles/pen-plotter/demo/index.html",
+    "lemo-opuscar/styles/pen-plotter/demo/main.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/pen-plotter.mp4",
+    "start": 16.4
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/pen-plotter"
+  },
+  {
+   "id": "opuscar-pictogram-motion",
+   "name_cn": "象形运动图形",
+   "name_en": "Pictogram Motion",
+   "look_cn": "方格核心图形加圆角杆件和圆盘做的象形图标，随节拍滑动，若需要有个圆盘头小人。",
+   "uses": [
+    "品牌片",
+    "宣传广告",
+    "知识解说"
+   ],
+   "method": "代码渲染",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "公共服务、活动或品牌识别片；图标易套品牌色。",
+   "doc": "lemo-opuscar/styles/pictogram-motion/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/pictogram-motion/STYLE.md",
+    "lemo-opuscar/styles/pictogram-motion/DEMO.md",
+    "lemo-opuscar/styles/pictogram-motion/demo/index.html",
+    "lemo-opuscar/styles/pictogram-motion/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/pictogram-motion.mp4",
+    "start": 7.2
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/pictogram-motion"
+  },
+  {
+   "id": "opuscar-pip-simulation",
+   "name_cn": "小人模拟实验",
+   "name_en": "Blob Simulation",
+   "look_cn": "一群成团的小生物在暖色实验板上跑真实模拟，进化、传染、排队、市场，它们就是数据点。",
+   "uses": [
+    "知识解说",
+    "数据新闻"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "讲博弈、市场、传播这类原理；有趣。",
+   "doc": "lemo-opuscar/styles/pip-simulation/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/pip-simulation/STYLE.md",
+    "lemo-opuscar/styles/pip-simulation/DEMO.md",
+    "lemo-opuscar/styles/pip-simulation/demo/index.html",
+    "lemo-opuscar/styles/pip-simulation/demo/main.js",
+    "lemo-opuscar/styles/pip-simulation/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/pip-simulation.mp4",
+    "start": 42.7
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/pip-simulation"
+  },
+  {
+   "id": "opuscar-pixel-rpg",
+   "name_cn": "16-bit 像素RPG",
+   "name_en": "16-bit Pixel RPG",
+   "look_cn": "像九十年代主机 RPG：320×180 像素，有限调色板，打字对话框、菜单、存档和芯片音乐。",
+   "uses": [
+    "游戏预告",
+    "社媒短片",
+    "品牌片"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "游戏回顾、怀旧活动、趣味产品发布。",
+   "doc": "lemo-opuscar/styles/pixel-rpg/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/pixel-rpg/STYLE.md",
+    "lemo-opuscar/styles/pixel-rpg/DEMO.md",
+    "lemo-opuscar/styles/pixel-rpg/demo/index.html",
+    "lemo-opuscar/styles/pixel-rpg/demo/main.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/pixel-rpg.mp4",
+    "start": 25.2
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/pixel-rpg"
+  },
+  {
+   "id": "opuscar-pop-art",
+   "name_cn": "波普艺术",
+   "name_en": "Pop Art",
+   "look_cn": "六十年代丝网波普海报：固定在纸上的网点，粗黑线，红黄蓝平涂，套印微错位，镜头推进网点。",
+   "uses": [
+    "宣传广告",
+    "社媒短片",
+    "品牌片"
+   ],
+   "method": "代码渲染",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "日用品、品牌海报式广告；一格一个卖点。",
+   "doc": "lemo-opuscar/styles/pop-art/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/pop-art/STYLE.md",
+    "lemo-opuscar/styles/pop-art/DEMO.md",
+    "lemo-opuscar/styles/pop-art/demo/index.html",
+    "lemo-opuscar/styles/pop-art/demo/main.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/pop-art.mp4",
+    "start": 40.4
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/pop-art"
+  },
+  {
+   "id": "opuscar-precise-mechanism",
+   "name_cn": "分色机械图解",
+   "name_en": "Color-Coded Mechanism",
+   "look_cn": "真实机械三维建模后像解剖图上色：每个子系统一个平涂色，讲解部件用单一强调色，会剖开爆炸。",
+   "uses": [
+    "知识解说",
+    "产品发布"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "机器如何工作、工程产品讲解。",
+   "doc": "lemo-opuscar/styles/precise-mechanism/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/precise-mechanism/STYLE.md",
+    "lemo-opuscar/styles/precise-mechanism/DEMO.md",
+    "lemo-opuscar/styles/precise-mechanism/demo/index.html",
+    "lemo-opuscar/styles/precise-mechanism/demo/main.js",
+    "lemo-opuscar/styles/precise-mechanism/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/precise-mechanism.mp4",
+    "start": 19.0
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/precise-mechanism"
+  },
+  {
+   "id": "opuscar-printed-long-take",
+   "name_cn": "刮版画长镜头",
+   "name_en": "Scratchboard Long Take",
+   "look_cn": "刮版画质感的 3D 世界，一道红，一个不断的镜头穿过画面，深度、天气、光都是刻线。",
+   "uses": [
+    "纪录叙事",
+    "艺术动画",
+    "运镜参考"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "旅程、风景、野生动物片；一镜到底可参考。",
+   "doc": "lemo-opuscar/styles/printed-long-take/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/printed-long-take/STYLE.md",
+    "lemo-opuscar/styles/printed-long-take/DEMO.md",
+    "lemo-opuscar/styles/printed-long-take/demo/index.html",
+    "lemo-opuscar/styles/printed-long-take/demo/timeline.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/printed-long-take.mp4",
+    "start": 14.1
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/printed-long-take"
+  },
+  {
+   "id": "opuscar-risograph",
+   "name_cn": "孔版印刷",
+   "name_en": "Risograph Print",
+   "look_cn": "像孔版印刷机印出来：两三种半透明专色叠印，网点、油墨颗粒、版不对齐，暖纸底。",
+   "uses": [
+    "品牌片",
+    "社媒短片",
+    "MV音乐"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "独立品牌、生活方式、Zine 风短片。",
+   "doc": "lemo-opuscar/styles/risograph/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/risograph/STYLE.md",
+    "lemo-opuscar/styles/risograph/DEMO.md",
+    "lemo-opuscar/styles/risograph/demo/index.html",
+    "lemo-opuscar/styles/risograph/demo/main.js",
+    "lemo-opuscar/styles/risograph/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/risograph.mp4",
+    "start": 26.8
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/risograph"
+  },
+  {
+   "id": "opuscar-rubber-hose",
+   "name_cn": "1930s 橡皮管卡通",
+   "name_en": "1930s Rubber Hose Cartoon",
+   "look_cn": "黑白手绘橡皮管卡通，万物有生命，随爵士乐摇摆，弹跳球跟唱。",
+   "uses": [
+    "宣传广告",
+    "社媒短片",
+    "艺术动画"
+   ],
+   "method": "代码渲染",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "餐饮、复古广告、儿童内容；有趣有性格。",
+   "doc": "lemo-opuscar/styles/rubber-hose/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/rubber-hose/STYLE.md",
+    "lemo-opuscar/styles/rubber-hose/DEMO.md",
+    "lemo-opuscar/styles/rubber-hose/demo/index.html",
+    "lemo-opuscar/styles/rubber-hose/demo/main.js",
+    "lemo-opuscar/styles/rubber-hose/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/rubber-hose.mp4",
+    "start": 28.0
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/rubber-hose"
+  },
+  {
+   "id": "opuscar-satellite-briefing",
+   "name_cn": "卫星简报",
+   "name_en": "Satellite Briefing",
+   "look_cn": "真实卫星影像调成分析师灰，地面画白色测量线、锁定准星、范围线和一个读数，轨道到地面一次连续变焦。",
+   "uses": [
+    "知识解说",
+    "纪录叙事",
+    "数据新闻"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "气候、新闻解说、地理类；变焦镜头可参考。",
+   "doc": "lemo-opuscar/styles/satellite-briefing/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/satellite-briefing/STYLE.md",
+    "lemo-opuscar/styles/satellite-briefing/DEMO.md",
+    "lemo-opuscar/styles/satellite-briefing/demo/index.html",
+    "lemo-opuscar/styles/satellite-briefing/demo/film.js",
+    "lemo-opuscar/styles/satellite-briefing/demo/timeline.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/satellite-briefing.mp4",
+    "start": 35.4
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/satellite-briefing"
+  },
+  {
+   "id": "opuscar-scifi-toon",
+   "name_cn": "科幻情景喜剧卡通",
+   "name_en": "Sci-Fi Sitcom Toon",
+   "look_cn": "成人向科幻情景喜剧卡通：粗抖动轮廓，平涂，一对反应不一的搭档，发光传送门，一个世界一个色盘。",
+   "uses": [
+    "社媒短片",
+    "宣传广告",
+    "艺术动画"
+   ],
+   "method": "代码渲染",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "科技品牌的轻松搞笑短片、社媒段子。",
+   "doc": "lemo-opuscar/styles/scifi-toon/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/scifi-toon/STYLE.md",
+    "lemo-opuscar/styles/scifi-toon/DEMO.md",
+    "lemo-opuscar/styles/scifi-toon/demo/index.html",
+    "lemo-opuscar/styles/scifi-toon/demo/main.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/scifi-toon.mp4",
+    "start": 9.5
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/scifi-toon"
+  },
+  {
+   "id": "opuscar-scratch-film",
+   "name_cn": "胶片直刻",
+   "name_en": "Scratch Film",
+   "look_cn": "像用针在黑乳剂上刮出来的直接动画：黑底，亮的都是刮痕，线条逐帧抖动，染色透光。",
+   "uses": [
+    "艺术动画",
+    "MV音乐",
+    "游戏预告"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "艺术短片、MV、悬念预告。",
+   "doc": "lemo-opuscar/styles/scratch-film/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/scratch-film/STYLE.md",
+    "lemo-opuscar/styles/scratch-film/DEMO.md",
+    "lemo-opuscar/styles/scratch-film/demo/index.html"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/scratch-film.mp4",
+    "start": 37.2
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/scratch-film"
+  },
+  {
+   "id": "opuscar-security-xray",
+   "name_cn": "安检 X 光",
+   "name_en": "Security X-ray",
+   "look_cn": "通过安检台看世界：只有双能 X 光图，不同材料有固定颜色，轮廓来自厚度。",
+   "uses": [
+    "知识解说",
+    "宣传广告",
+    "纪录叙事"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "产品内部结构展示、\"里面有什么\"类广告。",
+   "doc": "lemo-opuscar/styles/security-xray/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/security-xray/STYLE.md",
+    "lemo-opuscar/styles/security-xray/DEMO.md",
+    "lemo-opuscar/styles/security-xray/demo/index.html",
+    "lemo-opuscar/styles/security-xray/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/security-xray.mp4",
+    "start": 14.6
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/security-xray"
+  },
+  {
+   "id": "opuscar-shadow-puppet",
+   "name_cn": "皮影戏",
+   "name_en": "Shadow Puppetry",
+   "look_cn": "中国皮影戏：半透明染色皮影，像花边雕刻，贴在棉布幕上由油灯从后打亮。",
+   "uses": [
+    "艺术动画",
+    "品牌片",
+    "纪录叙事"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "民俗、非遗、节庆宣传。",
+   "doc": "lemo-opuscar/styles/shadow-puppet/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/shadow-puppet/STYLE.md",
+    "lemo-opuscar/styles/shadow-puppet/DEMO.md",
+    "lemo-opuscar/styles/shadow-puppet/demo/index.html",
+    "lemo-opuscar/styles/shadow-puppet/demo/main.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/shadow-puppet.mp4",
+    "start": 19.8
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/shadow-puppet"
+  },
+  {
+   "id": "opuscar-silent-film",
+   "name_cn": "1920s 默片",
+   "name_en": "1920s Silent Film",
+   "look_cn": "版画式默片：墨线加银灰淡彩，4:3 放映画面闪烁摇晃，幕布，字幕卡代替人声，钢琴伴奏。",
+   "uses": [
+    "品牌片",
+    "艺术动画",
+    "社媒短片"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "复古品牌、喜剧小品；字幕卡适合不配音的短片。",
+   "doc": "lemo-opuscar/styles/silent-film/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/silent-film/STYLE.md",
+    "lemo-opuscar/styles/silent-film/DEMO.md",
+    "lemo-opuscar/styles/silent-film/demo/index.html",
+    "lemo-opuscar/styles/silent-film/demo/main.js",
+    "lemo-opuscar/styles/silent-film/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/silent-film.mp4",
+    "start": 37.0
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/silent-film"
+  },
+  {
+   "id": "opuscar-silhouette-rhythm",
+   "name_cn": "剪影律动",
+   "name_en": "Silhouette Rhythm",
+   "look_cn": "纯黑剪影配饱和的落日色，每拍换姿势，关键拍全体定格只有天空在动，水面是第二块画布。",
+   "uses": [
+    "MV音乐",
+    "宣传广告",
+    "片头片尾"
+   ],
+   "method": "代码渲染",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "运动、团队、节庆开场；节奏强。",
+   "doc": "lemo-opuscar/styles/silhouette-rhythm/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/silhouette-rhythm/STYLE.md",
+    "lemo-opuscar/styles/silhouette-rhythm/DEMO.md",
+    "lemo-opuscar/styles/silhouette-rhythm/demo/index.html",
+    "lemo-opuscar/styles/silhouette-rhythm/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/silhouette-rhythm.mp4",
+    "start": 35.0
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/silhouette-rhythm"
+  },
+  {
+   "id": "opuscar-silkscreen-poster",
+   "name_cn": "丝印旅行海报",
+   "name_en": "Silkscreen Travel Poster",
+   "look_cn": "丝印旅行海报：4 到 6 层不透明平涂，色阶代替渐变，套印漏出纸白缝，信息一层一拍出现。",
+   "uses": [
+    "宣传广告",
+    "品牌片",
+    "片头片尾"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "旅游、活动、目的地宣传；每层一个卖点。",
+   "doc": "lemo-opuscar/styles/silkscreen-poster/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/silkscreen-poster/STYLE.md",
+    "lemo-opuscar/styles/silkscreen-poster/DEMO.md",
+    "lemo-opuscar/styles/silkscreen-poster/demo/index.html",
+    "lemo-opuscar/styles/silkscreen-poster/demo/main.js",
+    "lemo-opuscar/styles/silkscreen-poster/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/silkscreen-poster.mp4",
+    "start": 42.5
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/silkscreen-poster"
+  },
+  {
+   "id": "opuscar-sketchnote",
+   "name_cn": "视觉笔记",
+   "name_en": "Sketchnote",
+   "look_cn": "点阵纸上的视觉笔记：黑针管笔写画，灰马克笔加体积，黄笔标出唯一重点，横幅和圆角框箭头。",
+   "uses": [
+    "知识解说",
+    "社媒短片"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "讲座总结、要点梳理；亲切好读。",
+   "doc": "lemo-opuscar/styles/sketchnote/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/sketchnote/STYLE.md",
+    "lemo-opuscar/styles/sketchnote/DEMO.md",
+    "lemo-opuscar/styles/sketchnote/demo/index.html"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/sketchnote.mp4",
+    "start": 46.7
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/sketchnote"
+  },
+  {
+   "id": "opuscar-spreadsheet",
+   "name_cn": "表格动画",
+   "name_en": "Spreadsheet Film",
+   "look_cn": "整部片在一个表格窗口里：单元格是像素，条件格式画图，公式栏念台词，镜头是表格的缩放。",
+   "uses": [
+    "知识解说",
+    "数据新闻",
+    "社媒短片"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "财务、成本、数据素养类的趣味讲解。",
+   "doc": "lemo-opuscar/styles/spreadsheet/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/spreadsheet/STYLE.md",
+    "lemo-opuscar/styles/spreadsheet/DEMO.md",
+    "lemo-opuscar/styles/spreadsheet/demo/index.html"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/spreadsheet.mp4",
+    "start": 45.3
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/spreadsheet"
+  },
+  {
+   "id": "opuscar-spy-titles",
+   "name_cn": "60s 间谍片头",
+   "name_en": "60s Spy Title Sequence",
+   "look_cn": "剪纸四色的 007 式片头：剪影穿过由字幕搭成的场景，每个铜管音一次切，标题拼出来。",
+   "uses": [
+    "片头片尾",
+    "宣传广告",
+    "游戏预告"
+   ],
+   "method": "代码渲染",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "活动开场、预告片、系列片头。",
+   "doc": "lemo-opuscar/styles/spy-titles/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/spy-titles/STYLE.md",
+    "lemo-opuscar/styles/spy-titles/DEMO.md",
+    "lemo-opuscar/styles/spy-titles/demo/index.html",
+    "lemo-opuscar/styles/spy-titles/demo/main.js",
+    "lemo-opuscar/styles/spy-titles/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/spy-titles.mp4",
+    "start": 24.5
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/spy-titles"
+  },
+  {
+   "id": "opuscar-stained-glass",
+   "name_cn": "彩色玻璃窗",
+   "name_en": "Stained Glass",
+   "look_cn": "黑暗石厅里的中世纪彩色玻璃窗，只有阳光照到处才活，光是时钟、镜头和故事。",
+   "uses": [
+    "艺术动画",
+    "品牌片",
+    "纪录叙事"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "传说、遗产、节日故事；庄重。",
+   "doc": "lemo-opuscar/styles/stained-glass/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/stained-glass/STYLE.md",
+    "lemo-opuscar/styles/stained-glass/DEMO.md",
+    "lemo-opuscar/styles/stained-glass/demo/index.html",
+    "lemo-opuscar/styles/stained-glass/demo/main.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/stained-glass.mp4",
+    "start": 38.7
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/stained-glass"
+  },
+  {
+   "id": "opuscar-stick-explainer",
+   "name_cn": "火柴人讲解",
+   "name_en": "Stick-figure Explainer",
+   "look_cn": "暖纸上的火柴人，一种强调色，人站在\"系统线\"上互相反应和牵手，手连成线、环、形状。",
+   "uses": [
+    "知识解说",
+    "社媒短片"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "讲网络、社群、数据对比；简单明了。",
+   "doc": "lemo-opuscar/styles/stick-explainer/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/stick-explainer/STYLE.md",
+    "lemo-opuscar/styles/stick-explainer/DEMO.md",
+    "lemo-opuscar/styles/stick-explainer/demo/index.html"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/stick-explainer.mp4",
+    "start": 7.5
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/stick-explainer"
+  },
+  {
+   "id": "opuscar-swiss-motion",
+   "name_cn": "瑞士动态排版",
+   "name_en": "Swiss Motion Graphics",
+   "look_cn": "瑞士国际主义排版动起来：模块网格、一种字体、一个信号色，运动精确得像印刷机。",
+   "uses": [
+    "品牌片",
+    "片头片尾",
+    "宣传广告"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "品牌识别、活动、设计类；专业冷静，最适合做品牌系统片头。",
+   "doc": "lemo-opuscar/styles/swiss-motion/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/swiss-motion/STYLE.md",
+    "lemo-opuscar/styles/swiss-motion/DEMO.md",
+    "lemo-opuscar/styles/swiss-motion/demo/index.html",
+    "lemo-opuscar/styles/swiss-motion/demo/main.js",
+    "lemo-opuscar/styles/swiss-motion/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/swiss-motion.mp4",
+    "start": 29.7
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/swiss-motion"
+  },
+  {
+   "id": "opuscar-teardown",
+   "name_cn": "产品拆解",
+   "name_en": "Exploded Teardown",
+   "look_cn": "用 CAD、PCB 和物料表造出真实产品，棚拍灯光下沿一条轴拆开，镜头在各层间穿行，零件标上真实参数，再合上。",
+   "uses": [
+    "产品发布",
+    "宣传广告",
+    "知识解说"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "硬件新品发布的爆款镜头；拆开展示做工和参数。",
+   "doc": "lemo-opuscar/styles/teardown/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/teardown/STYLE.md",
+    "lemo-opuscar/styles/teardown/DEMO.md",
+    "lemo-opuscar/styles/teardown/demo/index.html"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/teardown.mp4",
+    "start": 7.8
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/teardown"
+  },
+  {
+   "id": "opuscar-telestrator",
+   "name_cn": "体育战术板",
+   "name_en": "Sports Telestrator",
+   "look_cn": "电视足球分析画面：播放、倒带、冻结，在转播画面上画圈、箭头和红色空档区，再压平成战术板。",
+   "uses": [
+    "知识解说",
+    "数据新闻",
+    "社媒短片"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "画中画放数字人当解说嘉宾",
+   "ad_tip_cn": "赛事复盘、竞品对比解说；数字人当解说嘉宾，在画面上标记重点。",
+   "doc": "lemo-opuscar/styles/telestrator/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/telestrator/STYLE.md",
+    "lemo-opuscar/styles/telestrator/DEMO.md",
+    "lemo-opuscar/styles/telestrator/demo/index.html"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/telestrator.mp4",
+    "start": 11.6
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/telestrator"
+  },
+  {
+   "id": "opuscar-text-flash-cuts",
+   "name_cn": "文字闪切",
+   "name_en": "Text Flash Cuts",
+   "look_cn": "早年先锋电视动画的文字闪切：宋体大标题卡切入两到九帧，几何化建筑，红黑白三色，剪影或极端特写。",
+   "uses": [
+    "游戏预告",
+    "片头片尾",
+    "宣传广告"
+   ],
+   "method": "代码渲染",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "悬疑预告、宣言片、片头；冲击力强。",
+   "doc": "lemo-opuscar/styles/text-flash-cuts/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/text-flash-cuts/STYLE.md",
+    "lemo-opuscar/styles/text-flash-cuts/DEMO.md",
+    "lemo-opuscar/styles/text-flash-cuts/demo/index.html",
+    "lemo-opuscar/styles/text-flash-cuts/demo/main.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/text-flash-cuts.mp4",
+    "start": 36.3
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/text-flash-cuts"
+  },
+  {
+   "id": "opuscar-thermal-camera",
+   "name_cn": "热成像",
+   "name_en": "Thermal Camera",
+   "look_cn": "通过热成像仪看世界：低分辨率带噪点，铁红色调，亮度代表温度，屏上有色标、测温点、区域框。",
+   "uses": [
+    "知识解说",
+    "宣传广告",
+    "纪录叙事"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "建筑能耗、电气设备检查类；展示隐形问题。",
+   "doc": "lemo-opuscar/styles/thermal-camera/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/thermal-camera/STYLE.md",
+    "lemo-opuscar/styles/thermal-camera/DEMO.md",
+    "lemo-opuscar/styles/thermal-camera/demo/index.html"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/thermal-camera.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/thermal-camera"
+  },
+  {
+   "id": "opuscar-tilt-shift",
+   "name_cn": "移轴微缩",
+   "name_en": "Tilt-Shift Miniature",
+   "look_cn": "从高处用倾斜镜头和延时拍摄真实场景，整个世界像桌上模型。",
+   "uses": [
+    "品牌片",
+    "宣传广告",
+    "纪录叙事"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "城市宣传、楼盘、交通；一镜到底视觉有趣。",
+   "doc": "lemo-opuscar/styles/tilt-shift/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/tilt-shift/STYLE.md",
+    "lemo-opuscar/styles/tilt-shift/DEMO.md",
+    "lemo-opuscar/styles/tilt-shift/demo/index.html",
+    "lemo-opuscar/styles/tilt-shift/demo/main.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/tilt-shift.mp4",
+    "start": 20.8
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/tilt-shift"
+  },
+  {
+   "id": "opuscar-transit-map",
+   "name_cn": "地铁线路图",
+   "name_en": "Transit Map",
+   "look_cn": "印在纸上的地铁示意图：线路只走八个方向，白站点，黑框换乘胶囊，发光笔尖画线，真实透视镜头。",
+   "uses": [
+    "数据新闻",
+    "知识解说",
+    "品牌片"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "网络、增长历程、业务布局图；节点串联。",
+   "doc": "lemo-opuscar/styles/transit-map/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/transit-map/STYLE.md",
+    "lemo-opuscar/styles/transit-map/DEMO.md",
+    "lemo-opuscar/styles/transit-map/demo/index.html",
+    "lemo-opuscar/styles/transit-map/demo/film.js",
+    "lemo-opuscar/styles/transit-map/demo/timeline.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/transit-map.mp4",
+    "start": 34.2
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/transit-map"
+  },
+  {
+   "id": "opuscar-ukiyoe",
+   "name_cn": "浮世绘",
+   "name_en": "Ukiyo-e",
+   "look_cn": "江户木版画活起来：平涂色块、刻线、渐变天空、纸的质感，镜头像卷轴展开。",
+   "uses": [
+    "艺术动画",
+    "纪录叙事",
+    "MV音乐"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "日本文化、旅行、诗意内容。",
+   "doc": "lemo-opuscar/styles/ukiyoe/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/ukiyoe/STYLE.md",
+    "lemo-opuscar/styles/ukiyoe/DEMO.md",
+    "lemo-opuscar/styles/ukiyoe/demo/index.html",
+    "lemo-opuscar/styles/ukiyoe/demo/main.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/ukiyoe.mp4",
+    "start": 24.4
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/ukiyoe"
+  },
+  {
+   "id": "opuscar-urban-sketch",
+   "name_cn": "钢笔淡彩",
+   "name_en": "Urban Sketch · Pen & Wash",
+   "look_cn": "现场写生页：棕褐色针管笔线抖动不闭合，水彩松松盖上，色略偏线，边缘融进奶油冷压纸。",
+   "uses": [
+    "品牌片",
+    "知识解说",
+    "纪录叙事"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "城市、旅行、建筑、生活方式品牌。",
+   "doc": "lemo-opuscar/styles/urban-sketch/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/urban-sketch/STYLE.md",
+    "lemo-opuscar/styles/urban-sketch/DEMO.md",
+    "lemo-opuscar/styles/urban-sketch/demo/index.html",
+    "lemo-opuscar/styles/urban-sketch/demo/main.js",
+    "lemo-opuscar/styles/urban-sketch/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/urban-sketch.mp4",
+    "start": 14.2
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/urban-sketch"
+  },
+  {
+   "id": "opuscar-vintage-collage",
+   "name_cn": "复古版画拼贴",
+   "name_en": "Vintage Engraving Collage",
+   "look_cn": "杂志拼贴：公版版画、邮票、旧照片剪出白边，放在撕开的平涂纸上，用逐二帧剪纸动画移动。",
+   "uses": [
+    "知识解说",
+    "纪录叙事",
+    "品牌片"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "讲物件历史、观念故事、收藏。",
+   "doc": "lemo-opuscar/styles/vintage-collage/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/vintage-collage/STYLE.md",
+    "lemo-opuscar/styles/vintage-collage/DEMO.md",
+    "lemo-opuscar/styles/vintage-collage/demo/index.html"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/vintage-collage.mp4",
+    "start": 7.6
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/vintage-collage"
+  },
+  {
+   "id": "opuscar-visual-investigation",
+   "name_cn": "视觉调查",
+   "name_en": "Visual Investigation",
+   "look_cn": "冷调调查桌：同一事件的影像、照片、文件、声音、地图放在同一条时钟上互相印证，时间戳和秒表入画。",
+   "uses": [
+    "纪录叙事",
+    "知识解说",
+    "数据新闻"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "事实核查、事件还原、事故报告。",
+   "doc": "lemo-opuscar/styles/visual-investigation/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/visual-investigation/STYLE.md",
+    "lemo-opuscar/styles/visual-investigation/DEMO.md",
+    "lemo-opuscar/styles/visual-investigation/demo/index.html"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/visual-investigation.mp4",
+    "start": 1.8
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/visual-investigation"
+  },
+  {
+   "id": "opuscar-watercolor",
+   "name_cn": "水彩笔刷",
+   "name_en": "Watercolor Brush",
+   "look_cn": "会自己画的手绘日记页：半透明笔触加枯笔飞白，暖棉纸，手写批注，不用矢量线。",
+   "uses": [
+    "知识解说",
+    "纪录叙事",
+    "艺术动画"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "自然、旅行、科普。",
+   "doc": "lemo-opuscar/styles/watercolor/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/watercolor/STYLE.md",
+    "lemo-opuscar/styles/watercolor/DEMO.md",
+    "lemo-opuscar/styles/watercolor/demo/index.html",
+    "lemo-opuscar/styles/watercolor/demo/main.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/watercolor.mp4",
+    "start": 66.0
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/watercolor"
+  },
+  {
+   "id": "opuscar-white-model",
+   "name_cn": "白模投影",
+   "name_en": "Projection-Mapped Model",
+   "look_cn": "白色城市体块模型立在暗室台座上，投影机把数据当光涂上去，一次一层。",
+   "uses": [
+    "数据新闻",
+    "品牌片",
+    "知识解说"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "城市规划、展会、城市数据展示。",
+   "doc": "lemo-opuscar/styles/white-model/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/white-model/STYLE.md",
+    "lemo-opuscar/styles/white-model/DEMO.md",
+    "lemo-opuscar/styles/white-model/demo/index.html",
+    "lemo-opuscar/styles/white-model/demo/main.js",
+    "lemo-opuscar/styles/white-model/demo/timeline.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/white-model.mp4",
+    "start": 28.4
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/white-model"
+  },
+  {
+   "id": "opuscar-whiteboard",
+   "name_cn": "白板讲解",
+   "name_en": "Whiteboard Explainer",
+   "look_cn": "一块反光白板上现场书写：单线手写按笔划出，无手的浮动笔，磁贴可移，擦除可倒带，镜头在板上移动。",
+   "uses": [
+    "知识解说",
+    "宣传广告",
+    "数字人口播"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "半身数字人站在白板旁讲解",
+   "ad_tip_cn": "通用讲解类宣传；数字人站白板旁，一边讲一边写画，易上手。",
+   "doc": "lemo-opuscar/styles/whiteboard/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/whiteboard/STYLE.md",
+    "lemo-opuscar/styles/whiteboard/DEMO.md",
+    "lemo-opuscar/styles/whiteboard/demo/index.html",
+    "lemo-opuscar/styles/whiteboard/demo/main.js",
+    "lemo-opuscar/styles/whiteboard/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/whiteboard.mp4",
+    "start": 53.5
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/whiteboard"
+  },
+  {
+   "id": "opuscar-woodcut",
+   "name_cn": "木刻版画",
+   "name_en": "Woodcut Print",
+   "look_cn": "会自己雕刻的木刻版画：整幅是黑木块，光只在刀刻处，最多一色，只给燃烧的东西。",
+   "uses": [
+    "宣传广告",
+    "品牌片",
+    "艺术动画"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "民间故事、手作品牌、新书预告。",
+   "doc": "lemo-opuscar/styles/woodcut/STYLE.md",
+   "files": [
+    "lemo-opuscar/styles/woodcut/STYLE.md",
+    "lemo-opuscar/styles/woodcut/DEMO.md",
+    "lemo-opuscar/styles/woodcut/demo/index.html",
+    "lemo-opuscar/styles/woodcut/demo/main.js",
+    "lemo-opuscar/styles/woodcut/demo/film.js"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "_films/woodcut.mp4",
+    "start": 47.1
+   },
+   "upstream_url": "https://github.com/lemomo-ai/lemo-opuscar/tree/main/styles/woodcut"
+  }
+ ]
+}

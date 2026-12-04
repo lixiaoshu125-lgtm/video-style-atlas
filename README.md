@@ -1,0 +1,63 @@
+# 视频风格图鉴（video-style-atlas）
+
+把网上开源、可靠的视频风格整合成一个**看板 + AI 插件**：做宣传广告、产品发布片、数字人视频时，先在看板上看预览挑风格，再跟 AI 说卡号，AI 通过插件读到这个风格的完整做法，按你的主题出片。
+
+思路来自 [得鹿梦鱼「梦鱼图鉴」](https://www.youtube.com/watch?v=D22NyBhQS-4)（2026-12-03 看）：第一步做本地可视化看板（每张卡有循环预览，背后是完整的导演笔记），第二步打包成 MCP 插件装进 AI 客户端。
+
+## 收了哪些（`sources.json`）
+
+| 来源 | 星数 | 有什么 | 许可 |
+|---|---|---|---|
+| [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 25k | 99 种代码做片风格（含玻璃产品、发布会、新闻包装、HUD…） | 文档 CC BY-NC 4.0（自己和合作方做片可用，含商业片）；演示片 CC BY 4.0；代码 MIT |
+| [花叔 huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) | 8.2k | 36 种艺术风格 + 9 种解说语法（含讲解员口播） | MIT |
+| [html-video](https://github.com/nexu-io/html-video) | 5k | HTML 视频模板（产品宣传、数据、社媒） | Apache-2.0 |
+| [mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15) | 4.4k | 15 种 MG 动效风格 | MIT |
+| [digital-human-koubo](https://github.com/andyhuo520/digital-human-koubo) | 2.3k | 中文数字人口播剪辑风格 + 包装组件 | MIT |
+| [hyperframes-launches](https://github.com/heygen-com/hyperframes-launches) | 744 | HeyGen 真实产品发布片工程 | Apache-2.0 |
+| [Seedance 2.5 运镜库](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) | 459 | 137 种电影运镜 + 参考小视频 | MIT |
+| [Seedance 2.5 提示词精选](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills) | 281 | 100 多条视频模型提示词 | CC BY 4.0 |
+
+挑选标准：星数高或官方出品、许可证写清楚、每种风格有成片预览或完整说明。没收的和原因也写在 `sources.json`。
+
+**来源仓库不放进本仓库**（`sources/` 不提交）：本仓库只放我们自己写的中文目录、预览小片和插件，用的时候按 `sources.json` 拉到本机，插件从本机读原文。这样也守住 Opuscar 文档「不再分发」的许可。
+
+## 第一次用（新电脑）
+
+```powershell
+cd C:\Users\langh\repos\video-style-atlas
+python -I -X utf8 tools/fetch_sources.py      # 拉来源仓库（约 4 GB）
+python -I -X utf8 tools/build_catalog.py      # 合目录、补预览
+claude mcp add --scope user video-style-atlas -- python -I -X utf8 C:\Users\langh\repos\video-style-atlas\mcp\server.py
+```
+
+看板：`python -I -X utf8 tools/serve.py`，浏览器开 `http://127.0.0.1:8770/site/index.html`。
+
+## 怎么用
+
+1. **我挑你做**：看板里看中一张卡，跟 AI 说「用风格图鉴里的 `opuscar-glass-product` 给我们的耳机做一条 15 秒广告」。
+2. **你挑我看**：把主题或脚本丢给 AI：「去风格图鉴挑 3 个合适的，列卡名和理由」，回看板看预览拍板。
+3. **混着用**：「A 的文字 + B 的配色 + C 的动效」，或前半段 A、后半段 B。
+
+插件有 4 个工具：`search_styles`（按主题 / 用途 / 能不能放数字人搜）、`get_style`（取完整做法和风格文档原文）、`mix_styles`（混搭）、`list_facets`（有哪些分类）。AI 端的用法写在 [给AI用.md](给AI用.md)。
+
+## 目录
+
+| 什么 | 在哪 |
+|---|---|
+| 来源清单 | `sources.json` |
+| 每个来源整理成的风格清单（中文，我们写的） | `tools/adapters/<来源>.json`，格式见 `tools/adapters/SCHEMA.md` |
+| 总目录（插件读） | `catalog.json`（`tools/build_catalog.py` 生成） |
+| 看板 | `site/index.html`，数据 `site/catalog.js`，预览 `site/media/` |
+| 插件 | `mcp/server.py`（只用 Python 标准库，不用装包） |
+
+## 加一个来源
+
+1. 在 `sources.json` 加一条（仓库、星数、许可、署名），跑 `fetch_sources.py`。
+2. 照 `tools/adapters/SCHEMA.md` 写 `tools/adapters/<来源>.json`（可以派子代理读仓库整理）。
+3. 跑 `build_catalog.py`（会检查路径、补预览），刷新看板看一眼，提交推送。
+
+## 用风格做片的规矩
+
+- 只学风格的做法，构图、角色、文案按自己的主题重新设计，不照搬演示片内容；成片里不放上游的品牌、角色（如 Opuscar 片里的 Clawd）和第三方商标。
+- 先出静图或 3–4 秒小样，认可再做整条。
+- 用视频模型（Seedance 等，要花钱）的风格，先报哪几段、多少钱，等同意再出。

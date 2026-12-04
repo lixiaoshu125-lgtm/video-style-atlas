@@ -1,0 +1,5 @@
+# 来源仓库和下载的演示片只放本机（约 4 GB；Opuscar 文档许可不允许再分发）
+sources/
+__pycache__/
+# 这支演示片里有 Anthropic 的 Clawd 形象和第三方界面，Opuscar 的许可不覆盖，预览只留本机
+site/media/opuscar-living-screencast.*

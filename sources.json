@@ -1,0 +1,34 @@
+{
+ "_说明": "风格图鉴整合的开源来源。tools/fetch_sources.py 按这份清单克隆到 sources/（不进本仓库）。挑选标准：GitHub 星数高或官方出品、许可证写清楚、每种风格有成片预览或完整说明。2026-12-04 核对。",
+ "sources": [
+  {"key": "opuscar", "name": "Lemo-Opuscar", "repo": "lemomo-ai/lemo-opuscar", "dir": "lemo-opuscar", "stars": 25076,
+   "license": "文档 CC BY-NC 4.0（另许可：自己和合作方做片可照着用，含商业片；不能把文档再分发或卖）；演示片 CC BY 4.0；代码 MIT",
+   "credit": "Lemo-Opuscar by Lemomo (LemoLab), https://github.com/lemomo-ai/lemo-opuscar",
+   "what": "99 种用代码做片的风格，每种有风格提示词 STYLE.md + 演示片 + 演示代码"},
+  {"key": "opuscar-films", "name": "Lemo-Opuscar 演示片", "repo": "lemomo-ai/lemo-opuscar-films", "dir": null, "stars": 15,
+   "license": "CC BY 4.0", "credit": "Lemo-Opuscar by Lemomo (LemoLab), CC BY 4.0",
+   "what": "99 支 720p 演示片，看板预览从这里剪（只下到 sources/_films/）"},
+  {"key": "mg", "name": "mg-styles-15", "repo": "Vincentwei1021/mg-styles-15", "dir": "mg-styles-15", "stars": 4463,
+   "license": "MIT", "credit": "mg-styles-15 by Vincentwei1021", "what": "15 种 MG 动效风格：提示词 + 演示片 + 源码"},
+  {"key": "huashu", "name": "花叔艺术动画 huashu-art-motion", "repo": "alchaincyf/huashu-art-motion", "dir": "huashu-art-motion", "stars": 8202,
+   "license": "MIT", "credit": "huashu-art-motion by alchaincyf (花叔)", "what": "36 种实做艺术风格 + 9 种解说动画语法（含讲解员口播）"},
+  {"key": "launches", "name": "HeyGen 发布片 hyperframes-launches", "repo": "heygen-com/hyperframes-launches", "dir": "hyperframes-launches", "stars": 744,
+   "license": "Apache-2.0", "credit": "hyperframes-launches by HeyGen", "what": "HeyGen 真实产品发布片的 HTML 工程"},
+  {"key": "htmlvideo", "name": "html-video", "repo": "nexu-io/html-video", "dir": "html-video", "stars": 4981,
+   "license": "Apache-2.0", "credit": "html-video by nexu-io", "what": "约 21 套 HTML 视频模板（产品宣传、数据、社媒、动态文字）"},
+  {"key": "koubo", "name": "数字人口播 digital-human-koubo", "repo": "andyhuo520/digital-human-koubo", "dir": "digital-human-koubo", "stars": 2307,
+   "license": "MIT", "credit": "digital-human-koubo by andyhuo520", "what": "中文数字人口播：5 种剪辑风格 + 48 个包装组件"},
+  {"key": "seedcam", "name": "Seedance 2.5 运镜库", "repo": "sirioberati/ai-filmmaking-camera-control-seedance-2-5", "dir": "ai-filmmaking-camera-control-seedance-2-5", "stars": 459,
+   "license": "MIT（3D 资产 CC0）", "credit": "ai-filmmaking-camera-control-seedance-2-5 by sirioberati", "what": "137 种电影运镜模板，带参考小视频"},
+  {"key": "seedprompt", "name": "Seedance 2.5 提示词精选", "repo": "AtlasCloudAI/awesome-seedance-2.5-prompts-skills", "dir": "awesome-seedance-2.5-prompts-skills", "stars": 281,
+   "license": "CC BY 4.0", "credit": "awesome-seedance-2.5-prompts-skills by AtlasCloudAI, CC BY 4.0", "what": "100 多条 Seedance 2.5 提示词 + 示例视频"}
+ ],
+ "没收的": [
+  {"repo": "songguoxs/awesome-video-prompts", "why": "601 星但没有许可证"},
+  {"repo": "LichAmnesia/awesome-ad-video-prompts", "why": "85 星，广告提示词，热度低，以后可加"},
+  {"repo": "ali-abassi/remotion-templates", "why": "1000 个模板但没有许可证"},
+  {"repo": "reactvideoeditor/remotion-templates", "why": "没有许可证"},
+  {"repo": "met4citizen/TalkingHead", "why": "3D 口型引擎，不是风格库"},
+  {"repo": "zhgarylu/claude-video", "why": "Opuscar 的二改版，66 星"}
+ ]
+}

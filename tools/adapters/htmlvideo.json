@@ -1,0 +1,634 @@
+{
+ "source": "htmlvideo",
+ "styles": [
+  {
+   "id": "htmlvideo-frame-bold-poster",
+   "name_cn": "七十年代欧式海报",
+   "name_en": "Bold Poster",
+   "look_cn": "仿七十年代欧洲印刷海报：红色细线画出，巨大衬线数字旋转落下，三行标题各自倾斜升起，斜体小字淡入，墨色底线收尾。",
+   "uses": [
+    "品牌片",
+    "片头片尾",
+    "宣传广告"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "三五个字要像杂志封面那样砸出来时用它，适合品牌宣言、发布会主题页。",
+   "doc": "html-video/templates/frame-bold-poster/SKILL.md",
+   "files": [
+    "html-video/templates/frame-bold-poster/source/index.html",
+    "html-video/templates/frame-bold-poster/template.html-video.yaml",
+    "html-video/templates/frame-bold-poster/SKILL.md"
+   ],
+   "preview": {
+    "type": "image",
+    "path": "html-video/templates/frame-bold-poster/preview.png",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/nexu-io/html-video/tree/main/templates/frame-bold-poster"
+  },
+  {
+   "id": "htmlvideo-frame-bold-signal",
+   "name_cn": "深底橙卡章节页",
+   "name_en": "Bold Signal",
+   "look_cn": "深色渐变底，大号章节数字滚入，导航面包屑淡出，一张亮橙色卡片从右侧滑入，标题升起；自信、冲击力强。",
+   "uses": [
+    "产品发布",
+    "片头片尾",
+    "知识解说"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "做章节分隔或发布会一句话主张，橙卡配深底很醒目，可套在长片的每一章前。",
+   "doc": "html-video/templates/frame-bold-signal/SKILL.md",
+   "files": [
+    "html-video/templates/frame-bold-signal/source/index.html",
+    "html-video/templates/frame-bold-signal/template.html-video.yaml",
+    "html-video/templates/frame-bold-signal/SKILL.md"
+   ],
+   "preview": {
+    "type": "image",
+    "path": "html-video/templates/frame-bold-signal/preview.png",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/nexu-io/html-video/tree/main/templates/frame-bold-signal"
+  },
+  {
+   "id": "htmlvideo-frame-build-minimal",
+   "name_cn": "极简留白奢感页",
+   "name_en": "Build Minimal",
+   "look_cn": "超细黑体单词逐字显现，一条暖金细线延伸，极细指示点缓缓呼吸；七成以上留白，安静、高级。",
+   "uses": [
+    "品牌片",
+    "片头片尾",
+    "产品发布"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "高端产品用一个词一条金线收尾，不加多余元素；适合珠宝、护肤、奢侈品类片头。",
+   "doc": "html-video/templates/frame-build-minimal/SKILL.md",
+   "files": [
+    "html-video/templates/frame-build-minimal/source/index.html",
+    "html-video/templates/frame-build-minimal/template.html-video.yaml",
+    "html-video/templates/frame-build-minimal/SKILL.md"
+   ],
+   "preview": {
+    "type": "image",
+    "path": "html-video/templates/frame-build-minimal/preview.png",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/nexu-io/html-video/tree/main/templates/frame-build-minimal"
+  },
+  {
+   "id": "htmlvideo-frame-creative-voltage",
+   "name_cn": "电光蓝错位标题",
+   "name_en": "Creative Voltage",
+   "look_cn": "电光蓝与深色面板错位滑入，标题上升且有一个字只描边，手写体用笔画自己写出来并扫过下划线；活泼复古又现代。",
+   "uses": [
+    "宣传广告",
+    "社媒短片",
+    "片头片尾"
+   ],
+   "method": "代码渲染",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "活动或新品标题要有人味时，手写那一笔最加分；适合年轻品牌和活动预热。",
+   "doc": "html-video/templates/frame-creative-voltage/SKILL.md",
+   "files": [
+    "html-video/templates/frame-creative-voltage/source/index.html",
+    "html-video/templates/frame-creative-voltage/template.html-video.yaml",
+    "html-video/templates/frame-creative-voltage/SKILL.md"
+   ],
+   "preview": {
+    "type": "image",
+    "path": "html-video/templates/frame-creative-voltage/preview.png",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/nexu-io/html-video/tree/main/templates/frame-creative-voltage"
+  },
+  {
+   "id": "htmlvideo-frame-data-chart-nyt",
+   "name_cn": "纽约时报风数据图",
+   "name_en": "NYT Data Chart",
+   "look_cn": "报刊式编辑排版的动画柱状图，数字计数器滚动，带标注数据点和出处行；白底黑字，克制可信。",
+   "uses": [
+    "数据新闻",
+    "知识解说",
+    "宣传广告"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "图表占左侧三分之二，右侧留位放主讲人半身",
+   "ad_tip_cn": "要用数字说服人时用，一个数字配一句结论；口播稿里的数据可直接换成这种图。",
+   "doc": "html-video/templates/frame-data-chart-nyt/SKILL.md",
+   "files": [
+    "html-video/templates/frame-data-chart-nyt/source/index.html",
+    "html-video/templates/frame-data-chart-nyt/template.html-video.yaml",
+    "html-video/templates/frame-data-chart-nyt/SKILL.md"
+   ],
+   "preview": {
+    "type": "image",
+    "path": "html-video/docs/assets/templates/frame-data-chart-nyt.png",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/nexu-io/html-video/tree/main/templates/frame-data-chart-nyt"
+  },
+  {
+   "id": "htmlvideo-frame-data-rollup",
+   "name_cn": "数字滚动柱图",
+   "name_en": "Data Rollup",
+   "look_cn": "柱子用弹簧物理从零长到真实数据，数字同步从0滚到目标值；是原生Remotion数据动画，数字会活起来。",
+   "uses": [
+    "数据新闻",
+    "知识解说",
+    "宣传广告"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "数据帧下方或右侧留位放数字人",
+   "ad_tip_cn": "一屏只放一组关键对比，让数字滚起来比静态图更抓眼；适合业绩、对比类卖点。",
+   "doc": "html-video/templates/frame-data-rollup/SKILL.md",
+   "files": [
+    "html-video/templates/frame-data-rollup/source/entry.ts",
+    "html-video/templates/frame-data-rollup/template.html-video.yaml",
+    "html-video/templates/frame-data-rollup/SKILL.md"
+   ],
+   "preview": {
+    "type": "image",
+    "path": "html-video/templates/frame-data-rollup/preview.png",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/nexu-io/html-video/tree/main/templates/frame-data-rollup"
+  },
+  {
+   "id": "htmlvideo-frame-decision-tree",
+   "name_cn": "决策分支流程图",
+   "name_en": "Decision Tree",
+   "look_cn": "白底点阵，带分支路径的动画流程图，节点用粉色、肉色柱色块，一步步展开分叉；清晰的讲解图风格。",
+   "uses": [
+    "知识解说",
+    "宣传广告"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "流程图放右侧，左侧画中画讲解",
+   "ad_tip_cn": "做怎么选、怎么办类讲解，逐分支点亮；可作为数字人口播中途的图解插入。",
+   "doc": "html-video/templates/frame-decision-tree/template.html-video.yaml",
+   "files": [
+    "html-video/templates/frame-decision-tree/index.html",
+    "html-video/templates/frame-decision-tree/template.html-video.yaml"
+   ],
+   "preview": {
+    "type": "image",
+    "path": "html-video/templates/frame-decision-tree/poster.svg",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/nexu-io/html-video/tree/main/templates/frame-decision-tree"
+  },
+  {
+   "id": "htmlvideo-frame-electric-studio",
+   "name_cn": "上白下蓝引言卡",
+   "name_en": "Electric Studio",
+   "look_cn": "上白下电光蓝两块面板从中缝打开，黑色强调条在缝上长出，引言逐行跨过分界线出现；干净、专业、高对比。",
+   "uses": [
+    "品牌片",
+    "产品发布",
+    "社媒短片"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "客户评价、使命宣言用这种上下分块排版，一句话占满整屏很有分量。",
+   "doc": "html-video/templates/frame-electric-studio/SKILL.md",
+   "files": [
+    "html-video/templates/frame-electric-studio/source/index.html",
+    "html-video/templates/frame-electric-studio/template.html-video.yaml",
+    "html-video/templates/frame-electric-studio/SKILL.md"
+   ],
+   "preview": {
+    "type": "image",
+    "path": "html-video/templates/frame-electric-studio/preview.png",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/nexu-io/html-video/tree/main/templates/frame-electric-studio"
+  },
+  {
+   "id": "htmlvideo-frame-glitch-title",
+   "name_cn": "赛博故障标题",
+   "name_en": "Glitch Title",
+   "look_cn": "赛博朋克式故障标题：红绿蓝色位移、扫描线、色散效果叠在深色底上；黑客感、科技感。",
+   "uses": [
+    "游戏预告",
+    "片头片尾",
+    "产品发布"
+   ],
+   "method": "代码渲染",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "科技或游戏类开场三到五秒的冲击字卡，别拉太长，配一声故障音效最对味。",
+   "doc": "html-video/templates/frame-glitch-title/SKILL.md",
+   "files": [
+    "html-video/templates/frame-glitch-title/source/index.html",
+    "html-video/templates/frame-glitch-title/template.html-video.yaml",
+    "html-video/templates/frame-glitch-title/SKILL.md"
+   ],
+   "preview": {
+    "type": "image",
+    "path": "html-video/docs/assets/templates/frame-glitch-title.png",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/nexu-io/html-video/tree/main/templates/frame-glitch-title"
+  },
+  {
+   "id": "htmlvideo-frame-kinetic-type",
+   "name_cn": "动感排字宣传片",
+   "name_en": "Kinetic Type",
+   "look_cn": "黑白红底色快速切换，粗黑无衬线字和衬线字穿插，紫、橙等品牌色小块点缀，文字一个个撞进画面；有冲击力的宣传句。",
+   "uses": [
+    "宣传广告",
+    "社媒短片",
+    "片头片尾"
+   ],
+   "method": "代码渲染",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "全靠文字讲卖点的无人出镜短片，一句一撞、节拍跟音乐走。",
+   "doc": "html-video/templates/frame-kinetic-type/template.html-video.yaml",
+   "files": [
+    "html-video/templates/frame-kinetic-type/index.html",
+    "html-video/templates/frame-kinetic-type/template.html-video.yaml"
+   ],
+   "preview": {
+    "type": "image",
+    "path": "html-video/templates/frame-kinetic-type/poster.svg",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/nexu-io/html-video/tree/main/templates/frame-kinetic-type"
+  },
+  {
+   "id": "htmlvideo-frame-light-leak-cinema",
+   "name_cn": "胶片漏光电影感",
+   "name_en": "Light Leak Cinema",
+   "look_cn": "三十五毫米胶片的暖色漏光、颗粒和镜头光斑叠在主画面上；有纪录片开场的怀旧质感。",
+   "uses": [
+    "纪录叙事",
+    "品牌片",
+    "片头片尾"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": true,
+   "avatar_how_cn": "实拍或生成人像做主体，数字人半身放在漏光下，当访谈片头",
+   "ad_tip_cn": "给品牌故事、创始人访谈做开场；漏光和颗粒盖在数字人画面上能压住AI味。",
+   "doc": "html-video/templates/frame-light-leak-cinema/SKILL.md",
+   "files": [
+    "html-video/templates/frame-light-leak-cinema/source/index.html",
+    "html-video/templates/frame-light-leak-cinema/template.html-video.yaml",
+    "html-video/templates/frame-light-leak-cinema/SKILL.md"
+   ],
+   "preview": {
+    "type": "image",
+    "path": "html-video/docs/assets/templates/frame-light-leak-cinema.png",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/nexu-io/html-video/tree/main/templates/frame-light-leak-cinema"
+  },
+  {
+   "id": "htmlvideo-frame-liquid-bg-hero",
+   "name_cn": "液态渐变封面卡",
+   "name_en": "Liquid Background Hero",
+   "look_cn": "流动的液态网格渐变背景，上面一张杂志封面式主视觉卡片，排版讲究；极光感、产品首发的感觉。",
+   "uses": [
+    "产品发布",
+    "宣传广告",
+    "品牌片"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "封面卡留出半边，数字人半身放另一侧",
+   "ad_tip_cn": "产品首发的第一屏，用液态渐变背景承托一句标题；颜色换成品牌色即可。",
+   "doc": "html-video/templates/frame-liquid-bg-hero/SKILL.md",
+   "files": [
+    "html-video/templates/frame-liquid-bg-hero/source/index.html",
+    "html-video/templates/frame-liquid-bg-hero/template.html-video.yaml",
+    "html-video/templates/frame-liquid-bg-hero/SKILL.md"
+   ],
+   "preview": {
+    "type": "image",
+    "path": "html-video/docs/assets/templates/frame-liquid-bg-hero.png",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/nexu-io/html-video/tree/main/templates/frame-liquid-bg-hero"
+  },
+  {
+   "id": "htmlvideo-frame-logo-outro",
+   "name_cn": "标志拼合收尾卡",
+   "name_en": "Logo Outro Frame",
+   "look_cn": "标志分段拼合，辉光绽放后淡出标语；干净的品牌结束卡，适合收尾。",
+   "uses": [
+    "片头片尾",
+    "品牌片"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "给每条片子统一加三到五秒品牌收尾，标志加一句标语即可，批量复用。",
+   "doc": "html-video/templates/frame-logo-outro/SKILL.md",
+   "files": [
+    "html-video/templates/frame-logo-outro/source/index.html",
+    "html-video/templates/frame-logo-outro/template.html-video.yaml",
+    "html-video/templates/frame-logo-outro/SKILL.md"
+   ],
+   "preview": {
+    "type": "image",
+    "path": "html-video/docs/assets/templates/frame-logo-outro.png",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/nexu-io/html-video/tree/main/templates/frame-logo-outro"
+  },
+  {
+   "id": "htmlvideo-frame-nyt-graph",
+   "name_cn": "报刊折线图",
+   "name_en": "NYT Graph",
+   "look_cn": "印刷编辑风的动画折线图，米白底、蓝色线，衬线标题和无衬线标注；新闻式数据点揭示。",
+   "uses": [
+    "数据新闻",
+    "知识解说"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "折线图放主体，数字人在角落点评趋势",
+   "ad_tip_cn": "讲趋势、涨跌用它，一条线配一句结论；适合财经、行业科普。",
+   "doc": "html-video/templates/frame-nyt-graph/template.html-video.yaml",
+   "files": [
+    "html-video/templates/frame-nyt-graph/index.html",
+    "html-video/templates/frame-nyt-graph/template.html-video.yaml"
+   ],
+   "preview": {
+    "type": "image",
+    "path": "html-video/templates/frame-nyt-graph/poster.svg",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/nexu-io/html-video/tree/main/templates/frame-nyt-graph"
+  },
+  {
+   "id": "htmlvideo-frame-pentagram-stat",
+   "name_cn": "瑞士网格大数字",
+   "name_en": "Pentagram Stat",
+   "look_cn": "一个巨大数字出血出屏，网格线扫入，柱图长出，黑色数据条上滑；理性、编辑感强、高对比。",
+   "uses": [
+    "数据新闻",
+    "品牌片",
+    "产品发布"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "只想让观众记住一个数字时用，数字大到出血，辅以一根黑条放来源。",
+   "doc": "html-video/templates/frame-pentagram-stat/SKILL.md",
+   "files": [
+    "html-video/templates/frame-pentagram-stat/source/index.html",
+    "html-video/templates/frame-pentagram-stat/template.html-video.yaml",
+    "html-video/templates/frame-pentagram-stat/SKILL.md"
+   ],
+   "preview": {
+    "type": "image",
+    "path": "html-video/templates/frame-pentagram-stat/preview.png",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/nexu-io/html-video/tree/main/templates/frame-pentagram-stat"
+  },
+  {
+   "id": "htmlvideo-frame-play-mode",
+   "name_cn": "弹跳趣味社媒片",
+   "name_en": "Play Mode",
+   "look_cn": "圆润字体加明亮粉色、蓝色、白色块面，弹性回弹动画，数字统计页和字幕；轻松有趣。",
+   "uses": [
+    "社媒短片",
+    "宣传广告"
+   ],
+   "method": "代码渲染",
+   "pace": "快",
+   "can_avatar": true,
+   "avatar_how_cn": "数字人放画面一角当吉祥物式讲解",
+   "ad_tip_cn": "面向年轻消费者的趣味广告，弹跳加高饱和色块；节奏跟着口播句子换色。",
+   "doc": "html-video/templates/frame-play-mode/template.html-video.yaml",
+   "files": [
+    "html-video/templates/frame-play-mode/index.html",
+    "html-video/templates/frame-play-mode/template.html-video.yaml"
+   ],
+   "preview": {
+    "type": "image",
+    "path": "html-video/templates/frame-play-mode/poster.svg",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/nexu-io/html-video/tree/main/templates/frame-play-mode"
+  },
+  {
+   "id": "htmlvideo-frame-product-promo",
+   "name_cn": "品牌色积木产品片",
+   "name_en": "Product Promo",
+   "look_cn": "白底，用品牌四色小方块拼出标志、鼠标光标和画布界面，三场景从开场标志到结束标志；多功能展示。",
+   "uses": [
+    "产品发布",
+    "宣传广告"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "做设计、协作类工具的功能展示，标志拆成色块再拼回，换成客户品牌色即可。",
+   "doc": "html-video/templates/frame-product-promo/template.html-video.yaml",
+   "files": [
+    "html-video/templates/frame-product-promo/index.html",
+    "html-video/templates/frame-product-promo/template.html-video.yaml"
+   ],
+   "preview": {
+    "type": "image",
+    "path": "html-video/templates/frame-product-promo/poster.svg",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/nexu-io/html-video/tree/main/templates/frame-product-promo"
+  },
+  {
+   "id": "htmlvideo-frame-product-promo-30s",
+   "name_cn": "三十秒SaaS宣传片",
+   "name_en": "Product Promo 30s",
+   "look_cn": "纯黑底靛紫渐变字，八场景：痛点打字、卡片变标志、品牌揭晓、流程图、产品界面、支柱转轮、行动号召；带音效垫乐。",
+   "uses": [
+    "产品发布",
+    "宣传广告",
+    "品牌片"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "产品界面和支柱场景，右下放数字人半身讲解",
+   "ad_tip_cn": "三十秒标准B2B发布片骨架：先打字说痛点，再揭晓，最后行动号召；可直接套文案。",
+   "doc": "html-video/templates/frame-product-promo-30s/template.html-video.yaml",
+   "files": [
+    "html-video/templates/frame-product-promo-30s/index.html",
+    "html-video/templates/frame-product-promo-30s/template.html-video.yaml"
+   ],
+   "preview": {
+    "type": "image",
+    "path": "html-video/templates/frame-product-promo-30s/poster.svg",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/nexu-io/html-video/tree/main/templates/frame-product-promo-30s"
+  },
+  {
+   "id": "htmlvideo-frame-swiss-grid",
+   "name_cn": "深蓝金瑞士网格",
+   "name_en": "Swiss Grid",
+   "look_cn": "深海军蓝底、金色强调、Helvetica无衬线，结构化网格排版，带字幕和图形层；理性、企业感。",
+   "uses": [
+    "品牌片",
+    "知识解说",
+    "产品发布"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": true,
+   "avatar_how_cn": "网格左栏放数字人，右栏放要点",
+   "ad_tip_cn": "企业年报、财务、咨询类片，用网格排要点，数字人在网格一栏里讲。",
+   "doc": "html-video/templates/frame-swiss-grid/template.html-video.yaml",
+   "files": [
+    "html-video/templates/frame-swiss-grid/index.html",
+    "html-video/templates/frame-swiss-grid/template.html-video.yaml"
+   ],
+   "preview": {
+    "type": "image",
+    "path": "html-video/templates/frame-swiss-grid/poster.svg",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/nexu-io/html-video/tree/main/templates/frame-swiss-grid"
+  },
+  {
+   "id": "htmlvideo-frame-takram-organic",
+   "name_cn": "柔和节点图概念片",
+   "name_en": "Takram Organic",
+   "look_cn": "米色底，磨砂圆角卡片装着文案，曲线连线画出，八个节点向外弹出围绕核心，之后轻轻漂浮；温暖、自然。",
+   "uses": [
+    "知识解说",
+    "品牌片",
+    "产品发布"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": true,
+   "avatar_how_cn": "核心位置放数字人半身，节点绕着它",
+   "ad_tip_cn": "讲系统、关系网、记忆这类抽象概念时，用节点图加一张卡；暖色调减少科技冷感。",
+   "doc": "html-video/templates/frame-takram-organic/SKILL.md",
+   "files": [
+    "html-video/templates/frame-takram-organic/source/index.html",
+    "html-video/templates/frame-takram-organic/template.html-video.yaml",
+    "html-video/templates/frame-takram-organic/SKILL.md"
+   ],
+   "preview": {
+    "type": "image",
+    "path": "html-video/templates/frame-takram-organic/preview.png",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/nexu-io/html-video/tree/main/templates/frame-takram-organic"
+  },
+  {
+   "id": "htmlvideo-frame-vignelli",
+   "name_cn": "红黑竖屏大字卡",
+   "name_en": "Vignelli",
+   "look_cn": "竖屏1080x1920，白、黑、正红三色，Helvetica大字，红色强调块；粗暴简洁的海报式字卡，有字幕层。",
+   "uses": [
+    "社媒短片",
+    "宣传广告"
+   ],
+   "method": "代码渲染",
+   "pace": "快",
+   "can_avatar": true,
+   "avatar_how_cn": "竖屏上半放口播人像，下半放大字字幕",
+   "ad_tip_cn": "视频号竖屏口播的现成版式：红色块只框关键词，大字幕做钩子。",
+   "doc": "html-video/templates/frame-vignelli/template.html-video.yaml",
+   "files": [
+    "html-video/templates/frame-vignelli/index.html",
+    "html-video/templates/frame-vignelli/template.html-video.yaml"
+   ],
+   "preview": {
+    "type": "image",
+    "path": "html-video/templates/frame-vignelli/poster.svg",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/nexu-io/html-video/tree/main/templates/frame-vignelli"
+  },
+  {
+   "id": "htmlvideo-frame-warm-grain",
+   "name_cn": "奶油颗粒生活方式",
+   "name_en": "Warm Grain",
+   "look_cn": "奶油色底加颗粒质感，Outfit圆体字，墨绿、赭红、琥珀色块；生活方式品牌杂志式开场，带字幕和图形层。",
+   "uses": [
+    "品牌片",
+    "产品发布",
+    "社媒短片"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": true,
+   "avatar_how_cn": "杂志页右侧放数字人半身，偏暖色处理",
+   "ad_tip_cn": "食品、家居、生活类品牌片，暖底加颗粒让画面不冷；字幕用圆体即可。",
+   "doc": "html-video/templates/frame-warm-grain/template.html-video.yaml",
+   "files": [
+    "html-video/templates/frame-warm-grain/index.html",
+    "html-video/templates/frame-warm-grain/template.html-video.yaml"
+   ],
+   "preview": {
+    "type": "image",
+    "path": "html-video/templates/frame-warm-grain/poster.svg",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/nexu-io/html-video/tree/main/templates/frame-warm-grain"
+  },
+  {
+   "id": "htmlvideo-vfx-text-cursor",
+   "name_cn": "终端打字机光标",
+   "name_en": "Text + Cursor VFX",
+   "look_cn": "打字机逐字显现文字，终端式闪烁光标；代码风揭示，深色背景。",
+   "uses": [
+    "片头片尾",
+    "产品发布",
+    "知识解说"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "开场用一行字打出来配敲键声，适合技术、程序类产品，也可当口播前的引子。",
+   "doc": "html-video/templates/vfx-text-cursor/SKILL.md",
+   "files": [
+    "html-video/templates/vfx-text-cursor/source/index.html",
+    "html-video/templates/vfx-text-cursor/template.html-video.yaml",
+    "html-video/templates/vfx-text-cursor/SKILL.md"
+   ],
+   "preview": {
+    "type": "image",
+    "path": "html-video/docs/assets/templates/vfx-text-cursor.png",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/nexu-io/html-video/tree/main/templates/vfx-text-cursor"
+  }
+ ]
+}

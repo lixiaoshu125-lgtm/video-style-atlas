@@ -1,0 +1,3885 @@
+{
+ "source": "seedcam",
+ "styles": [
+  {
+   "id": "seedcam-act01-bullettimeorbit",
+   "name_cn": "子弹时间环绕",
+   "name_en": "Bullet-time orbit",
+   "look_cn": "时间定住，镜头绕着半空中的人或动作转一圈，周围世界悬停，慢而震撼。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "游戏预告"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "广告的高潮一击：饮料开瓶、运动员起跳、产品爆开的瞬间用它定格，一片只用一次。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ACT01-BulletTimeOrbit/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ACT01-BulletTimeOrbit/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ACT01-BulletTimeOrbit/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ACT01-BulletTimeOrbit/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ACT01-BulletTimeOrbit/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ACT01-BulletTimeOrbit"
+  },
+  {
+   "id": "seedcam-act02-snorricam",
+   "name_cn": "胸挂镜头",
+   "name_en": "Snorricam",
+   "look_cn": "镜头像绑在人身上，人几乎不动、背景剧烈晃，有慌乱失控的紧张感。",
+   "uses": [
+    "运镜参考",
+    "游戏预告",
+    "社媒短片"
+   ],
+   "method": "视频模型",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "游戏预告或悬疑广告里表现惊慌逃跑的几秒；一般产品广告不适合。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ACT02-Snorricam/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ACT02-Snorricam/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ACT02-Snorricam/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ACT02-Snorricam/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ACT02-Snorricam/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ACT02-Snorricam/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ACT02-Snorricam"
+  },
+  {
+   "id": "seedcam-act03-crashzoomfight",
+   "name_cn": "打斗急推甩镜",
+   "name_en": "Crash zoom and whip (fight)",
+   "look_cn": "命中瞬间镜头猛推再甩向倒下的人，冲击感强、节奏很快。",
+   "uses": [
+    "运镜参考",
+    "游戏预告"
+   ],
+   "method": "视频模型",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "动作类游戏预告的打击点；广告里做一击即中的转折可短用。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ACT03-CrashZoomFight/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ACT03-CrashZoomFight/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ACT03-CrashZoomFight/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ACT03-CrashZoomFight/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ACT03-CrashZoomFight/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ACT03-CrashZoomFight/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ACT03-CrashZoomFight"
+  },
+  {
+   "id": "seedcam-act04-sprintdollyzoom",
+   "name_cn": "冲刺滑动变焦",
+   "name_en": "Sprint dolly zoom",
+   "look_cn": "人奔跑时背景尽头越逼越近，空间被拉扯，速度感很强。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "游戏预告"
+   ],
+   "method": "视频模型",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "运动品牌广告的奔跑镜头，或游戏预告里的追逐段落。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ACT04-SprintDollyZoom/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ACT04-SprintDollyZoom/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ACT04-SprintDollyZoom/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ACT04-SprintDollyZoom/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ACT04-SprintDollyZoom/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ACT04-SprintDollyZoom/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ACT04-SprintDollyZoom"
+  },
+  {
+   "id": "seedcam-act05-parkourtrack",
+   "name_cn": "跑酷跟拍",
+   "name_en": "Parkour track",
+   "look_cn": "镜头跟着全身一起跑，看人越过障碍，流畅有速度。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "社媒短片"
+   ],
+   "method": "视频模型",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "运动、出行类广告展示身体能力与流畅感。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ACT05-ParkourTrack/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ACT05-ParkourTrack/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ACT05-ParkourTrack/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ACT05-ParkourTrack/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ACT05-ParkourTrack/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ACT05-ParkourTrack/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ACT05-ParkourTrack"
+  },
+  {
+   "id": "seedcam-act06-herolowarc",
+   "name_cn": "英雄低位弧线",
+   "name_en": "Hero low arc",
+   "look_cn": "低机位绕出弧线，人显得比生活大，时间像被弯过。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "品牌片"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "品牌片中的主角登场、代言人亮相。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ACT06-HeroLowArc/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ACT06-HeroLowArc/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ACT06-HeroLowArc/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ACT06-HeroLowArc/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ACT06-HeroLowArc/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ACT06-HeroLowArc/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ACT06-HeroLowArc"
+  },
+  {
+   "id": "seedcam-act07-fightcoverage",
+   "name_cn": "打斗分镜覆盖",
+   "name_en": "Fight coverage",
+   "look_cn": "先远景交代位置，再逐步推近到近景，把打斗讲清谁打谁。",
+   "uses": [
+    "运镜参考",
+    "游戏预告"
+   ],
+   "method": "视频模型",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "游戏预告里的战斗过场；广告里很少用。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ACT07-FightCoverage/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ACT07-FightCoverage/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ACT07-FightCoverage/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ACT07-FightCoverage/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ACT07-FightCoverage/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ACT07-FightCoverage"
+  },
+  {
+   "id": "seedcam-act08-falldrop",
+   "name_cn": "坠落镜头",
+   "name_en": "Fall drop",
+   "look_cn": "跟着人往下掉，地面迎上来，最后站着的那个显得高大。",
+   "uses": [
+    "运镜参考",
+    "游戏预告"
+   ],
+   "method": "视频模型",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "游戏预告或灾难感广告的坠落、转折一刻。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ACT08-FallDrop/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ACT08-FallDrop/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ACT08-FallDrop/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ACT08-FallDrop/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ACT08-FallDrop/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ACT08-FallDrop/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ACT08-FallDrop"
+  },
+  {
+   "id": "seedcam-ang01-extremewide",
+   "name_cn": "极远景",
+   "name_en": "Extreme wide shot",
+   "look_cn": "地点是主角，人小小地站在场景里，空旷大气。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "片头片尾"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "广告开场建立环境，或收尾时拉远落品牌 logo。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG01-ExtremeWide/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG01-ExtremeWide/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG01-ExtremeWide/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG01-ExtremeWide/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG01-ExtremeWide/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG01-ExtremeWide"
+  },
+  {
+   "id": "seedcam-ang02-wide",
+   "name_cn": "远景",
+   "name_en": "Wide shot",
+   "look_cn": "交代人是谁、在哪，空间和人物都在。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "品牌片"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "口播前先用远景交代场景，再切近景开口。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG02-Wide/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG02-Wide/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG02-Wide/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG02-Wide/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG02-Wide/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG02-Wide"
+  },
+  {
+   "id": "seedcam-ang03-full",
+   "name_cn": "全身景",
+   "name_en": "Full shot",
+   "look_cn": "从头到脚的全身，看姿态和气质。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "品牌片"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "服装、运动品牌展示全身造型，数字人全身口播也用。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG03-Full/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG03-Full/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG03-Full/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG03-Full/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG03-Full/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG03-Full"
+  },
+  {
+   "id": "seedcam-ang04-cowboy",
+   "name_cn": "牛仔景（大腿以上）",
+   "name_en": "Cowboy shot (medium wide)",
+   "look_cn": "大腿以上入镜，手和脸都能看清。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "产品演示：手拿产品、人在讲解，数字人口播很实用。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG04-Cowboy/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG04-Cowboy/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG04-Cowboy/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG04-Cowboy/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG04-Cowboy/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG04-Cowboy"
+  },
+  {
+   "id": "seedcam-ang05-medium",
+   "name_cn": "中景",
+   "name_en": "Medium shot",
+   "look_cn": "人和环境平衡的默认景别，自然不出错。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "数字人口播的默认机位，也是产品介绍最稳的镜头。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG05-Medium/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG05-Medium/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG05-Medium/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG05-Medium/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG05-Medium/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG05-Medium"
+  },
+  {
+   "id": "seedcam-ang06-mediumcloseup",
+   "name_cn": "中近景",
+   "name_en": "Medium close-up",
+   "look_cn": "看得清表情又保留肢体语言，亲近而不压迫。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "数字人口播的主力景别，适合讲卖点。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG06-MediumCloseUp/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG06-MediumCloseUp/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG06-MediumCloseUp/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG06-MediumCloseUp/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG06-MediumCloseUp/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG06-MediumCloseUp"
+  },
+  {
+   "id": "seedcam-ang07-closeup",
+   "name_cn": "近景特写",
+   "name_en": "Close-up",
+   "look_cn": "只剩一张脸，突出情绪。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "品牌片"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "广告里的情绪点和结尾金句；数字人口播强调一句话时切入。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG07-CloseUp/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG07-CloseUp/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG07-CloseUp/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG07-CloseUp/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG07-CloseUp/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG07-CloseUp"
+  },
+  {
+   "id": "seedcam-ang08-extremecloseup",
+   "name_cn": "极近特写",
+   "name_en": "Extreme close-up",
+   "look_cn": "眼睛、嘴唇这类细节占满画面，细节即故事。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "美妆、珠宝类广告的细节特写；数字人慎用，容易穿帮。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG08-ExtremeCloseUp/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG08-ExtremeCloseUp/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG08-ExtremeCloseUp/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG08-ExtremeCloseUp/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG08-ExtremeCloseUp/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG08-ExtremeCloseUp"
+  },
+  {
+   "id": "seedcam-ang10-eyelevel",
+   "name_cn": "平视",
+   "name_en": "Eye level",
+   "look_cn": "镜头与人眼同高，中性、不评判。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "数字人口播最自然的机位，信任感强。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG10-EyeLevel/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG10-EyeLevel/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG10-EyeLevel/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG10-EyeLevel/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG10-EyeLevel/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG10-EyeLevel"
+  },
+  {
+   "id": "seedcam-ang11-birdseye",
+   "name_cn": "垂直俯拍",
+   "name_en": "Bird's-eye (straight down)",
+   "look_cn": "从正上方往下看，人像棋子，画面像地图。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "桌面产品摆拍、食品广告的俯拍；也可作转场。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG11-BirdsEye/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG11-BirdsEye/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG11-BirdsEye/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG11-BirdsEye/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG11-BirdsEye/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG11-BirdsEye"
+  },
+  {
+   "id": "seedcam-ang12-wormseye",
+   "name_cn": "贴地仰拍",
+   "name_en": "Worm's-eye (ground level)",
+   "look_cn": "镜头贴着地面，人高高耸立。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "运动鞋、汽车类广告强调气场与力量。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG12-WormsEye/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG12-WormsEye/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG12-WormsEye/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG12-WormsEye/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG12-WormsEye/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG12-WormsEye"
+  },
+  {
+   "id": "seedcam-ang13-profile",
+   "name_cn": "侧面",
+   "name_en": "Profile",
+   "look_cn": "从侧面看人，安静、思考，或与另一物并排。",
+   "uses": [
+    "运镜参考",
+    "品牌片",
+    "宣传广告"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "品牌片里表现思考、专注；人物与产品并置。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG13-Profile/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG13-Profile/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG13-Profile/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG13-Profile/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG13-Profile/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG13-Profile"
+  },
+  {
+   "id": "seedcam-ang14-threequarter",
+   "name_cn": "四分之三侧脸",
+   "name_en": "Three-quarter",
+   "look_cn": "最耐看的脸部角度，有立体感又看向镜头。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "品牌片"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "数字人口播换一个更有质感的机位，避免一直正脸。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG14-ThreeQuarter/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG14-ThreeQuarter/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG14-ThreeQuarter/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG14-ThreeQuarter/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG14-ThreeQuarter/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG14-ThreeQuarter"
+  },
+  {
+   "id": "seedcam-ang15-frombehind",
+   "name_cn": "背影",
+   "name_en": "From behind",
+   "look_cn": "镜头在人身后，和人一起看向前方。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "片头片尾"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "广告开场走向某地，引出下一个场景。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG15-FromBehind/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG15-FromBehind/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG15-FromBehind/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG15-FromBehind/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG15-FromBehind/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG15-FromBehind"
+  },
+  {
+   "id": "seedcam-ang16-dutchlow",
+   "name_cn": "低位荷兰角",
+   "name_en": "Dutch and low",
+   "look_cn": "房间歪斜、人物压迫感强，带不安。",
+   "uses": [
+    "运镜参考",
+    "游戏预告"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "游戏预告的反派登场；一般商业广告慎用。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG16-DutchLow/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG16-DutchLow/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG16-DutchLow/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG16-DutchLow/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG16-DutchLow/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG16-DutchLow"
+  },
+  {
+   "id": "seedcam-ang17-upsidedown",
+   "name_cn": "倒置镜头",
+   "name_en": "Upside-down",
+   "look_cn": "整个世界颠倒，人也倒过来。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "社媒短片"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "创意广告、MV 的反转时刻，做颠覆概念。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG17-UpsideDown/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG17-UpsideDown/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG17-UpsideDown/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG17-UpsideDown/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG17-UpsideDown/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG17-UpsideDown"
+  },
+  {
+   "id": "seedcam-ang18-twothirdshigh",
+   "name_cn": "高机位俯视",
+   "name_en": "High angle (looking down)",
+   "look_cn": "从高处往下看，人显得小、被注视。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "纪录叙事"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "表现压力或孤独的剧情广告。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG18-TwoThirdsHigh/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG18-TwoThirdsHigh/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG18-TwoThirdsHigh/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG18-TwoThirdsHigh/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG18-TwoThirdsHigh/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG18-TwoThirdsHigh"
+  },
+  {
+   "id": "seedcam-ang20-superwide",
+   "name_cn": "超广角 14mm",
+   "name_en": "Super wide (14 mm)",
+   "look_cn": "空间从中心向外撑开，近处的东西显得巨大。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "空间感强的地产、汽车、空间类广告。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG20-SuperWide/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG20-SuperWide/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG20-SuperWide/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG20-SuperWide/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG20-SuperWide/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG20-SuperWide"
+  },
+  {
+   "id": "seedcam-ang21-ultrawidecloseup",
+   "name_cn": "超广角近脸",
+   "name_en": "Ultra wide close-up (10 mm)",
+   "look_cn": "脸凑得很近、变形夸张，搞笑或惊悚。",
+   "uses": [
+    "运镜参考",
+    "社媒短片"
+   ],
+   "method": "视频模型",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "搞笑社媒短片、反差梗广告。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG21-UltraWideCloseUp/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG21-UltraWideCloseUp/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG21-UltraWideCloseUp/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG21-UltraWideCloseUp/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG21-UltraWideCloseUp/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG21-UltraWideCloseUp"
+  },
+  {
+   "id": "seedcam-ang22-fisheye",
+   "name_cn": "鱼眼",
+   "name_en": "Fisheye (8 mm)",
+   "look_cn": "整个世界围着中心人物弯曲，潮流感。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "社媒短片"
+   ],
+   "method": "视频模型",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "潮牌、运动广告的街头感镜头。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG22-Fisheye/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG22-Fisheye/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG22-Fisheye/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG22-Fisheye/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG22-Fisheye/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG22-Fisheye"
+  },
+  {
+   "id": "seedcam-ang23-fisheyelow",
+   "name_cn": "低位鱼眼滑板镜头",
+   "name_en": "Fisheye low (skate-cam)",
+   "look_cn": "地面飞速掠过，人在上方走，滑板视频的味道。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "社媒短片"
+   ],
+   "method": "视频模型",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "街头潮牌、运动鞋广告。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG23-FisheyeLow/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG23-FisheyeLow/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG23-FisheyeLow/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG23-FisheyeLow/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG23-FisheyeLow/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG23-FisheyeLow"
+  },
+  {
+   "id": "seedcam-ang24-peephole",
+   "name_cn": "门镜视角",
+   "name_en": "Peephole",
+   "look_cn": "像从门镜里看，有人到来的悬疑感。",
+   "uses": [
+    "运镜参考",
+    "游戏预告",
+    "社媒短片"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "悬疑类社媒短片、游戏预告的开场。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG24-Peephole/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG24-Peephole/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG24-Peephole/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG24-Peephole/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG24-Peephole/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG24-Peephole"
+  },
+  {
+   "id": "seedcam-ang25-securitycam",
+   "name_cn": "监控镜头",
+   "name_en": "Security camera",
+   "look_cn": "角落俯拍，像无人知晓的监视画面。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "社媒短片"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "悬疑、安防类广告，或做被拍到的梗。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG25-SecurityCam/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG25-SecurityCam/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG25-SecurityCam/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG25-SecurityCam/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG25-SecurityCam/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG25-SecurityCam"
+  },
+  {
+   "id": "seedcam-ang26-longlens",
+   "name_cn": "长焦 135mm",
+   "name_en": "Long lens (135 mm)",
+   "look_cn": "远距离拍，人和背景被压扁黏在一起。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "品牌片"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "街景、行走类广告的氛围镜头。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG26-LongLens/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG26-LongLens/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG26-LongLens/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG26-LongLens/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG26-LongLens/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG26-LongLens"
+  },
+  {
+   "id": "seedcam-ang27-telephotocloseup",
+   "name_cn": "超长焦近景",
+   "name_en": "Telephoto close-up (200 mm)",
+   "look_cn": "从很远处偷拍般看着陌生人，对方不知情。",
+   "uses": [
+    "运镜参考",
+    "纪录叙事",
+    "品牌片"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "纪录或悬疑感品牌片的旁观视角。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG27-TelephotoCloseUp/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG27-TelephotoCloseUp/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG27-TelephotoCloseUp/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG27-TelephotoCloseUp/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG27-TelephotoCloseUp/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG27-TelephotoCloseUp"
+  },
+  {
+   "id": "seedcam-ang30-hiplevel",
+   "name_cn": "腰部机位",
+   "name_en": "Hip level",
+   "look_cn": "镜头在手的高度，好像有东西要被拔出来。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "展示手持产品、手部动作的广告。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG30-HipLevel/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG30-HipLevel/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG30-HipLevel/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG30-HipLevel/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG30-HipLevel/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG30-HipLevel"
+  },
+  {
+   "id": "seedcam-ang31-kneelevel",
+   "name_cn": "膝盖机位",
+   "name_en": "Knee level",
+   "look_cn": "低而贴近地面，带点鬼祟或搞笑的视角。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "社媒短片"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "儿童、宠物类广告的低视角镜头。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG31-KneeLevel/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG31-KneeLevel/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG31-KneeLevel/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG31-KneeLevel/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG31-KneeLevel/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG31-KneeLevel"
+  },
+  {
+   "id": "seedcam-ang32-groundlevelwalk",
+   "name_cn": "地面行走",
+   "name_en": "Ground level walk",
+   "look_cn": "只看脚步，不见脸，从步伐知道去哪。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "鞋类广告的脚步镜头。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG32-GroundLevelWalk/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG32-GroundLevelWalk/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG32-GroundLevelWalk/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG32-GroundLevelWalk/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG32-GroundLevelWalk/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG32-GroundLevelWalk"
+  },
+  {
+   "id": "seedcam-ang33-shoulderlevel",
+   "name_cn": "肩部机位",
+   "name_en": "Shoulder level",
+   "look_cn": "略低于眼睛，像纪实报道，人略高于观众。",
+   "uses": [
+    "运镜参考",
+    "品牌片",
+    "纪录叙事"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "纪实感品牌片、采访式数字人镜头。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG33-ShoulderLevel/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG33-ShoulderLevel/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG33-ShoulderLevel/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG33-ShoulderLevel/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG33-ShoulderLevel/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG33-ShoulderLevel"
+  },
+  {
+   "id": "seedcam-ang34-highthreequarter",
+   "name_cn": "高位四分之三",
+   "name_en": "High three-quarter",
+   "look_cn": "从斜上方往下看，人小但仍是个人，不是符号。",
+   "uses": [
+    "运镜参考",
+    "品牌片",
+    "纪录叙事"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "表现个人处境的品牌故事。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG34-HighThreeQuarter/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG34-HighThreeQuarter/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG34-HighThreeQuarter/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG34-HighThreeQuarter/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG34-HighThreeQuarter/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG34-HighThreeQuarter"
+  },
+  {
+   "id": "seedcam-ang35-lowthreequarter",
+   "name_cn": "低位四分之三",
+   "name_en": "Low three-quarter",
+   "look_cn": "斜下方往上看，人后面是天空，有向上的力量。",
+   "uses": [
+    "运镜参考",
+    "品牌片",
+    "宣传广告"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "品牌片的愿景镜头、创始人形象。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG35-LowThreeQuarter/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG35-LowThreeQuarter/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG35-LowThreeQuarter/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG35-LowThreeQuarter/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG35-LowThreeQuarter/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG35-LowThreeQuarter"
+  },
+  {
+   "id": "seedcam-ang36-overthehead",
+   "name_cn": "头顶视角",
+   "name_en": "Over the head",
+   "look_cn": "在人身后上方，越过头顶看他面对的东西。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "演示类广告：越过人头顶看屏幕或产品。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG36-OverTheHead/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG36-OverTheHead/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG36-OverTheHead/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG36-OverTheHead/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG36-OverTheHead/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG36-OverTheHead"
+  },
+  {
+   "id": "seedcam-ang37-symmetrical",
+   "name_cn": "对称构图",
+   "name_en": "Symmetrical shot",
+   "look_cn": "一切围着中间的人左右平衡，仪式感，海报式。",
+   "uses": [
+    "运镜参考",
+    "品牌片",
+    "产品发布"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "品牌片、产品发布的海报式镜头，数字人居中口播也适合。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG37-Symmetrical/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG37-Symmetrical/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG37-Symmetrical/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG37-Symmetrical/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG37-Symmetrical/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG37-Symmetrical"
+  },
+  {
+   "id": "seedcam-ang38-framedshot",
+   "name_cn": "框中框",
+   "name_en": "Frame within a frame",
+   "look_cn": "人被门框、柱子等框起来，有层次。",
+   "uses": [
+    "运镜参考",
+    "品牌片",
+    "宣传广告"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "品牌片的构图变化；数字人站在门框里口播。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG38-FramedShot/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG38-FramedShot/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG38-FramedShot/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG38-FramedShot/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG38-FramedShot/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG38-FramedShot"
+  },
+  {
+   "id": "seedcam-ang39-leadinglines",
+   "name_cn": "引导线构图",
+   "name_en": "Leading lines",
+   "look_cn": "地面线条全部指向一个人，视线自然聚焦。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "品牌片"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "广告里引导视线到主角或产品。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG39-LeadingLines/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG39-LeadingLines/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG39-LeadingLines/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG39-LeadingLines/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG39-LeadingLines/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG39-LeadingLines"
+  },
+  {
+   "id": "seedcam-ang40-slightlowcloseup",
+   "name_cn": "轻微仰拍近景",
+   "name_en": "Slight low-angle close-up",
+   "look_cn": "略微仰视一张脸，自信或看向上方。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "品牌片"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "数字人口播的自信感机位，比平视更有气场。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG40-SlightLowCloseUp/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG40-SlightLowCloseUp/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG40-SlightLowCloseUp/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ANG40-SlightLowCloseUp/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ANG40-SlightLowCloseUp/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ANG40-SlightLowCloseUp"
+  },
+  {
+   "id": "seedcam-cam01-lockedoff",
+   "name_cn": "固定机位",
+   "name_en": "Locked-off",
+   "look_cn": "镜头不动，让世界在画面里发生，冷静客观。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "数字人口播最稳的底；信息类广告的产品展示。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM01-LockedOff/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM01-LockedOff/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM01-LockedOff/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM01-LockedOff/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM01-LockedOff/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM01-LockedOff/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM01-LockedOff"
+  },
+  {
+   "id": "seedcam-cam02-panwith",
+   "name_cn": "跟摇",
+   "name_en": "Pan with",
+   "look_cn": "镜头像转头一样跟着人横摇。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "品牌片"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "人物走动介绍场景，如门店导览。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM02-PanWith/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM02-PanWith/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM02-PanWith/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM02-PanWith/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM02-PanWith/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM02-PanWith/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM02-PanWith"
+  },
+  {
+   "id": "seedcam-cam03-pushin",
+   "name_cn": "缓推",
+   "name_en": "Push in",
+   "look_cn": "慢慢推近，像人想通了一件事，镜头跟着靠近。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "数字人讲到关键卖点时缓推，强调重点。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM03-PushIn/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM03-PushIn/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM03-PushIn/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM03-PushIn/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM03-PushIn/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM03-PushIn/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM03-PushIn"
+  },
+  {
+   "id": "seedcam-cam04-pulloutreveal",
+   "name_cn": "拉远揭示",
+   "name_en": "Pull out (reveal)",
+   "look_cn": "从局部拉开，发现人在哪、有多渺小。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "片头片尾"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "广告收尾拉远出场景再落 logo；转折揭示。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM04-PullOutReveal/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM04-PullOutReveal/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM04-PullOutReveal/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM04-PullOutReveal/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM04-PullOutReveal/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM04-PullOutReveal/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM04-PullOutReveal"
+  },
+  {
+   "id": "seedcam-cam05-dollyzoom",
+   "name_cn": "滑动变焦（希区柯克）",
+   "name_en": "Dolly zoom",
+   "look_cn": "人不动、背景忽近忽远，眩晕感与恍然大悟。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "社媒短片"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "广告里的突然明白转折，只用 2–3 秒。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM05-DollyZoom/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM05-DollyZoom/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM05-DollyZoom/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM05-DollyZoom/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM05-DollyZoom/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM05-DollyZoom/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM05-DollyZoom"
+  },
+  {
+   "id": "seedcam-cam06-orbit",
+   "name_cn": "环绕",
+   "name_en": "Orbit",
+   "look_cn": "围着人物转一圈，对峙、决定或英雄时刻。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "产品发布里主角或数字人环绕亮相；也可做产品展台。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM06-Orbit/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM06-Orbit/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM06-Orbit/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM06-Orbit/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM06-Orbit/prompts/video.txt",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM06-Orbit/prompts/camera-only-video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM06-Orbit/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM06-Orbit"
+  },
+  {
+   "id": "seedcam-cam07-craneup",
+   "name_cn": "升降机上升",
+   "name_en": "Crane up",
+   "look_cn": "从人身边升高，看到他要去的地方，有释放感。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "片头片尾"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "广告结尾升起拉出大场景，落品牌 logo。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM07-CraneUp/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM07-CraneUp/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM07-CraneUp/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM07-CraneUp/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM07-CraneUp/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM07-CraneUp/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM07-CraneUp"
+  },
+  {
+   "id": "seedcam-cam08-cranedown",
+   "name_cn": "升降机下降（到达）",
+   "name_en": "Crane down (arrival)",
+   "look_cn": "从高空降下，来到人物身边，像抵达这个世界。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "片头片尾"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "广告开场建立场景再落到主角；片头。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM08-CraneDown/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM08-CraneDown/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM08-CraneDown/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM08-CraneDown/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM08-CraneDown/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM08-CraneDown/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM08-CraneDown"
+  },
+  {
+   "id": "seedcam-cam09-steadicamfollow",
+   "name_cn": "稳定器跟随",
+   "name_en": "Steadicam follow",
+   "look_cn": "跟在人身后走进他的世界，共享视角。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "品牌片"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "探店、参观类广告，数字人带观众走进场景。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM09-SteadicamFollow/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM09-SteadicamFollow/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM09-SteadicamFollow/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM09-SteadicamFollow/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM09-SteadicamFollow/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM09-SteadicamFollow/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM09-SteadicamFollow"
+  },
+  {
+   "id": "seedcam-cam10-steadicamlead",
+   "name_cn": "稳定器倒拍迎面",
+   "name_en": "Steadicam lead",
+   "look_cn": "人朝镜头走来，有目标感，边走边说。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "品牌片"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "数字人边走边口播，迎面讲话很自然。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM10-SteadicamLead/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM10-SteadicamLead/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM10-SteadicamLead/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM10-SteadicamLead/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM10-SteadicamLead/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM10-SteadicamLead/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM10-SteadicamLead"
+  },
+  {
+   "id": "seedcam-cam11-trackingside",
+   "name_cn": "侧向跟拍",
+   "name_en": "Tracking alongside",
+   "look_cn": "与人并排平移，背景流过，像并肩同行。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "品牌片"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "生活方式广告里的并肩同行；数字人边走边讲。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM11-TrackingSide/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM11-TrackingSide/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM11-TrackingSide/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM11-TrackingSide/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM11-TrackingSide/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM11-TrackingSide/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM11-TrackingSide"
+  },
+  {
+   "id": "seedcam-cam12-otspair",
+   "name_cn": "过肩对话",
+   "name_en": "Over the shoulder (pair)",
+   "look_cn": "越过一人肩膀拍另一人，对话里谁占上风一目了然。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "品牌片"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "对话式广告、客服类数字人双人场景。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM12-OTSPair/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM12-OTSPair/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM12-OTSPair/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM12-OTSPair/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM12-OTSPair/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM12-OTSPair/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM12-OTSPair"
+  },
+  {
+   "id": "seedcam-cam13-whippan",
+   "name_cn": "急速甩镜",
+   "name_en": "Whip pan",
+   "look_cn": "镜头猛甩到别处，注意力被一下拉走。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "社媒短片"
+   ],
+   "method": "视频模型",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "广告的快速转场；两个场景之间硬接。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM13-WhipPan/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM13-WhipPan/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM13-WhipPan/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM13-WhipPan/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM13-WhipPan/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM13-WhipPan/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM13-WhipPan"
+  },
+  {
+   "id": "seedcam-cam14-handheld",
+   "name_cn": "手持",
+   "name_en": "Handheld",
+   "look_cn": "画面带轻微晃动，现场感、紧迫感、纪录片味。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "社媒短片"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "UGC 风格广告、真实感口播。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM14-Handheld/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM14-Handheld/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM14-Handheld/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM14-Handheld/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM14-Handheld/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM14-Handheld/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM14-Handheld"
+  },
+  {
+   "id": "seedcam-cam15-chasedrone",
+   "name_cn": "追拍航拍",
+   "name_en": "Chase drone",
+   "look_cn": "无人机追着人飞，自由而快。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "视频模型",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "户外、汽车、旅行广告。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM15-ChaseDrone/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM15-ChaseDrone/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM15-ChaseDrone/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM15-ChaseDrone/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM15-ChaseDrone/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM15-ChaseDrone/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM15-ChaseDrone"
+  },
+  {
+   "id": "seedcam-cam16-fpv",
+   "name_cn": "FPV 穿越机",
+   "name_en": "FPV drone",
+   "look_cn": "第一人称高速穿越，危险又刺激。",
+   "uses": [
+    "运镜参考",
+    "游戏预告",
+    "宣传广告"
+   ],
+   "method": "视频模型",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "运动、汽车、游戏预告的速度镜头。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM16-FPV/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM16-FPV/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM16-FPV/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM16-FPV/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM16-FPV/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM16-FPV/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM16-FPV"
+  },
+  {
+   "id": "seedcam-cam17-slowzoomin",
+   "name_cn": "缓慢变焦推进",
+   "name_en": "Slow zoom in",
+   "look_cn": "几乎察觉不到地逼近，有什么在靠近。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "社媒短片"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "数字人口播中段悄悄推近增加张力。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM17-SlowZoomIn/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM17-SlowZoomIn/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM17-SlowZoomIn/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM17-SlowZoomIn/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM17-SlowZoomIn/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM17-SlowZoomIn"
+  },
+  {
+   "id": "seedcam-cam18-slowzoomout",
+   "name_cn": "缓慢变焦拉出",
+   "name_en": "Slow zoom out",
+   "look_cn": "从想法里退出来，看到它发生的房间。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "片头片尾"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "广告收尾拉出落字卡，或口播结束收镜。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM18-SlowZoomOut/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM18-SlowZoomOut/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM18-SlowZoomOut/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM18-SlowZoomOut/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM18-SlowZoomOut/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM18-SlowZoomOut"
+  },
+  {
+   "id": "seedcam-cam19-tiltup",
+   "name_cn": "上摇",
+   "name_en": "Tilt up",
+   "look_cn": "从靴子到身体再到脸，自下而上认识一个人。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "品牌片"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "服装、鞋、人物登场广告。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM19-TiltUp/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM19-TiltUp/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM19-TiltUp/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM19-TiltUp/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM19-TiltUp/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM19-TiltUp"
+  },
+  {
+   "id": "seedcam-cam20-tiltdown",
+   "name_cn": "下摇",
+   "name_en": "Tilt down",
+   "look_cn": "从脸往下，带到他站着或拿着的东西。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "从人脸摇到手中产品的过渡。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM20-TiltDown/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM20-TiltDown/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM20-TiltDown/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM20-TiltDown/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM20-TiltDown/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM20-TiltDown"
+  },
+  {
+   "id": "seedcam-cam21-panreveal",
+   "name_cn": "摇镜揭示",
+   "name_en": "Pan reveal",
+   "look_cn": "先看别处，镜头一转人才出现。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "广告里卖关子再揭示主角或产品。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM21-PanReveal/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM21-PanReveal/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM21-PanReveal/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM21-PanReveal/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM21-PanReveal/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM21-PanReveal"
+  },
+  {
+   "id": "seedcam-cam22-pedestalup",
+   "name_cn": "垂直升起",
+   "name_en": "Pedestal up",
+   "look_cn": "平稳升高到与眼睛平齐，或俯看他做的事。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "数字人开场慢慢升到脸部高度，再开始说话。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM22-PedestalUp/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM22-PedestalUp/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM22-PedestalUp/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM22-PedestalUp/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM22-PedestalUp/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM22-PedestalUp"
+  },
+  {
+   "id": "seedcam-cam23-pedestaldown",
+   "name_cn": "垂直下降",
+   "name_en": "Pedestal down",
+   "look_cn": "从眼睛上方降下来，贴近或压在人下面。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "展示产品从高处落到台面的过渡。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM23-PedestalDown/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM23-PedestalDown/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM23-PedestalDown/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM23-PedestalDown/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM23-PedestalDown/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM23-PedestalDown"
+  },
+  {
+   "id": "seedcam-cam24-shortarc",
+   "name_cn": "短弧线",
+   "name_en": "Short arc",
+   "look_cn": "绕人身边摆过一小段，看他真正面对的人。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "数字人口播中途换一点角度，避免死板。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM24-ShortArc/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM24-ShortArc/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM24-ShortArc/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM24-ShortArc/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM24-ShortArc/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM24-ShortArc"
+  },
+  {
+   "id": "seedcam-cam25-arcandrise",
+   "name_cn": "弧线升起",
+   "name_en": "Arc and rise",
+   "look_cn": "边绕边升，一个瞬间扩成一片风景。",
+   "uses": [
+    "运镜参考",
+    "品牌片",
+    "片头片尾"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "品牌片收尾的升华镜头。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM25-ArcAndRise/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM25-ArcAndRise/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM25-ArcAndRise/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM25-ArcAndRise/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM25-ArcAndRise/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM25-ArcAndRise"
+  },
+  {
+   "id": "seedcam-cam26-dutchangle",
+   "name_cn": "荷兰角倾斜",
+   "name_en": "Dutch angle",
+   "look_cn": "整个世界歪着，人也歪着，不稳不安。",
+   "uses": [
+    "运镜参考",
+    "社媒短片",
+    "游戏预告"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "潮流或悬疑类短片。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM26-DutchAngle/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM26-DutchAngle/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM26-DutchAngle/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM26-DutchAngle/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM26-DutchAngle/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM26-DutchAngle"
+  },
+  {
+   "id": "seedcam-cam27-dutchpush",
+   "name_cn": "倾斜推近",
+   "name_en": "Dutch push-in",
+   "look_cn": "倾斜越来越大并推近，脑子里出了问题。",
+   "uses": [
+    "运镜参考",
+    "游戏预告"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "游戏预告、悬疑广告的紧张时刻。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM27-DutchPush/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM27-DutchPush/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM27-DutchPush/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM27-DutchPush/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM27-DutchPush/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM27-DutchPush"
+  },
+  {
+   "id": "seedcam-cam28-barrelroll",
+   "name_cn": "桶滚",
+   "name_en": "Barrel roll",
+   "look_cn": "镜头绕光轴翻转一圈，整个世界翻过来。",
+   "uses": [
+    "运镜参考",
+    "社媒短片",
+    "游戏预告"
+   ],
+   "method": "视频模型",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "炫技转场，创意广告、MV。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM28-BarrelRoll/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM28-BarrelRoll/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM28-BarrelRoll/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM28-BarrelRoll/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM28-BarrelRoll/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM28-BarrelRoll"
+  },
+  {
+   "id": "seedcam-cam29-lowanglehero",
+   "name_cn": "低角度英雄镜头",
+   "name_en": "Low angle (power shot)",
+   "look_cn": "仰拍，人比房间还大，有力量或威胁。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "品牌片"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "品牌片、创始人、发布会开场的气场镜头。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM29-LowAngleHero/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM29-LowAngleHero/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM29-LowAngleHero/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM29-LowAngleHero/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM29-LowAngleHero/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM29-LowAngleHero"
+  },
+  {
+   "id": "seedcam-cam30-highangle",
+   "name_cn": "高角度",
+   "name_en": "High angle",
+   "look_cn": "俯拍，人显得小、被盯着。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "纪录叙事"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "表现压力、被监视的剧情广告。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM30-HighAngle/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM30-HighAngle/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM30-HighAngle/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM30-HighAngle/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM30-HighAngle/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM30-HighAngle"
+  },
+  {
+   "id": "seedcam-cam31-overheadrise",
+   "name_cn": "头顶升起",
+   "name_en": "Overhead rise",
+   "look_cn": "从人身上升起，垂直向下看他站的位置。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "片头片尾"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "广告末尾升起俯拍，落 logo。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM31-OverheadRise/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM31-OverheadRise/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM31-OverheadRise/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM31-OverheadRise/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM31-OverheadRise/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM31-OverheadRise"
+  },
+  {
+   "id": "seedcam-cam32-runandgun",
+   "name_cn": "边跑边拍",
+   "name_en": "Run and gun",
+   "look_cn": "跟着人跑，镜头自己也晃，急促。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "社媒短片"
+   ],
+   "method": "视频模型",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "运动类广告、追逐类社媒短片。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM32-RunAndGun/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM32-RunAndGun/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM32-RunAndGun/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM32-RunAndGun/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM32-RunAndGun/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM32-RunAndGun"
+  },
+  {
+   "id": "seedcam-cam33-povwalk",
+   "name_cn": "第一人称行走",
+   "name_en": "POV walk",
+   "look_cn": "观众就是主角，只看他看到的。",
+   "uses": [
+    "运镜参考",
+    "游戏预告",
+    "宣传广告"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "沉浸式探店、游戏预告。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM33-POVWalk/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM33-POVWalk/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM33-POVWalk/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM33-POVWalk/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM33-POVWalk/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM33-POVWalk"
+  },
+  {
+   "id": "seedcam-cam34-povlookaround",
+   "name_cn": "第一人称环顾",
+   "name_en": "POV look around",
+   "look_cn": "站着不动转头，镜头跟着环视。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "空间、地产、门店展示。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM34-POVLookAround/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM34-POVLookAround/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM34-POVLookAround/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM34-POVLookAround/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM34-POVLookAround/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM34-POVLookAround"
+  },
+  {
+   "id": "seedcam-cam35-otspushin",
+   "name_cn": "过肩推近",
+   "name_en": "Over the shoulder push-in",
+   "look_cn": "听者被挡在外面，镜头推向说话的人。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "品牌片"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "数字人对话场景里推近说话者。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM35-OTSPushIn/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM35-OTSPushIn/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM35-OTSPushIn/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM35-OTSPushIn/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM35-OTSPushIn/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM35-OTSPushIn"
+  },
+  {
+   "id": "seedcam-cam36-twoshottruck",
+   "name_cn": "双人平移",
+   "name_en": "Two-shot truck",
+   "look_cn": "沿着两人之间的空间滑动，看谁更近。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "品牌片"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "双人对话类广告、情侣、家人场景。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM36-TwoShotTruck/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM36-TwoShotTruck/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM36-TwoShotTruck/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM36-TwoShotTruck/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM36-TwoShotTruck/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM36-TwoShotTruck"
+  },
+  {
+   "id": "seedcam-cam37-sliderportrait",
+   "name_cn": "滑轨脸部慢移",
+   "name_en": "Slider on the face",
+   "look_cn": "在脸上缓慢横移一小段，思绪在眼后流动。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "数字人口播的小幅动态，让静态画面不呆。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM37-SliderPortrait/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM37-SliderPortrait/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM37-SliderPortrait/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM37-SliderPortrait/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM37-SliderPortrait/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM37-SliderPortrait"
+  },
+  {
+   "id": "seedcam-cam38-pushtocloseup",
+   "name_cn": "推到特写",
+   "name_en": "Push to the close-up",
+   "look_cn": "一路推到只剩脸。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "品牌片"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "数字人口播收尾的金句，推到特写再落字幕。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM38-PushToCloseUp/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM38-PushToCloseUp/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM38-PushToCloseUp/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM38-PushToCloseUp/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM38-PushToCloseUp/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM38-PushToCloseUp"
+  },
+  {
+   "id": "seedcam-cam39-whiptilt",
+   "name_cn": "甩摇上拉",
+   "name_en": "Whip tilt",
+   "look_cn": "目光被向上拖走，念头跳到别处。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "社媒短片"
+   ],
+   "method": "视频模型",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "广告里的快速转场。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM39-WhipTilt/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM39-WhipTilt/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM39-WhipTilt/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM39-WhipTilt/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM39-WhipTilt/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM39-WhipTilt"
+  },
+  {
+   "id": "seedcam-cam40-reversedollyzoom",
+   "name_cn": "反向滑动变焦",
+   "name_en": "Reverse dolly zoom",
+   "look_cn": "人大小不变、身后空间展开，世界在离开。",
+   "uses": [
+    "运镜参考",
+    "品牌片",
+    "社媒短片"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "品牌片里表达离开、放下的情绪点。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM40-ReverseDollyZoom/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM40-ReverseDollyZoom/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM40-ReverseDollyZoom/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM40-ReverseDollyZoom/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM40-ReverseDollyZoom/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM40-ReverseDollyZoom"
+  },
+  {
+   "id": "seedcam-cam41-droneorbithigh",
+   "name_cn": "高空航拍环绕",
+   "name_en": "Drone orbit (high)",
+   "look_cn": "在场地上空环绕，人在一切汇合处。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "品牌片"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "地产、文旅、园区宣传片的开场。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM41-DroneOrbitHigh/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM41-DroneOrbitHigh/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM41-DroneOrbitHigh/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM41-DroneOrbitHigh/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM41-DroneOrbitHigh/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM41-DroneOrbitHigh"
+  },
+  {
+   "id": "seedcam-cam42-dronedive",
+   "name_cn": "航拍俯冲",
+   "name_en": "Drone dive",
+   "look_cn": "从天而降直落到人身上。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "片头片尾"
+   ],
+   "method": "视频模型",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "广告开场从高空直落到主角或产品。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM42-DroneDive/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM42-DroneDive/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM42-DroneDive/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM42-DroneDive/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM42-DroneDive/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM42-DroneDive"
+  },
+  {
+   "id": "seedcam-cam43-dronerevealoverterrace",
+   "name_cn": "航拍越崖揭示",
+   "name_en": "Drone reveal",
+   "look_cn": "升过边缘，眼前展开整片地方。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "品牌片"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "文旅、地产、工厂宣传片揭示全貌。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM43-DroneRevealOverTerrace/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM43-DroneRevealOverTerrace/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM43-DroneRevealOverTerrace/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM43-DroneRevealOverTerrace/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM43-DroneRevealOverTerrace/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM43-DroneRevealOverTerrace"
+  },
+  {
+   "id": "seedcam-cam44-droneriseup",
+   "name_cn": "航拍垂直升起",
+   "name_en": "Drone rise up",
+   "look_cn": "垂直升空，看出一切多么渺小。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "片头片尾"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "广告收尾拉大场景。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM44-DroneRiseUp/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM44-DroneRiseUp/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM44-DroneRiseUp/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM44-DroneRiseUp/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM44-DroneRiseUp/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM44-DroneRiseUp"
+  },
+  {
+   "id": "seedcam-cam45-lowfollow",
+   "name_cn": "低位跟拍",
+   "name_en": "Low follow",
+   "look_cn": "在脚的高度跟着走，有重量与目的。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "鞋类、行走类广告。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM45-LowFollow/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM45-LowFollow/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM45-LowFollow/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM45-LowFollow/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM45-LowFollow/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM45-LowFollow"
+  },
+  {
+   "id": "seedcam-cam46-rackbetweenpeople",
+   "name_cn": "人物间移焦",
+   "name_en": "Rack focus (people)",
+   "look_cn": "焦点从一人移到另一人，谁重要一下子看懂。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "品牌片"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "对话式广告，数字人与用户之间切换焦点。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM46-RackBetweenPeople/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM46-RackBetweenPeople/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM46-RackBetweenPeople/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM46-RackBetweenPeople/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM46-RackBetweenPeople/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM46-RackBetweenPeople"
+  },
+  {
+   "id": "seedcam-cam47-handheldpushin",
+   "name_cn": "手持推近",
+   "name_en": "Handheld push-in",
+   "look_cn": "在抖动中靠近，有恐惧或秘密的味道。",
+   "uses": [
+    "运镜参考",
+    "社媒短片",
+    "游戏预告"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "悬疑类短片、反转广告。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM47-HandheldPushIn/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM47-HandheldPushIn/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM47-HandheldPushIn/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM47-HandheldPushIn/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM47-HandheldPushIn/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM47-HandheldPushIn"
+  },
+  {
+   "id": "seedcam-cam48-orbitwalk",
+   "name_cn": "绕行走路的人",
+   "name_en": "Orbit a walker",
+   "look_cn": "人往前走，镜头绕着他转，世界跟着摆动。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "品牌片"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "品牌片的走位镜头；数字人边走边讲更有动感。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM48-OrbitWalk/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM48-OrbitWalk/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM48-OrbitWalk/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/CAM48-OrbitWalk/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/CAM48-OrbitWalk/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/CAM48-OrbitWalk"
+  },
+  {
+   "id": "seedcam-fam01-booth360",
+   "name_cn": "360 派对旋转",
+   "name_en": "360 booth spin",
+   "look_cn": "镜头在手臂距离绕人一圈，起跳时慢动作，再绕回脸。",
+   "uses": [
+    "运镜参考",
+    "社媒短片",
+    "宣传广告"
+   ],
+   "method": "视频模型",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "社交类、饮品类社媒短片，产品跳起的酷炫镜头。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/FAM01-Booth360/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/FAM01-Booth360/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/FAM01-Booth360/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/FAM01-Booth360/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/FAM01-Booth360/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/FAM01-Booth360"
+  },
+  {
+   "id": "seedcam-fam02-explosionwalk",
+   "name_cn": "背对爆炸走来",
+   "name_en": "Walk away from the explosion",
+   "look_cn": "英雄朝镜头走来，身后爆炸，头也不回。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "游戏预告"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "电影感广告的高光镜头，汽车类、男性向。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/FAM02-ExplosionWalk/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/FAM02-ExplosionWalk/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/FAM02-ExplosionWalk/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/FAM02-ExplosionWalk/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/FAM02-ExplosionWalk/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/FAM02-ExplosionWalk"
+  },
+  {
+   "id": "seedcam-fam03-trunkshot",
+   "name_cn": "后备箱视角",
+   "name_en": "Trunk shot",
+   "look_cn": "从箱子里往外看，盖子打开，三人俯视镜头。",
+   "uses": [
+    "运镜参考",
+    "社媒短片"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "悬疑搞笑类社媒短片、产品开箱梗。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/FAM03-TrunkShot/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/FAM03-TrunkShot/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/FAM03-TrunkShot/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/FAM03-TrunkShot/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/FAM03-TrunkShot/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/FAM03-TrunkShot"
+  },
+  {
+   "id": "seedcam-fam04-leapoffaith",
+   "name_cn": "信仰之跃",
+   "name_en": "Leap of faith",
+   "look_cn": "从高塔跳下，镜头跟着坠落，世界翻转，最后特写脸。",
+   "uses": [
+    "运镜参考",
+    "游戏预告",
+    "宣传广告"
+   ],
+   "method": "视频模型",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "游戏预告、极限运动广告。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/FAM04-LeapOfFaith/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/FAM04-LeapOfFaith/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/FAM04-LeapOfFaith/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/FAM04-LeapOfFaith/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/FAM04-LeapOfFaith/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/FAM04-LeapOfFaith/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/FAM04-LeapOfFaith"
+  },
+  {
+   "id": "seedcam-fam05-bay360",
+   "name_cn": "贝氏环绕",
+   "name_en": "Bay 360",
+   "look_cn": "英雄在天空前慢动作站起，低机位从背面转到正脸。",
+   "uses": [
+    "运镜参考",
+    "品牌片",
+    "游戏预告"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "电影感品牌片、游戏预告的团队亮相。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/FAM05-Bay360/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/FAM05-Bay360/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/FAM05-Bay360/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/FAM05-Bay360/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/FAM05-Bay360/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/FAM05-Bay360"
+  },
+  {
+   "id": "seedcam-fam06-peterpanflight",
+   "name_cn": "彼得潘飞行",
+   "name_en": "Peter Pan flight",
+   "look_cn": "人在屋顶上方飞行，镜头一直绕着人转，充满喜悦。",
+   "uses": [
+    "运镜参考",
+    "品牌片",
+    "宣传广告"
+   ],
+   "method": "视频模型",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "旅行、出行、梦想类品牌广告。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/FAM06-PeterPanFlight/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/FAM06-PeterPanFlight/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/FAM06-PeterPanFlight/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/FAM06-PeterPanFlight/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/FAM06-PeterPanFlight/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/FAM06-PeterPanFlight/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/FAM06-PeterPanFlight"
+  },
+  {
+   "id": "seedcam-obj01-pushinobject",
+   "name_cn": "推近物体",
+   "name_en": "Push in on an object",
+   "look_cn": "慢慢逼近一件重要的东西：线索、武器、一封信。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "产品特写，从全貌推近到关键细节。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ01-PushInObject/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ01-PushInObject/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ01-PushInObject/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ01-PushInObject/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ01-PushInObject/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ01-PushInObject/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ01-PushInObject"
+  },
+  {
+   "id": "seedcam-obj02-orbithero",
+   "name_cn": "物体英雄环绕",
+   "name_en": "Hero orbit (object)",
+   "look_cn": "绕着产品、汽车或奖杯转，像展示台。",
+   "uses": [
+    "运镜参考",
+    "产品发布",
+    "宣传广告"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "产品发布的主镜头，车、手机、手表都适合。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ02-OrbitHero/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ02-OrbitHero/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ02-OrbitHero/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ02-OrbitHero/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ02-OrbitHero/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ02-OrbitHero/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ02-OrbitHero"
+  },
+  {
+   "id": "seedcam-obj03-craneupstatue",
+   "name_cn": "纪念碑升降上升",
+   "name_en": "Crane up a monument",
+   "look_cn": "沿着高大物体升起，感受体量和敬畏。",
+   "uses": [
+    "运镜参考",
+    "品牌片",
+    "产品发布"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "建筑、品牌 logo 墙、大型设备展示。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ03-CraneUpStatue/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ03-CraneUpStatue/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ03-CraneUpStatue/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ03-CraneUpStatue/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ03-CraneUpStatue/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ03-CraneUpStatue/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ03-CraneUpStatue"
+  },
+  {
+   "id": "seedcam-obj04-truckpastparallax",
+   "name_cn": "视差平移",
+   "name_en": "Truck past (parallax)",
+   "look_cn": "世界分层，镜头横向穿过，景深层次丰富。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "品牌片"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "产品场景的氛围展示，场景片开场。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ04-TruckPastParallax/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ04-TruckPastParallax/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ04-TruckPastParallax/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ04-TruckPastParallax/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ04-TruckPastParallax/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ04-TruckPastParallax/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ04-TruckPastParallax"
+  },
+  {
+   "id": "seedcam-obj05-trackingcarlow",
+   "name_cn": "车辆低位跟拍",
+   "name_en": "Low tracking (vehicle)",
+   "look_cn": "贴近地面和车并行，路面飞掠，速度和力量。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "视频模型",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "汽车、摩托类广告。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ05-TrackingCarLow/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ05-TrackingCarLow/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ05-TrackingCarLow/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ05-TrackingCarLow/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ05-TrackingCarLow/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ05-TrackingCarLow/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ05-TrackingCarLow"
+  },
+  {
+   "id": "seedcam-obj06-topdown",
+   "name_cn": "上帝视角俯拍",
+   "name_en": "Top-down (god's eye)",
+   "look_cn": "像地图一样往下看，人像棋子。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "桌面产品平铺、食物摆盘、流程图式讲解。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ06-TopDown/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ06-TopDown/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ06-TopDown/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ06-TopDown/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ06-TopDown/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ06-TopDown/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ06-TopDown"
+  },
+  {
+   "id": "seedcam-obj07-rackfocus",
+   "name_cn": "移焦",
+   "name_en": "Rack focus",
+   "look_cn": "不动镜头只移焦点，把注意力从一处带到另一处。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "产品对比：焦点从旧物移到新品。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ07-RackFocus/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ07-RackFocus/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ07-RackFocus/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ07-RackFocus/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ07-RackFocus/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ07-RackFocus/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ07-RackFocus"
+  },
+  {
+   "id": "seedcam-obj08-wipereveal",
+   "name_cn": "遮挡划开揭示",
+   "name_en": "Wipe reveal",
+   "look_cn": "近处物体划过镜头，主体随即出现，像幕布拉开。",
+   "uses": [
+    "运镜参考",
+    "产品发布",
+    "宣传广告"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "产品揭幕、转场进入下一镜。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ08-WipeReveal/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ08-WipeReveal/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ08-WipeReveal/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ08-WipeReveal/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ08-WipeReveal/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ08-WipeReveal/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ08-WipeReveal"
+  },
+  {
+   "id": "seedcam-obj09-throughdoorway",
+   "name_cn": "穿过门口",
+   "name_en": "Through a doorway",
+   "look_cn": "穿过门槛，进入一个人的房间与故事。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "片头片尾"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "广告里进入场景或故事的转场。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ09-ThroughDoorway/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ09-ThroughDoorway/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ09-ThroughDoorway/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ09-ThroughDoorway/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ09-ThroughDoorway/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ09-ThroughDoorway/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ09-ThroughDoorway"
+  },
+  {
+   "id": "seedcam-obj10-crashzoom",
+   "name_cn": "急推",
+   "name_en": "Crash zoom",
+   "look_cn": "镜头猛地推到重点物体，惊吓或笑点。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "社媒短片"
+   ],
+   "method": "视频模型",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "搞笑广告的包袱、卖点冲击。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ10-CrashZoom/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ10-CrashZoom/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ10-CrashZoom/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ10-CrashZoom/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ10-CrashZoom/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ10-CrashZoom/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ10-CrashZoom"
+  },
+  {
+   "id": "seedcam-obj11-tiltuptall",
+   "name_cn": "仰摇显高",
+   "name_en": "Tilt up (height reveal)",
+   "look_cn": "从底部一路向上看，显出高度。",
+   "uses": [
+    "运镜参考",
+    "产品发布",
+    "品牌片"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "大楼、设备、机器人等产品的体量展示。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ11-TiltUpTall/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ11-TiltUpTall/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ11-TiltUpTall/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ11-TiltUpTall/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ11-TiltUpTall/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ11-TiltUpTall/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ11-TiltUpTall"
+  },
+  {
+   "id": "seedcam-obj12-flybypan",
+   "name_cn": "掠过摇镜",
+   "name_en": "Flyby pan",
+   "look_cn": "物体呼啸而过，镜头摇着跟，有速度和体量。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "视频模型",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "汽车、飞行器广告。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ12-FlybyPan/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ12-FlybyPan/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ12-FlybyPan/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ12-FlybyPan/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ12-FlybyPan/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ12-FlybyPan/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ12-FlybyPan"
+  },
+  {
+   "id": "seedcam-obj13-macroslider",
+   "name_cn": "微距滑轨",
+   "name_en": "Macro slider",
+   "look_cn": "对着小物件缓慢横移，时间让它变得珍贵。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "珠宝、美妆、食品、手表的微距特写。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ13-MacroSlider/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ13-MacroSlider/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ13-MacroSlider/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ13-MacroSlider/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ13-MacroSlider/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ13-MacroSlider/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ13-MacroSlider"
+  },
+  {
+   "id": "seedcam-obj14-flythroughwindow",
+   "name_cn": "穿窗而入",
+   "name_en": "Fly through a window",
+   "look_cn": "不切镜头从户外飞进室内，门槛本身就是时刻。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "片头片尾"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "地产、餐厅、家居广告的进入店内一镜。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ14-FlyThroughWindow/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ14-FlyThroughWindow/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ14-FlyThroughWindow/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ14-FlyThroughWindow/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ14-FlyThroughWindow/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ14-FlyThroughWindow/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ14-FlyThroughWindow"
+  },
+  {
+   "id": "seedcam-obj15-topdownspiral",
+   "name_cn": "俯拍螺旋下降",
+   "name_en": "Top-down spiral",
+   "look_cn": "从地图般的高空螺旋落下，目标物升起迎接。",
+   "uses": [
+    "运镜参考",
+    "品牌片",
+    "片头片尾"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "品牌 logo 或建筑的揭示。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ15-TopDownSpiral/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ15-TopDownSpiral/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ15-TopDownSpiral/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ15-TopDownSpiral/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ15-TopDownSpiral/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ15-TopDownSpiral/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ15-TopDownSpiral"
+  },
+  {
+   "id": "seedcam-obj16-productspin",
+   "name_cn": "产品旋转",
+   "name_en": "Product spin",
+   "look_cn": "快速转遍各个侧面，再停定：就是这个。",
+   "uses": [
+    "运镜参考",
+    "产品发布",
+    "宣传广告"
+   ],
+   "method": "视频模型",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "产品发布 / 电商广告的标准展示。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ16-ProductSpin/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ16-ProductSpin/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ16-ProductSpin/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ16-ProductSpin/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ16-ProductSpin/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/OBJ16-ProductSpin/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/OBJ16-ProductSpin"
+  },
+  {
+   "id": "seedcam-one01-cranetofollowwhip",
+   "name_cn": "升降转跟拍甩镜",
+   "name_en": "Crane to follow, whip reveal",
+   "look_cn": "从高处落下，跟着人走，一甩看到他走向的东西。",
+   "uses": [
+    "运镜参考",
+    "品牌片",
+    "宣传广告"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "一镜到底的品牌片开场，到进入场景并揭示目的地。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ONE01-CraneToFollowWhip/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ONE01-CraneToFollowWhip/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ONE01-CraneToFollowWhip/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ONE01-CraneToFollowWhip/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ONE01-CraneToFollowWhip/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ONE01-CraneToFollowWhip/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ONE01-CraneToFollowWhip"
+  },
+  {
+   "id": "seedcam-one02-dronedivechase",
+   "name_cn": "航拍俯冲追拍",
+   "name_en": "Drone dive into a chase",
+   "look_cn": "从高空俯冲下来，跟着人跑，再放他走。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "品牌片"
+   ],
+   "method": "视频模型",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "户外、汽车广告的一镜到底。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ONE02-DroneDiveChase/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ONE02-DroneDiveChase/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ONE02-DroneDiveChase/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ONE02-DroneDiveChase/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ONE02-DroneDiveChase/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ONE02-DroneDiveChase/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ONE02-DroneDiveChase"
+  },
+  {
+   "id": "seedcam-one03-interioroner",
+   "name_cn": "室内一镜到底",
+   "name_en": "Interior oner",
+   "look_cn": "不切镜地跟着人走完整个空间，没人能躲。",
+   "uses": [
+    "运镜参考",
+    "品牌片",
+    "宣传广告"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "门店、办公室、展厅导览，数字人带路。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ONE03-InteriorOner/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ONE03-InteriorOner/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ONE03-InteriorOner/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ONE03-InteriorOner/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ONE03-InteriorOner/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ONE03-InteriorOner/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ONE03-InteriorOner"
+  },
+  {
+   "id": "seedcam-one04-orbitpushrack",
+   "name_cn": "环绕推近移焦",
+   "name_en": "Orbit, push, rack",
+   "look_cn": "先绕着对话，再过肩推近，最后焦点转向另一人。",
+   "uses": [
+    "运镜参考",
+    "品牌片",
+    "纪录叙事"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "访谈、对话类品牌片。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/ONE04-OrbitPushRack/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ONE04-OrbitPushRack/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ONE04-OrbitPushRack/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/ONE04-OrbitPushRack/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/ONE04-OrbitPushRack/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/ONE04-OrbitPushRack"
+  },
+  {
+   "id": "seedcam-prd01-frozensplashorbit",
+   "name_cn": "水花冻结环绕",
+   "name_en": "Frozen splash orbit",
+   "look_cn": "瓶子砸向湿桌，水花定格，镜头绕 270 度再恢复时间。",
+   "uses": [
+    "运镜参考",
+    "产品发布",
+    "宣传广告"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "饮料、啤酒、护肤水类广告的招牌镜头。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/PRD01-FrozenSplashOrbit/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/PRD01-FrozenSplashOrbit/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/PRD01-FrozenSplashOrbit/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/PRD01-FrozenSplashOrbit/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/PRD01-FrozenSplashOrbit/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/PRD01-FrozenSplashOrbit"
+  },
+  {
+   "id": "seedcam-prd02-robotarmsnap",
+   "name_cn": "机械臂三连拍",
+   "name_en": "Robot-arm snap",
+   "look_cn": "镜头一秒内横穿摄影棚，停在产品上，再两次变换角度。",
+   "uses": [
+    "运镜参考",
+    "产品发布",
+    "宣传广告"
+   ],
+   "method": "视频模型",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "电子产品、美妆新品的快节奏展示。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/PRD02-RobotArmSnap/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/PRD02-RobotArmSnap/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/PRD02-RobotArmSnap/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/PRD02-RobotArmSnap/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/PRD02-RobotArmSnap/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/PRD02-RobotArmSnap"
+  },
+  {
+   "id": "seedcam-prd03-explodedbuild",
+   "name_cn": "爆炸拆解组装",
+   "name_en": "Exploded build",
+   "look_cn": "产品由零件组成，镜头穿过中间，零件合拢成一个。",
+   "uses": [
+    "运镜参考",
+    "产品发布",
+    "宣传广告"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "硬件产品发布，展示结构和内部做工。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/PRD03-ExplodedBuild/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/PRD03-ExplodedBuild/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/PRD03-ExplodedBuild/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/PRD03-ExplodedBuild/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/PRD03-ExplodedBuild/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/PRD03-ExplodedBuild/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/PRD03-ExplodedBuild"
+  },
+  {
+   "id": "seedcam-prd04-probeflythrough",
+   "name_cn": "探针穿越",
+   "name_en": "Probe fly-through",
+   "look_cn": "缩小到可以飞过产品的原料或内部，像一片风景。",
+   "uses": [
+    "运镜参考",
+    "产品发布",
+    "宣传广告"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "食品原料、芯片、化妆品成分展示。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/PRD04-ProbeFlyThrough/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/PRD04-ProbeFlyThrough/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/PRD04-ProbeFlyThrough/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/PRD04-ProbeFlyThrough/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/PRD04-ProbeFlyThrough/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/PRD04-ProbeFlyThrough/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/PRD04-ProbeFlyThrough"
+  },
+  {
+   "id": "seedcam-prd05-skylinedive",
+   "name_cn": "天际线俯冲",
+   "name_en": "Skyline dive",
+   "look_cn": "从整座城市一口气收窄到桌上的一个产品。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "片头片尾"
+   ],
+   "method": "视频模型",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "线下零售、本地服务广告：从城市到产品。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/PRD05-SkylineDive/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/PRD05-SkylineDive/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/PRD05-SkylineDive/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/PRD05-SkylineDive/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/PRD05-SkylineDive/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/PRD05-SkylineDive"
+  },
+  {
+   "id": "seedcam-prd06-glambot",
+   "name_cn": "红毯机械臂",
+   "name_en": "Glambot",
+   "look_cn": "机械臂向着摆姿势的人切入，时间落入慢动作。",
+   "uses": [
+    "运镜参考",
+    "产品发布",
+    "宣传广告"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "人像、美妆、时尚类广告，也可用于数字人亮相。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/PRD06-Glambot/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/PRD06-Glambot/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/PRD06-Glambot/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/PRD06-Glambot/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/PRD06-Glambot/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/PRD06-Glambot"
+  },
+  {
+   "id": "seedcam-sc01-forestclearing",
+   "name_cn": "林间空地",
+   "name_en": "Forest clearing",
+   "look_cn": "一个人走到某处发现了什么。",
+   "uses": [
+    "运镜参考",
+    "品牌片",
+    "纪录叙事"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "品牌短片的发现与惊喜场景。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/SC01-ForestClearing/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC01-ForestClearing/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC01-ForestClearing/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC01-ForestClearing/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC01-ForestClearing/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/SC01-ForestClearing/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/SC01-ForestClearing"
+  },
+  {
+   "id": "seedcam-sc02-interiordialogue",
+   "name_cn": "室内对话",
+   "name_en": "Interior dialogue",
+   "look_cn": "两人交谈，镜头告诉你该关注谁。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "品牌片"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "对话式广告、数字人与顾客的双人场景。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/SC02-InteriorDialogue/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC02-InteriorDialogue/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC02-InteriorDialogue/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC02-InteriorDialogue/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/SC02-InteriorDialogue/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/SC02-InteriorDialogue"
+  },
+  {
+   "id": "seedcam-sc03-streetwalktalk",
+   "name_cn": "街头边走边聊",
+   "name_en": "Street walk-and-talk",
+   "look_cn": "两人边走边说，城市在周围继续运转。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "社媒短片"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "生活方式广告，数字人街头口播。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/SC03-StreetWalkTalk/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC03-StreetWalkTalk/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC03-StreetWalkTalk/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC03-StreetWalkTalk/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/SC03-StreetWalkTalk/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/SC03-StreetWalkTalk"
+  },
+  {
+   "id": "seedcam-sc04-carinterior",
+   "name_cn": "车内对话",
+   "name_en": "Car interior",
+   "look_cn": "两人困在车里，亲密、紧张或坦白。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "品牌片"
+   ],
+   "method": "视频模型",
+   "pace": "慢",
+   "can_avatar": true,
+   "avatar_how_cn": "可用在数字人口播镜头上：参考视频里的灰色人偶换成主播照片，镜头按此运镜走。",
+   "ad_tip_cn": "汽车广告的车内对话、人物情感。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/SC04-CarInterior/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC04-CarInterior/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC04-CarInterior/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC04-CarInterior/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC04-CarInterior/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/SC04-CarInterior/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/SC04-CarInterior"
+  },
+  {
+   "id": "seedcam-sc05-spaceflyby",
+   "name_cn": "太空飞掠",
+   "name_en": "Space flyby",
+   "look_cn": "小飞船对巨大世界，体量与速度。",
+   "uses": [
+    "运镜参考",
+    "游戏预告",
+    "品牌片"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "科技、游戏、科幻类预告与品牌片。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/SC05-SpaceFlyby/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC05-SpaceFlyby/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC05-SpaceFlyby/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC05-SpaceFlyby/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC05-SpaceFlyby/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/SC05-SpaceFlyby/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/SC05-SpaceFlyby"
+  },
+  {
+   "id": "seedcam-sc06-rooftopchase",
+   "name_cn": "屋顶追逐",
+   "name_en": "Rooftop chase",
+   "look_cn": "一人逃脱，一人被留在边缘，两屋之间的空隙是重点。",
+   "uses": [
+    "运镜参考",
+    "游戏预告"
+   ],
+   "method": "视频模型",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "游戏预告、动作类短片。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/SC06-RooftopChase/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC06-RooftopChase/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC06-RooftopChase/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC06-RooftopChase/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC06-RooftopChase/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/SC06-RooftopChase/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/SC06-RooftopChase"
+  },
+  {
+   "id": "seedcam-sc07-alleyfight",
+   "name_cn": "小巷打斗",
+   "name_en": "Alley fight",
+   "look_cn": "谁打谁、代价是什么，先展示后撞上。",
+   "uses": [
+    "运镜参考",
+    "游戏预告"
+   ],
+   "method": "视频模型",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "游戏预告的战斗片段。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/SC07-AlleyFight/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC07-AlleyFight/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC07-AlleyFight/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC07-AlleyFight/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC07-AlleyFight/prompts/video.txt",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC07-AlleyFight/prompts/camera-only-video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/SC07-AlleyFight/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/SC07-AlleyFight"
+  },
+  {
+   "id": "seedcam-sc08-heistapproach",
+   "name_cn": "潜入行动",
+   "name_en": "Heist approach",
+   "look_cn": "无声潜入：墙、走位、门，和放风的人。",
+   "uses": [
+    "运镜参考",
+    "游戏预告",
+    "社媒短片"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "游戏预告、悬疑类社媒短片。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/SC08-HeistApproach/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC08-HeistApproach/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC08-HeistApproach/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC08-HeistApproach/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/SC08-HeistApproach/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/SC08-HeistApproach"
+  },
+  {
+   "id": "seedcam-sc09-standoffdebris",
+   "name_cn": "对峙",
+   "name_en": "Stand-off",
+   "look_cn": "两人一条街，一场等待，最终一击打中开头展示的东西。",
+   "uses": [
+    "运镜参考",
+    "游戏预告"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "游戏预告的对决收尾。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/SC09-StandoffDebris/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC09-StandoffDebris/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC09-StandoffDebris/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC09-StandoffDebris/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC09-StandoffDebris/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/SC09-StandoffDebris/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/SC09-StandoffDebris"
+  },
+  {
+   "id": "seedcam-sc10-carcrashbarrier",
+   "name_cn": "车冲破护栏",
+   "name_en": "Car through the barrier",
+   "look_cn": "势不可挡的东西撞上挡路的东西，有人在远处看着。",
+   "uses": [
+    "运镜参考",
+    "游戏预告",
+    "宣传广告"
+   ],
+   "method": "视频模型",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "汽车广告的安全或冲击场景，游戏预告。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/SC10-CarCrashBarrier/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC10-CarCrashBarrier/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC10-CarCrashBarrier/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC10-CarCrashBarrier/reproduce.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SC10-CarCrashBarrier/prompts/video.txt"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/SC10-CarCrashBarrier/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/SC10-CarCrashBarrier"
+  },
+  {
+   "id": "seedcam-show01-thehandoff",
+   "name_cn": "交接（成片范例）",
+   "name_en": "The Handoff",
+   "look_cn": "30 秒十个镜头的完整短片，用模板运镜搭出：两人、手提箱、无人机和追逐。",
+   "uses": [
+    "运镜参考",
+    "宣传广告",
+    "游戏预告"
+   ],
+   "method": "视频模型",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "给团队当范例，看多个运镜怎么串成一条完整短片。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/SHOW01-TheHandoff/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SHOW01-TheHandoff/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SHOW01-TheHandoff/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/SHOW01-TheHandoff/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/SHOW01-TheHandoff/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/SHOW01-TheHandoff"
+  },
+  {
+   "id": "seedcam-story02-divetoshutter",
+   "name_cn": "俯冲到卷帘门",
+   "name_en": "Dive to the shutter",
+   "look_cn": "从天空俯冲到一个几乎走不动的人，穿过荒地，在一个点转动钥匙。",
+   "uses": [
+    "运镜参考",
+    "品牌片",
+    "纪录叙事"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "叙事型品牌片：用一镜到底把观众带到故事核心。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/STORY02-DiveToShutter/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/STORY02-DiveToShutter/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/STORY02-DiveToShutter/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/STORY02-DiveToShutter/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/STORY02-DiveToShutter/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/STORY02-DiveToShutter"
+  },
+  {
+   "id": "seedcam-story03-thegap",
+   "name_cn": "空隙（俯冲叙事）",
+   "name_en": "The Gap (dive narrative)",
+   "look_cn": "与俯冲到卷帘门同一类叙事运镜，从天空落到人再到一个关键点。",
+   "uses": [
+    "运镜参考",
+    "品牌片",
+    "纪录叙事"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "叙事型品牌片，一镜串起场景。",
+   "doc": "ai-filmmaking-camera-control-seedance-2-5/templates/STORY03-TheGap/README.md",
+   "files": [
+    "ai-filmmaking-camera-control-seedance-2-5/templates/STORY03-TheGap/README.md",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/STORY03-TheGap/template.ts",
+    "ai-filmmaking-camera-control-seedance-2-5/templates/STORY03-TheGap/reproduce.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ai-filmmaking-camera-control-seedance-2-5/templates/STORY03-TheGap/pill.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5/tree/main/templates/STORY03-TheGap"
+  }
+ ]
+}

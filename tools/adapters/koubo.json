@@ -1,0 +1,377 @@
+{
+ "source": "koubo",
+ "styles": [
+  {
+   "id": "koubo-xiaolin-explainer",
+   "name_cn": "小林式事件解说",
+   "name_en": "Style A · Xiaolin-style explainer",
+   "look_cn": "横屏财经事件解说：主播全屏与小窗来回切，旁边上图表、标黄文件，金色景深字开场，章节卡。",
+   "uses": [
+    "知识解说",
+    "数字人口播",
+    "数据新闻"
+   ],
+   "method": "数字人包装",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "主播全屏 ↔ 缩成圆窗/方窗（四个固定位置），旁边放图表和证据",
+   "ad_tip_cn": "做行业讲解广告：提问题板加主播小窗讲清一个反常识判断，开场用景深大字抛命题。",
+   "doc": "digital-human-koubo/skills/digital-human-koubo/references/style-menu.md",
+   "files": [
+    "digital-human-koubo/skills/digital-human-koubo/templates/lin-169/src/Lin.tsx",
+    "digital-human-koubo/skills/digital-human-koubo/templates/lin-169/plan.example.json",
+    "digital-human-koubo/skills/digital-human-koubo/references/lin-style.md",
+    "digital-human-koubo/skills/digital-human-koubo/templates/lin-169/README.md"
+   ],
+   "preview": {
+    "type": "gif",
+    "path": "digital-human-koubo/docs/gifs/xiaolin-style-explainer.gif",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/andyhuo520/digital-human-koubo/tree/main/skills/digital-human-koubo/templates/lin-169"
+  },
+  {
+   "id": "koubo-huazi-vertical",
+   "name_cn": "网红花字口播",
+   "name_en": "Style B · Huazi vertical koubo",
+   "look_cn": "竖屏口播：逐字弹跳字幕、关键词变色放大，脸两侧弹表情，跳切推近，砸屏大字，分三档强度。",
+   "uses": [
+    "数字人口播",
+    "社媒短片",
+    "宣传广告"
+   ],
+   "method": "数字人包装",
+   "pace": "快",
+   "can_avatar": true,
+   "avatar_how_cn": "主播竖屏全屏；展示作品时缩到右下小窗，结尾大字号召",
+   "ad_tip_cn": "30–90 秒带货种草首选：开头 3 秒数字钉子，中段弹幕替观众质疑，结尾大字号召加产品名。",
+   "doc": "digital-human-koubo/skills/digital-human-koubo/references/huazi.md",
+   "files": [
+    "digital-human-koubo/skills/digital-human-koubo/templates/huazi-916/src/Huazi.tsx",
+    "digital-human-koubo/skills/digital-human-koubo/templates/huazi-916/src/edit.json",
+    "digital-human-koubo/skills/digital-human-koubo/references/packaging-presets.json",
+    "digital-human-koubo/skills/digital-human-koubo/references/style-menu.md"
+   ],
+   "preview": {
+    "type": "gif",
+    "path": "digital-human-koubo/docs/gifs/renoise-koubo-huazi.gif",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/andyhuo520/digital-human-koubo/tree/main/skills/digital-human-koubo/templates/huazi-916"
+  },
+  {
+   "id": "koubo-launch-side",
+   "name_cn": "发布解读侧边讲",
+   "name_en": "Style C · Launch explainer side-by-side",
+   "look_cn": "横屏新品发布快讯：开头 3 秒快闪砸字，主播竖屏放左侧，右侧放代码动效、参数气泡、对比卡、官网截图，结尾金句加链接。",
+   "uses": [
+    "产品发布",
+    "数字人口播",
+    "宣传广告"
+   ],
+   "method": "数字人包装",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "主播竖屏条放左侧，人物卡居中与侧边之间弹簧缩放",
+   "ad_tip_cn": "发布片里拿它当「解读版」：主播左侧讲，右侧用 SpecCard 参数卡、里程表数字展示卖点，结尾 4–8 秒片头落品牌。",
+   "doc": "digital-human-koubo/skills/digital-human-koubo/references/style-menu.md",
+   "files": [
+    "digital-human-koubo/skills/digital-human-koubo/templates/reference/launch-169/src/Film.tsx",
+    "digital-human-koubo/skills/digital-human-koubo/templates/reference/README.md",
+    "digital-human-koubo/skills/digital-human-koubo/references/edit-styles.md"
+   ],
+   "preview": {
+    "type": "gif",
+    "path": "digital-human-koubo/docs/gifs/memt-launch.gif",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/andyhuo520/digital-human-koubo/tree/main/skills/digital-human-koubo/templates/reference/launch-169"
+  },
+  {
+   "id": "koubo-tutorial",
+   "name_cn": "保姆级教程",
+   "name_en": "Style D · Step-by-step tutorial",
+   "look_cn": "横屏教程：顶部步骤进度条，左侧界面仿真（浏览器、终端、聊天窗逐字打出，橙色圈按钮），主播在右侧小窗，讲概念时转全屏。",
+   "uses": [
+    "知识解说",
+    "数字人口播",
+    "产品发布"
+   ],
+   "method": "数字人包装",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "主播右侧小窗，讲概念时全屏；手绘圈和放大聚焦配合",
+   "ad_tip_cn": "产品上手教程广告：先快闪成品，再步骤徽章常驻；每个「点哪里」用放大聚焦加手绘圈，坑点用定格「等等」。",
+   "doc": "digital-human-koubo/skills/digital-human-koubo/references/style-menu.md",
+   "files": [
+    "digital-human-koubo/skills/digital-human-koubo/templates/reference/tutorial-169/src/Tutorial.tsx",
+    "digital-human-koubo/skills/digital-human-koubo/templates/reference/README.md",
+    "digital-human-koubo/skills/digital-human-koubo/references/edit-styles.md"
+   ],
+   "preview": {
+    "type": "gif",
+    "path": "digital-human-koubo/docs/gifs/tutorial-ep2.gif",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/andyhuo520/digital-human-koubo/tree/main/skills/digital-human-koubo/templates/reference/tutorial-169"
+  },
+  {
+   "id": "koubo-multihost",
+   "name_cn": "多主播多语言",
+   "name_en": "Style E · Multi-host multilingual",
+   "look_cn": "横竖混排的多主播接力：冷开场五种语言各 1 秒问候，两位主播接力，全屏场景片段带语言标签和中文翻译，动物角色也能出镜。",
+   "uses": [
+    "数字人口播",
+    "品牌片",
+    "宣传广告"
+   ],
+   "method": "数字人包装",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "主播横竖混排接力，或全屏场景里直接开口；结尾同框",
+   "ad_tip_cn": "展示数字人能力或品牌出海：同一个产品放进直播带货、导览、讲师等多场景，用多语言快闪开场。成本偏高。",
+   "doc": "digital-human-koubo/skills/digital-human-koubo/references/style-menu.md",
+   "files": [
+    "digital-human-koubo/skills/digital-human-koubo/templates/reference/multihost-169/src/Tutorial.tsx",
+    "digital-human-koubo/skills/digital-human-koubo/templates/reference/README.md",
+    "digital-human-koubo/skills/digital-human-koubo/references/edit-styles.md"
+   ],
+   "preview": {
+    "type": "gif",
+    "path": "digital-human-koubo/docs/gifs/tutorial-digital-human-upgrade.gif",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/andyhuo520/digital-human-koubo/tree/main/skills/digital-human-koubo/templates/reference/multihost-169"
+  },
+  {
+   "id": "koubo-finance-explainer",
+   "name_cn": "纯图表财经解说",
+   "name_en": "Finance explainer engine",
+   "look_cn": "不出镜的横屏长片：深色玻璃舞台，大数字滚动、术语卡、原文标黄、问题云、章节卡。",
+   "uses": [
+    "数据新闻",
+    "知识解说"
+   ],
+   "method": "混合",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "可选：主播缩成圆形小窗，纯图表时不出镜",
+   "ad_tip_cn": "做行业数据、财报类讲解广告可借它的数字滚动与术语卡，叙事有危机型、悖论型骨架。",
+   "doc": "digital-human-koubo/skills/finance-explainer/SKILL.md",
+   "files": [
+    "digital-human-koubo/skills/finance-explainer/SKILL.md",
+    "digital-human-koubo/skills/finance-explainer/references/visual-grammar.md",
+    "digital-human-koubo/skills/finance-explainer/references/narrative-playbook.md",
+    "digital-human-koubo/skills/finance-explainer/references/episode-schema.md"
+   ],
+   "preview": {
+    "type": "gif",
+    "path": "digital-human-koubo/docs/gifs/xiaolin-style-explainer.gif",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/andyhuo520/digital-human-koubo/tree/main/skills/finance-explainer"
+  },
+  {
+   "id": "koubo-pack-hook-opening",
+   "name_cn": "开场钩子包装",
+   "name_en": "Packaging: hook & opening",
+   "look_cn": "开场钩子类：预告闪回、定格片名、搜索框打字、数字钉子、砸字等 8 个组件。",
+   "uses": [
+    "数字人口播",
+    "宣传广告",
+    "片头片尾"
+   ],
+   "method": "数字人包装",
+   "pace": "快",
+   "can_avatar": true,
+   "avatar_how_cn": "多数叠在主播上；全屏类可盖住开头口型难做的几秒",
+   "ad_tip_cn": "广告前 3 秒用数字钉子或景深字抛卖点，不报名字不放 logo；预告闪回先给最炸的画面。",
+   "doc": "digital-human-koubo/skills/digital-human-koubo/references/packaging.md",
+   "files": [
+    "digital-human-koubo/skills/digital-human-koubo/references/packaging.md",
+    "digital-human-koubo/skills/digital-human-koubo/references/packaging-playbook.md",
+    "digital-human-koubo/skills/digital-human-koubo/templates/packaging/src/kit/registry.tsx",
+    "digital-human-koubo/skills/digital-human-koubo/assets/packaging/图鉴.jpg"
+   ],
+   "preview": {
+    "type": "image",
+    "path": "digital-human-koubo/skills/digital-human-koubo/assets/packaging/each/TeaserColdOpen.jpg"
+   },
+   "upstream_url": "https://github.com/andyhuo520/digital-human-koubo/tree/main/skills/digital-human-koubo/templates/packaging/src/kit",
+   "components": "TeaserColdOpen, ColdOpenFreeze, SearchTyping, NumberSpike, SlamText, WordStack, TornStrip, TextBehind"
+  },
+  {
+   "id": "koubo-pack-evidence-data",
+   "name_cn": "证据数据卡",
+   "name_en": "Packaging: evidence & data cards",
+   "look_cn": "证据数据类：截图飞入、文档标黄、数字滚动、参数卡、折线、地图航线等 15 个组件。",
+   "uses": [
+    "数据新闻",
+    "产品发布",
+    "宣传广告"
+   ],
+   "method": "数字人包装",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "全屏类盖住主播，数字类叠在主播旁，口播声照常",
+   "ad_tip_cn": "发布片用 SpecCard、Odometer 展示参数，GlassPanel 做质感对比；用户评价用 ReviewCards。",
+   "doc": "digital-human-koubo/skills/digital-human-koubo/references/packaging.md",
+   "files": [
+    "digital-human-koubo/skills/digital-human-koubo/references/packaging.md",
+    "digital-human-koubo/skills/digital-human-koubo/references/packaging-playbook.md",
+    "digital-human-koubo/skills/digital-human-koubo/templates/packaging/src/kit/registry.tsx",
+    "digital-human-koubo/skills/digital-human-koubo/assets/packaging/图鉴.jpg"
+   ],
+   "preview": {
+    "type": "image",
+    "path": "digital-human-koubo/skills/digital-human-koubo/assets/packaging/each/SpecCard.jpg"
+   },
+   "upstream_url": "https://github.com/andyhuo520/digital-human-koubo/tree/main/skills/digital-human-koubo/templates/packaging/src/kit",
+   "components": "EvidenceCard, DocFocus, SourceDoc, ZoomFocus, Counter, Odometer, GlassPanel, SpecCard, LineDraw, BarCompare, ReviewCards, ArchiveCards, MapRoute, CompareWipe, PaperCollage"
+  },
+  {
+   "id": "koubo-pack-callout-people",
+   "name_cn": "标注人物包装",
+   "name_en": "Packaging: callouts & name tags",
+   "look_cn": "标注人物类：手绘圈箭头、胶囊气泡、引线标签、名牌、下三分之一、出处角标、定格等 8 个。",
+   "uses": [
+    "数字人口播",
+    "知识解说",
+    "宣传广告"
+   ],
+   "method": "数字人包装",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "叠在主播和画面上，指向屏幕重点或标注人物身份",
+   "ad_tip_cn": "数字人自我介绍时用 LowerThird 标身份；功能演示用手绘圈和引线标签指向按钮。",
+   "doc": "digital-human-koubo/skills/digital-human-koubo/references/packaging.md",
+   "files": [
+    "digital-human-koubo/skills/digital-human-koubo/references/packaging.md",
+    "digital-human-koubo/skills/digital-human-koubo/references/packaging-playbook.md",
+    "digital-human-koubo/skills/digital-human-koubo/templates/packaging/src/kit/registry.tsx",
+    "digital-human-koubo/skills/digital-human-koubo/assets/packaging/图鉴.jpg"
+   ],
+   "preview": {
+    "type": "image",
+    "path": "digital-human-koubo/skills/digital-human-koubo/assets/packaging/each/LowerThird.jpg"
+   },
+   "upstream_url": "https://github.com/andyhuo520/digital-human-koubo/tree/main/skills/digital-human-koubo/templates/packaging/src/kit",
+   "components": "HandDraw, CalloutPill, LeaderLabel, TypedNameTag, LowerThird, NamePlate, SourceTag, FreezeFrame"
+  },
+  {
+   "id": "koubo-pack-rhythm-interact",
+   "name_cn": "节奏互动包装",
+   "name_en": "Packaging: rhythm & interaction",
+   "look_cn": "节奏互动类：景别硬切、关键词弹出、留存大字幕、弹幕、投票、故障插屏等 17 个组件。",
+   "uses": [
+    "数字人口播",
+    "社媒短片",
+    "宣传广告"
+   ],
+   "method": "数字人包装",
+   "pace": "快",
+   "can_avatar": true,
+   "avatar_how_cn": "多数叠加在主播身旁；PunchInHost 直接改主播层景别，不用重新生成",
+   "ad_tip_cn": "省钱提节奏：PunchInHost 把同一条口播切 1.0/1.18/1.32 倍景别；弹幕替观众说质疑。",
+   "doc": "digital-human-koubo/skills/digital-human-koubo/references/packaging.md",
+   "files": [
+    "digital-human-koubo/skills/digital-human-koubo/references/packaging.md",
+    "digital-human-koubo/skills/digital-human-koubo/references/packaging-playbook.md",
+    "digital-human-koubo/skills/digital-human-koubo/templates/packaging/src/kit/registry.tsx",
+    "digital-human-koubo/skills/digital-human-koubo/assets/packaging/图鉴.jpg"
+   ],
+   "preview": {
+    "type": "image",
+    "path": "digital-human-koubo/skills/digital-human-koubo/assets/packaging/each/PunchInHost.jpg"
+   },
+   "upstream_url": "https://github.com/andyhuo520/digital-human-koubo/tree/main/skills/digital-human-koubo/templates/packaging/src/kit",
+   "components": "PunchInHost, KeywordStack, RetentionCaption, TiltLine, Aside, Danmaku, ReactionPop, MemeWindow, PollPop, GlitchInterstitial, HostFloaters, ProgressChapters 等"
+  },
+  {
+   "id": "koubo-pack-chapter-structure",
+   "name_cn": "章节结构包装",
+   "name_en": "Packaging: chapters & recap",
+   "look_cn": "章节结构类：章节标题卡、复盘板、进度条与步骤徽章、倒计时药丸、背景鬼影词。",
+   "uses": [
+    "知识解说",
+    "产品发布",
+    "片头片尾"
+   ],
+   "method": "数字人包装",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "叠在主播上做进度提示，全屏卡片用于章节切换",
+   "ad_tip_cn": "较长的产品讲解或教程广告用进度条加章节卡，结尾用复盘板列一遍卖点再落号召。",
+   "doc": "digital-human-koubo/skills/digital-human-koubo/references/packaging.md",
+   "files": [
+    "digital-human-koubo/skills/digital-human-koubo/references/packaging.md",
+    "digital-human-koubo/skills/digital-human-koubo/references/packaging-playbook.md",
+    "digital-human-koubo/skills/digital-human-koubo/templates/packaging/src/kit/registry.tsx",
+    "digital-human-koubo/skills/digital-human-koubo/assets/packaging/图鉴.jpg"
+   ],
+   "preview": {
+    "type": "image",
+    "path": "digital-human-koubo/skills/digital-human-koubo/assets/packaging/each/ChapterCard.jpg"
+   },
+   "upstream_url": "https://github.com/andyhuo520/digital-human-koubo/tree/main/skills/digital-human-koubo/templates/packaging/src/kit",
+   "components": "ChapterCard, RecapBoard, ProgressChapters, ProgressTracker, Countdown, GhostWord"
+  },
+  {
+   "id": "koubo-pack-text-behind",
+   "name_cn": "景深字（字在人后）",
+   "name_en": "TextBehind depth text",
+   "look_cn": "大字或滚动数字放在主播身后，三层合成，可升起、砸入、数字滚动；要中景。",
+   "uses": [
+    "数字人口播",
+    "宣传广告",
+    "片头片尾"
+   ],
+   "method": "数字人包装",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "需要主播中景，先用人像分割抠像，只抠要用的几秒",
+   "ad_tip_cn": "价格对比或核心卖点（如 999 变 99）用景深大字，一片用 2–4 次，开场抛命题最抢眼。",
+   "doc": "digital-human-koubo/skills/digital-human-koubo/references/packaging.md",
+   "files": [
+    "digital-human-koubo/skills/digital-human-koubo/references/packaging.md",
+    "digital-human-koubo/skills/digital-human-koubo/scripts/cutout_video.py",
+    "digital-human-koubo/skills/digital-human-koubo/templates/packaging/src/kit/Depth.tsx"
+   ],
+   "preview": {
+    "type": "gif",
+    "path": "digital-human-koubo/docs/gifs/text-behind.gif",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/andyhuo520/digital-human-koubo/tree/main/skills/digital-human-koubo/templates/packaging/src/kit/Depth.tsx",
+   "components": "TextBehind"
+  },
+  {
+   "id": "koubo-pack-gallery",
+   "name_cn": "包装组件图鉴",
+   "name_en": "Packaging gallery overview",
+   "look_cn": "48 个包装组件的一页总览与演示片，每个组件一格，选包装前先看它。",
+   "uses": [
+    "数字人口播",
+    "宣传广告"
+   ],
+   "method": "数字人包装",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "总览，不含具体放法",
+   "ad_tip_cn": "给客户挑包装时先发图鉴，按组件名直接下单。",
+   "doc": "digital-human-koubo/skills/digital-human-koubo/references/packaging.md",
+   "files": [
+    "digital-human-koubo/skills/digital-human-koubo/assets/packaging/图鉴.jpg",
+    "digital-human-koubo/skills/digital-human-koubo/references/packaging.md",
+    "digital-human-koubo/skills/digital-human-koubo/templates/packaging/src/Root.tsx"
+   ],
+   "preview": {
+    "type": "gif",
+    "path": "digital-human-koubo/docs/gifs/packaging-gallery.gif",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/andyhuo520/digital-human-koubo/tree/main/skills/digital-human-koubo/assets/packaging",
+   "components": "全部 48 个组件，每个一格"
+  }
+ ]
+}

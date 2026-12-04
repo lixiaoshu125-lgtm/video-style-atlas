@@ -1,0 +1,409 @@
+{
+  "source": "mg",
+  "styles": [
+    {
+      "id": "mg-01-flat-vector",
+      "name_cn": "扁平矢量动效",
+      "name_en": "Flat Vector Motion Graphics",
+      "look_cn": "纯色大色块加几何化人物，无描边，高饱和撞色，元素弹性错峰入退场",
+      "uses": [
+        "宣传广告",
+        "产品发布",
+        "知识解说"
+      ],
+      "method": "代码渲染",
+      "pace": "中",
+      "can_avatar": true,
+      "avatar_how_cn": "画中画",
+      "ad_tip_cn": "SaaS 和产品介绍的基本盘；数字人放右下圆框，主屏用弹性入场的色块图标讲卖点。",
+      "doc": "mg-styles-15/prompts/01-flat-vector.md",
+      "files": [
+        "mg-styles-15/prompts/01-flat-vector.md",
+        "mg-styles-15/demos/01-flat-vector/index.html"
+      ],
+      "preview": {
+        "type": "video",
+        "path": "mg-styles-15/videos/01-flat-vector.mp4",
+        "start": 3
+      },
+      "upstream_url": "https://github.com/Vincentwei1021/mg-styles-15/blob/main/prompts/01-flat-vector.md"
+    },
+    {
+      "id": "mg-02-line-art",
+      "name_cn": "连续线条动画",
+      "name_en": "Line Art Animation",
+      "look_cn": "等宽细线单色或双色，大量留白，一笔连续生长，线忽然转成色块面",
+      "uses": [
+        "品牌片",
+        "片头片尾",
+        "艺术动画"
+      ],
+      "method": "代码渲染",
+      "pace": "慢",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "做高端、克制的品牌片或 logo 揭晓，线条一笔画出标志；画面空，数字人不好放。",
+      "doc": "mg-styles-15/prompts/02-line-art.md",
+      "files": [
+        "mg-styles-15/prompts/02-line-art.md",
+        "mg-styles-15/demos/02-line-art/index.html"
+      ],
+      "preview": {
+        "type": "video",
+        "path": "mg-styles-15/videos/02-line-art.mp4",
+        "start": 3
+      },
+      "upstream_url": "https://github.com/Vincentwei1021/mg-styles-15/blob/main/prompts/02-line-art.md"
+    },
+    {
+      "id": "mg-03-isometric",
+      "name_cn": "等轴微缩场景",
+      "name_en": "Isometric 2.5D",
+      "look_cn": "三十度等角投影，无灭点，微缩城市楼房逐座长出，平行滑轨式运镜",
+      "uses": [
+        "产品发布",
+        "知识解说",
+        "宣传广告"
+      ],
+      "method": "代码渲染",
+      "pace": "中",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "讲系统、流程、城市或平台的全景，一栋栋长出来对应功能模块；数字人可用小窗。",
+      "doc": "mg-styles-15/prompts/03-isometric.md",
+      "files": [
+        "mg-styles-15/prompts/03-isometric.md",
+        "mg-styles-15/demos/03-isometric/index.html"
+      ],
+      "preview": {
+        "type": "video",
+        "path": "mg-styles-15/videos/03-isometric.mp4",
+        "start": 3
+      },
+      "upstream_url": "https://github.com/Vincentwei1021/mg-styles-15/blob/main/prompts/03-isometric.md"
+    },
+    {
+      "id": "mg-04-3d-render",
+      "name_cn": "软胶 3D 质感",
+      "name_en": "3D Render CGI",
+      "look_cn": "糖果色软胶材质，柔和棚拍布光，浅景深，克隆阵列和软体碰撞",
+      "uses": [
+        "产品发布",
+        "品牌片",
+        "宣传广告"
+      ],
+      "method": "代码渲染",
+      "pace": "中",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "适合产品或吉祥物特写出场；建议路线要用 Blender，渲染成本比其他风格高。",
+      "doc": "mg-styles-15/prompts/04-3d-render.md",
+      "files": [
+        "mg-styles-15/prompts/04-3d-render.md",
+        "mg-styles-15/demos/04-3d-render/index.html"
+      ],
+      "preview": {
+        "type": "video",
+        "path": "mg-styles-15/videos/04-3d-render.mp4",
+        "start": 3
+      },
+      "upstream_url": "https://github.com/Vincentwei1021/mg-styles-15/blob/main/prompts/04-3d-render.md"
+    },
+    {
+      "id": "mg-05-cel-boil",
+      "name_cn": "手绘线条沸腾",
+      "name_en": "Cel Boil Hand-drawn",
+      "look_cn": "线条持续微抖，一拍二或一拍三节奏，拖影帧，纸纹底加手绘烟火水花",
+      "uses": [
+        "品牌片",
+        "艺术动画",
+        "社媒短片"
+      ],
+      "method": "代码渲染",
+      "pace": "中",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "手作感很强，适合手工、食品、文创品牌；人物和产品全手绘，数字人不自然。",
+      "doc": "mg-styles-15/prompts/05-cel-boil.md",
+      "files": [
+        "mg-styles-15/prompts/05-cel-boil.md",
+        "mg-styles-15/demos/05-cel-boil/index.html"
+      ],
+      "preview": {
+        "type": "video",
+        "path": "mg-styles-15/videos/05-cel-boil.mp4",
+        "start": 3
+      },
+      "upstream_url": "https://github.com/Vincentwei1021/mg-styles-15/blob/main/prompts/05-cel-boil.md"
+    },
+    {
+      "id": "mg-06-collage",
+      "name_cn": "拼贴剪贴",
+      "name_en": "Collage Cutout",
+      "look_cn": "照片剪影加白描边，半调网点，报纸纹理，比例失衡的超现实拼装，定格式抽帧",
+      "uses": [
+        "宣传广告",
+        "社媒短片",
+        "艺术动画"
+      ],
+      "method": "代码渲染",
+      "pace": "快",
+      "can_avatar": true,
+      "avatar_how_cn": "画中画",
+      "ad_tip_cn": "做态度鲜明的宣传、潮流和观点短片；数字人头像剪成白边贴纸风放进拼贴里。",
+      "doc": "mg-styles-15/prompts/06-collage.md",
+      "files": [
+        "mg-styles-15/prompts/06-collage.md",
+        "mg-styles-15/demos/06-collage/index.html"
+      ],
+      "preview": {
+        "type": "video",
+        "path": "mg-styles-15/videos/06-collage.mp4",
+        "start": 3
+      },
+      "upstream_url": "https://github.com/Vincentwei1021/mg-styles-15/blob/main/prompts/06-collage.md"
+    },
+    {
+      "id": "mg-07-liquid",
+      "name_cn": "液态流动",
+      "name_en": "Liquid Motion",
+      "look_cn": "有机曲线永不直线，波浪边缘转场，拉丝滴落，metaball 融合，次级液滴跟随",
+      "uses": [
+        "产品发布",
+        "片头片尾",
+        "品牌片"
+      ],
+      "method": "代码渲染",
+      "pace": "中",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "做饮品、护肤、化妆品或流体感科技品牌的开场和转场；数字人不适合放在液体里。",
+      "doc": "mg-styles-15/prompts/07-liquid.md",
+      "files": [
+        "mg-styles-15/prompts/07-liquid.md",
+        "mg-styles-15/demos/07-liquid/index.html"
+      ],
+      "preview": {
+        "type": "video",
+        "path": "mg-styles-15/videos/07-liquid.mp4",
+        "start": 3
+      },
+      "upstream_url": "https://github.com/Vincentwei1021/mg-styles-15/blob/main/prompts/07-liquid.md"
+    },
+    {
+      "id": "mg-08-morph",
+      "name_cn": "形变动画",
+      "name_en": "Shape Morph",
+      "look_cn": "轮廓连续过渡无跳变，中介形状桥接，变形瞬间挤压拉伸，一形变万象",
+      "uses": [
+        "知识解说",
+        "宣传广告",
+        "片头片尾"
+      ],
+      "method": "代码渲染",
+      "pace": "中",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "一个图形变成一连串图标，适合讲一个产品的多个场景用途；数字人可放角落小窗。",
+      "doc": "mg-styles-15/prompts/08-morph.md",
+      "files": [
+        "mg-styles-15/prompts/08-morph.md",
+        "mg-styles-15/demos/08-morph/index.html"
+      ],
+      "preview": {
+        "type": "video",
+        "path": "mg-styles-15/videos/08-morph.mp4",
+        "start": 3
+      },
+      "upstream_url": "https://github.com/Vincentwei1021/mg-styles-15/blob/main/prompts/08-morph.md"
+    },
+    {
+      "id": "mg-09-bauhaus",
+      "name_cn": "包豪斯几何构成",
+      "name_en": "Bauhaus Geometric Motion",
+      "look_cn": "基础几何形加红黄蓝黑，严格网格对齐，绕中心旋转，节拍驱动的模块化运动",
+      "uses": [
+        "品牌片",
+        "片头片尾",
+        "知识解说"
+      ],
+      "method": "代码渲染",
+      "pace": "快",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "节奏感强，适合设计、教育、工具类品牌的片头或数据开场；画面满，数字人只能小窗。",
+      "doc": "mg-styles-15/prompts/09-bauhaus.md",
+      "files": [
+        "mg-styles-15/prompts/09-bauhaus.md",
+        "mg-styles-15/demos/09-bauhaus/index.html"
+      ],
+      "preview": {
+        "type": "video",
+        "path": "mg-styles-15/videos/09-bauhaus.mp4",
+        "start": 3
+      },
+      "upstream_url": "https://github.com/Vincentwei1021/mg-styles-15/blob/main/prompts/09-bauhaus.md"
+    },
+    {
+      "id": "mg-10-synthwave",
+      "name_cn": "80 年代合成波",
+      "name_en": "Synthwave Retro",
+      "look_cn": "霓虹辉光，透视网格地平线，扫描线和 RGB 色偏，镀铬字，酸性配色，拟物窗口",
+      "uses": [
+        "MV音乐",
+        "游戏预告",
+        "宣传广告"
+      ],
+      "method": "代码渲染",
+      "pace": "快",
+      "can_avatar": true,
+      "avatar_how_cn": "画中画",
+      "ad_tip_cn": "做潮流、音乐、科技怀旧类宣传；数字人放复古拟物窗口或老电视里最自然。",
+      "doc": "mg-styles-15/prompts/10-synthwave.md",
+      "files": [
+        "mg-styles-15/prompts/10-synthwave.md",
+        "mg-styles-15/demos/10-synthwave/index.html"
+      ],
+      "preview": {
+        "type": "video",
+        "path": "mg-styles-15/videos/10-synthwave.mp4",
+        "start": 3
+      },
+      "upstream_url": "https://github.com/Vincentwei1021/mg-styles-15/blob/main/prompts/10-synthwave.md"
+    },
+    {
+      "id": "mg-12-aurora-glass",
+      "name_cn": "弥散玻璃拟态",
+      "name_en": "Aurora Glass",
+      "look_cn": "大色斑高斯模糊缓慢漂移，磨砂玻璃卡片加一像素高光边，邻近色低对比",
+      "uses": [
+        "产品发布",
+        "品牌片",
+        "数字人口播"
+      ],
+      "method": "代码渲染",
+      "pace": "慢",
+      "can_avatar": true,
+      "avatar_how_cn": "半身抠像",
+      "ad_tip_cn": "苹果式发布会质感，做 AI、软件产品发布；数字人半身抠像站在玻璃卡片前很合适。",
+      "doc": "mg-styles-15/prompts/12-aurora-glass.md",
+      "files": [
+        "mg-styles-15/prompts/12-aurora-glass.md",
+        "mg-styles-15/demos/12-aurora-glass/index.html"
+      ],
+      "preview": {
+        "type": "video",
+        "path": "mg-styles-15/videos/12-aurora-glass.mp4",
+        "start": 3
+      },
+      "upstream_url": "https://github.com/Vincentwei1021/mg-styles-15/blob/main/prompts/12-aurora-glass.md"
+    },
+    {
+      "id": "mg-18-hanazi",
+      "name_cn": "综艺花字",
+      "name_en": "Variety Hanazi Captions",
+      "look_cn": "多层描边圆体胖字，高饱和撞色加白边投影，弹性 pop 入场，手绘爆炸框汗滴",
+      "uses": [
+        "社媒短片",
+        "宣传广告"
+      ],
+      "method": "代码渲染",
+      "pace": "快",
+      "can_avatar": true,
+      "avatar_how_cn": "画中画",
+      "ad_tip_cn": "竖屏 1080×1920，短视频带货和口播的字幕包装；数字人占画面中心，花字围着他弹出。",
+      "doc": "mg-styles-15/prompts/18-hanazi.md",
+      "files": [
+        "mg-styles-15/prompts/18-hanazi.md",
+        "mg-styles-15/demos/18-hanazi/index.html"
+      ],
+      "preview": {
+        "type": "video",
+        "path": "mg-styles-15/videos/18-hanazi.mp4",
+        "start": 3
+      },
+      "upstream_url": "https://github.com/Vincentwei1021/mg-styles-15/blob/main/prompts/18-hanazi.md"
+    },
+    {
+      "id": "mg-19-paperclip",
+      "name_cn": "贴纸人科普 MG",
+      "name_en": "Sticker Explainer (PaperClip)",
+      "look_cn": "照片贴纸化粗白描边，蓝灰米白冷静底，扁平图标加精确图表，大画布平移缩放",
+      "uses": [
+        "知识解说",
+        "数据新闻",
+        "宣传广告"
+      ],
+      "method": "代码渲染",
+      "pace": "快",
+      "can_avatar": true,
+      "avatar_how_cn": "画中画",
+      "ad_tip_cn": "信息密度高的科普和产品拆解；数字人放小窗口讲，大画布上的贴纸随口播平移。",
+      "doc": "mg-styles-15/prompts/19-paperclip.md",
+      "files": [
+        "mg-styles-15/prompts/19-paperclip.md",
+        "mg-styles-15/demos/19-paperclip/index.html"
+      ],
+      "preview": {
+        "type": "video",
+        "path": "mg-styles-15/videos/19-paperclip.mp4",
+        "start": 3
+      },
+      "upstream_url": "https://github.com/Vincentwei1021/mg-styles-15/blob/main/prompts/19-paperclip.md"
+    },
+    {
+      "id": "mg-20-pixel",
+      "name_cn": "像素风",
+      "name_en": "Pixel Art 8-bit",
+      "look_cn": "大颗粒像素硬边，八到三十二色，每秒八到十二帧精灵动画，抖动渐变加 CRT 扫描线",
+      "uses": [
+        "游戏预告",
+        "社媒短片",
+        "MV音乐"
+      ],
+      "method": "代码渲染",
+      "pace": "快",
+      "can_avatar": false,
+      "avatar_how_cn": "",
+      "ad_tip_cn": "做游戏、复古、活动类宣传；人物只能是像素精灵，不适合放真人数字人。",
+      "doc": "mg-styles-15/prompts/20-pixel.md",
+      "files": [
+        "mg-styles-15/prompts/20-pixel.md",
+        "mg-styles-15/demos/20-pixel/index.html"
+      ],
+      "preview": {
+        "type": "video",
+        "path": "mg-styles-15/videos/20-pixel.mp4",
+        "start": 3
+      },
+      "upstream_url": "https://github.com/Vincentwei1021/mg-styles-15/blob/main/prompts/20-pixel.md"
+    },
+    {
+      "id": "mg-22-hud",
+      "name_cn": "赛博 HUD 界面",
+      "name_en": "Cyberpunk HUD FUI",
+      "look_cn": "青橙霓虹线框，目标锁定框和十字准星，雷达环扫，等宽小字数据流，六边形网格",
+      "uses": [
+        "游戏预告",
+        "产品发布",
+        "片头片尾"
+      ],
+      "method": "代码渲染",
+      "pace": "快",
+      "can_avatar": true,
+      "avatar_how_cn": "画中画",
+      "ad_tip_cn": "做科技、安防、AI 产品的发布片；数字人放在锁定框里，像被扫描识别的目标。",
+      "doc": "mg-styles-15/prompts/22-hud.md",
+      "files": [
+        "mg-styles-15/prompts/22-hud.md",
+        "mg-styles-15/demos/22-hud/index.html"
+      ],
+      "preview": {
+        "type": "video",
+        "path": "mg-styles-15/videos/22-hud.mp4",
+        "start": 3
+      },
+      "upstream_url": "https://github.com/Vincentwei1021/mg-styles-15/blob/main/prompts/22-hud.md"
+    }
+  ]
+}
