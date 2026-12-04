@@ -49,6 +49,7 @@ claude mcp add --scope user video-style-atlas -- python -I -X utf8 C:\Users\lang
 | 总目录（插件读） | `catalog.json`（`tools/build_catalog.py` 生成） |
 | 看板 | `site/index.html`，数据 `site/catalog.js`，预览 `site/media/` |
 | 插件 | `mcp/server.py`（只用 Python 标准库，不用装包） |
+| 没有示例视频的提示词卡的示意图 | `tools/gen_prompt_stills.py`：Runware 上的 Seedream 5.5，每张 0.02 美元；看板上标「AI 示意图」。2026-12-04 生了 100 张（含重生 13 张拼格 / 横倒的），共 2.28 美元 |
 | 网页工程的预览（HyperFrames / html-video） | `tools/render_html_previews.py`：本机 Chrome 逐帧截图，不花钱；单文件模板从头截，长工程挑变化最多的 6 秒 |
 
 ## 加一个来源

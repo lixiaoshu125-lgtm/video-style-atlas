@@ -110,7 +110,7 @@ def main():
     (ROOT / "catalog.json").write_text(json.dumps(styles, ensure_ascii=False, indent=1), encoding="utf-8")
     lite = [{k: s.get(k) for k in ("id", "name_cn", "name_en", "look_cn", "uses", "method", "pace", "can_avatar",
                                     "avatar_how_cn", "ad_tip_cn", "doc", "files", "upstream_url", "source",
-                                    "source_name", "license", "credit", "media", "preview_url")} for s in styles]
+                                    "source_name", "license", "credit", "media", "preview_url", "preview_note")} for s in styles]
     (ROOT / "site" / "catalog.js").write_text("window.CATALOG = " + json.dumps(lite, ensure_ascii=False) + ";\n",
                                               encoding="utf-8")
     print(f"{len(styles)} 种风格 → catalog.json、site/catalog.js")
