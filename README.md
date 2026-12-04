@@ -9,15 +9,15 @@
 | 来源 | 星数 | 有什么 | 许可 |
 |---|---|---|---|
 | [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 25k | 99 种代码做片风格（含玻璃产品、发布会、新闻包装、HUD…） | 文档 CC BY-NC 4.0（自己和合作方做片可用，含商业片）；演示片 CC BY 4.0；代码 MIT |
-| [花叔 huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) | 8.2k | 36 种艺术风格 + 9 种解说语法（含讲解员口播） | MIT |
-| [html-video](https://github.com/nexu-io/html-video) | 5k | HTML 视频模板（产品宣传、数据、社媒） | Apache-2.0 |
+| [花叔 huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) | 8.2k | 36 种艺术风格 + 9 种解说语法（含讲解员口播），共 45 条 | MIT |
+| [html-video](https://github.com/nexu-io/html-video) | 5k | 23 套 HTML 视频模板（产品宣传、数据、社媒） | Apache-2.0 |
 | [mg-styles-15](https://github.com/Vincentwei1021/mg-styles-15) | 4.4k | 15 种 MG 动效风格 | MIT |
-| [digital-human-koubo](https://github.com/andyhuo520/digital-human-koubo) | 2.3k | 中文数字人口播剪辑风格 + 包装组件 | MIT |
-| [hyperframes-launches](https://github.com/heygen-com/hyperframes-launches) | 744 | HeyGen 真实产品发布片工程 | Apache-2.0 |
+| [digital-human-koubo](https://github.com/andyhuo520/digital-human-koubo) | 2.3k | 5 种中文数字人口播剪辑风格 + 48 个包装组件（按类合成 7 条），共 13 条 | MIT |
+| [hyperframes-launches](https://github.com/heygen-com/hyperframes-launches) | 744 | 20 支 HeyGen 真实产品发布片工程 | Apache-2.0 |
 | [Seedance 2.5 运镜库](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) | 459 | 137 种电影运镜 + 参考小视频 | MIT |
-| [Seedance 2.5 提示词精选](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills) | 281 | 100 多条视频模型提示词 | CC BY 4.0 |
+| [Seedance 2.5 提示词精选](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills) | 281 | README 精选的 150 条 Seedance 提示词（50 条有示例视频） | CC BY 4.0 |
 
-挑选标准：星数高或官方出品、许可证写清楚、每种风格有成片预览或完整说明。没收的和原因也写在 `sources.json`。
+合计 **502 种**（2026-12-04）。挑选标准：星数高或官方出品、许可证写清楚、每种风格有成片预览或完整说明。没收的和原因也写在 `sources.json`。
 
 **来源仓库不放进本仓库**（`sources/` 不提交）：本仓库只放我们自己写的中文目录、预览小片和插件，用的时候按 `sources.json` 拉到本机，插件从本机读原文。这样也守住 Opuscar 文档「不再分发」的许可。
 
