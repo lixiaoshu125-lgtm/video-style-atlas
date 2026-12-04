@@ -5452,7 +5452,10 @@
   "license": "MIT",
   "credit": "huashu-art-motion by alchaincyf (花叔)",
   "how_to_make": "代码做片：按 huashu-art-motion 的 SKILL.md 流程（一帧先行 → 渲染器 → 让画活起来），风格细节读对应配方卡；口播整片看 references/12、13。可以直接把仓库当技能装进 ~/.claude/skills 用。",
-  "media": {}
+  "media": {
+   "video": "media/huashu-rick-morty.mp4",
+   "poster": "media/huashu-rick-morty.jpg"
+  }
  },
  {
   "id": "huashu-roman",
@@ -5822,6 +5825,7 @@
   "credit": "hyperframes-launches by HeyGen",
   "how_to_make": "代码做片：HyperFrames（HTML 写画面、渲成 MP4）。参考这支发布片的工程结构（compositions/、index.html、hyperframes.json），用 `npx hyperframes` 渲染；需要先装 HyperFrames（heygen-com/hyperframes）。",
   "media": {
+   "video": "media/launches-claude-design-send-hyperframes-launch.mp4",
    "poster": "media/launches-claude-design-send-hyperframes-launch.jpg"
   }
  },
@@ -5858,7 +5862,10 @@
   "license": "Apache-2.0",
   "credit": "hyperframes-launches by HeyGen",
   "how_to_make": "代码做片：HyperFrames（HTML 写画面、渲成 MP4）。参考这支发布片的工程结构（compositions/、index.html、hyperframes.json），用 `npx hyperframes` 渲染；需要先装 HyperFrames（heygen-com/hyperframes）。",
-  "media": {}
+  "media": {
+   "video": "media/launches-claude-paper-launch.mp4",
+   "poster": "media/launches-claude-paper-launch.jpg"
+  }
  },
  {
   "id": "launches-cloud-render-launch",
@@ -5892,7 +5899,10 @@
   "license": "Apache-2.0",
   "credit": "hyperframes-launches by HeyGen",
   "how_to_make": "代码做片：HyperFrames（HTML 写画面、渲成 MP4）。参考这支发布片的工程结构（compositions/、index.html、hyperframes.json），用 `npx hyperframes` 渲染；需要先装 HyperFrames（heygen-com/hyperframes）。",
-  "media": {}
+  "media": {
+   "video": "media/launches-cloud-render-launch.mp4",
+   "poster": "media/launches-cloud-render-launch.jpg"
+  }
  },
  {
   "id": "launches-codex-five-hour-limit-replica",
@@ -5963,6 +5973,7 @@
   "credit": "hyperframes-launches by HeyGen",
   "how_to_make": "代码做片：HyperFrames（HTML 写画面、渲成 MP4）。参考这支发布片的工程结构（compositions/、index.html、hyperframes.json），用 `npx hyperframes` 渲染；需要先装 HyperFrames（heygen-com/hyperframes）。",
   "media": {
+   "video": "media/launches-figma-launch.mp4",
    "poster": "media/launches-figma-launch.jpg"
   }
  },
@@ -6074,7 +6085,10 @@
   "license": "Apache-2.0",
   "credit": "hyperframes-launches by HeyGen",
   "how_to_make": "代码做片：HyperFrames（HTML 写画面、渲成 MP4）。参考这支发布片的工程结构（compositions/、index.html、hyperframes.json），用 `npx hyperframes` 渲染；需要先装 HyperFrames（heygen-com/hyperframes）。",
-  "media": {}
+  "media": {
+   "video": "media/launches-hf-heygen-stripe.mp4",
+   "poster": "media/launches-hf-heygen-stripe.jpg"
+  }
  },
  {
   "id": "launches-hyperframes-launch",
@@ -6147,6 +6161,7 @@
   "credit": "hyperframes-launches by HeyGen",
   "how_to_make": "代码做片：HyperFrames（HTML 写画面、渲成 MP4）。参考这支发布片的工程结构（compositions/、index.html、hyperframes.json），用 `npx hyperframes` 渲染；需要先装 HyperFrames（heygen-com/hyperframes）。",
   "media": {
+   "video": "media/launches-inspector-launch.mp4",
    "poster": "media/launches-inspector-launch.jpg"
   }
  },
@@ -6256,7 +6271,10 @@
   "license": "Apache-2.0",
   "credit": "hyperframes-launches by HeyGen",
   "how_to_make": "代码做片：HyperFrames（HTML 写画面、渲成 MP4）。参考这支发布片的工程结构（compositions/、index.html、hyperframes.json），用 `npx hyperframes` 渲染；需要先装 HyperFrames（heygen-com/hyperframes）。",
-  "media": {}
+  "media": {
+   "video": "media/launches-pr-to-video-launch.mp4",
+   "poster": "media/launches-pr-to-video-launch.jpg"
+  }
  },
  {
   "id": "launches-sfx-music-launch",
@@ -6291,6 +6309,7 @@
   "credit": "hyperframes-launches by HeyGen",
   "how_to_make": "代码做片：HyperFrames（HTML 写画面、渲成 MP4）。参考这支发布片的工程结构（compositions/、index.html、hyperframes.json），用 `npx hyperframes` 渲染；需要先装 HyperFrames（heygen-com/hyperframes）。",
   "media": {
+   "video": "media/launches-sfx-music-launch.mp4",
    "poster": "media/launches-sfx-music-launch.jpg"
   }
  },
@@ -6327,7 +6346,10 @@
   "license": "Apache-2.0",
   "credit": "hyperframes-launches by HeyGen",
   "how_to_make": "代码做片：HyperFrames（HTML 写画面、渲成 MP4）。参考这支发布片的工程结构（compositions/、index.html、hyperframes.json），用 `npx hyperframes` 渲染；需要先装 HyperFrames（heygen-com/hyperframes）。",
-  "media": {}
+  "media": {
+   "video": "media/launches-spacex-launch.mp4",
+   "poster": "media/launches-spacex-launch.jpg"
+  }
  },
  {
   "id": "launches-texture-launch-video",
@@ -6361,7 +6383,10 @@
   "license": "Apache-2.0",
   "credit": "hyperframes-launches by HeyGen",
   "how_to_make": "代码做片：HyperFrames（HTML 写画面、渲成 MP4）。参考这支发布片的工程结构（compositions/、index.html、hyperframes.json），用 `npx hyperframes` 渲染；需要先装 HyperFrames（heygen-com/hyperframes）。",
-  "media": {}
+  "media": {
+   "video": "media/launches-texture-launch-video.mp4",
+   "poster": "media/launches-texture-launch-video.jpg"
+  }
  },
  {
   "id": "launches-timeline-launch",
@@ -6395,7 +6420,10 @@
   "license": "Apache-2.0",
   "credit": "hyperframes-launches by HeyGen",
   "how_to_make": "代码做片：HyperFrames（HTML 写画面、渲成 MP4）。参考这支发布片的工程结构（compositions/、index.html、hyperframes.json），用 `npx hyperframes` 渲染；需要先装 HyperFrames（heygen-com/hyperframes）。",
-  "media": {}
+  "media": {
+   "video": "media/launches-timeline-launch.mp4",
+   "poster": "media/launches-timeline-launch.jpg"
+  }
  },
  {
   "id": "launches-variables-launch",
@@ -6467,7 +6495,10 @@
   "license": "Apache-2.0",
   "credit": "hyperframes-launches by HeyGen",
   "how_to_make": "代码做片：HyperFrames（HTML 写画面、渲成 MP4）。参考这支发布片的工程结构（compositions/、index.html、hyperframes.json），用 `npx hyperframes` 渲染；需要先装 HyperFrames（heygen-com/hyperframes）。",
-  "media": {}
+  "media": {
+   "video": "media/launches-vfx-heygen-combined.mp4",
+   "poster": "media/launches-vfx-heygen-combined.jpg"
+  }
  },
  {
   "id": "launches-website-to-hyperframes",
@@ -6501,7 +6532,10 @@
   "license": "Apache-2.0",
   "credit": "hyperframes-launches by HeyGen",
   "how_to_make": "代码做片：HyperFrames（HTML 写画面、渲成 MP4）。参考这支发布片的工程结构（compositions/、index.html、hyperframes.json），用 `npx hyperframes` 渲染；需要先装 HyperFrames（heygen-com/hyperframes）。",
-  "media": {}
+  "media": {
+   "video": "media/launches-website-to-hyperframes.mp4",
+   "poster": "media/launches-website-to-hyperframes.jpg"
+  }
  },
  {
   "id": "htmlvideo-frame-bold-poster",
@@ -6536,6 +6570,7 @@
   "credit": "html-video by nexu-io",
   "how_to_make": "代码做片：html-video 模板（HTML/CSS + 数据驱动），按仓库 README 装好后选这个模板、填文案数据、本地导出 MP4。",
   "media": {
+   "video": "media/htmlvideo-frame-bold-poster.mp4",
    "poster": "media/htmlvideo-frame-bold-poster.jpg"
   }
  },
@@ -6572,6 +6607,7 @@
   "credit": "html-video by nexu-io",
   "how_to_make": "代码做片：html-video 模板（HTML/CSS + 数据驱动），按仓库 README 装好后选这个模板、填文案数据、本地导出 MP4。",
   "media": {
+   "video": "media/htmlvideo-frame-bold-signal.mp4",
    "poster": "media/htmlvideo-frame-bold-signal.jpg"
   }
  },
@@ -6608,6 +6644,7 @@
   "credit": "html-video by nexu-io",
   "how_to_make": "代码做片：html-video 模板（HTML/CSS + 数据驱动），按仓库 README 装好后选这个模板、填文案数据、本地导出 MP4。",
   "media": {
+   "video": "media/htmlvideo-frame-build-minimal.mp4",
    "poster": "media/htmlvideo-frame-build-minimal.jpg"
   }
  },
@@ -6644,6 +6681,7 @@
   "credit": "html-video by nexu-io",
   "how_to_make": "代码做片：html-video 模板（HTML/CSS + 数据驱动），按仓库 README 装好后选这个模板、填文案数据、本地导出 MP4。",
   "media": {
+   "video": "media/htmlvideo-frame-creative-voltage.mp4",
    "poster": "media/htmlvideo-frame-creative-voltage.jpg"
   }
  },
@@ -6680,6 +6718,7 @@
   "credit": "html-video by nexu-io",
   "how_to_make": "代码做片：html-video 模板（HTML/CSS + 数据驱动），按仓库 README 装好后选这个模板、填文案数据、本地导出 MP4。",
   "media": {
+   "video": "media/htmlvideo-frame-data-chart-nyt.mp4",
    "poster": "media/htmlvideo-frame-data-chart-nyt.jpg"
   }
  },
@@ -6750,6 +6789,7 @@
   "credit": "html-video by nexu-io",
   "how_to_make": "代码做片：html-video 模板（HTML/CSS + 数据驱动），按仓库 README 装好后选这个模板、填文案数据、本地导出 MP4。",
   "media": {
+   "video": "media/htmlvideo-frame-decision-tree.mp4",
    "poster": "media/htmlvideo-frame-decision-tree.jpg"
   }
  },
@@ -6786,6 +6826,7 @@
   "credit": "html-video by nexu-io",
   "how_to_make": "代码做片：html-video 模板（HTML/CSS + 数据驱动），按仓库 README 装好后选这个模板、填文案数据、本地导出 MP4。",
   "media": {
+   "video": "media/htmlvideo-frame-electric-studio.mp4",
    "poster": "media/htmlvideo-frame-electric-studio.jpg"
   }
  },
@@ -6822,6 +6863,7 @@
   "credit": "html-video by nexu-io",
   "how_to_make": "代码做片：html-video 模板（HTML/CSS + 数据驱动），按仓库 README 装好后选这个模板、填文案数据、本地导出 MP4。",
   "media": {
+   "video": "media/htmlvideo-frame-glitch-title.mp4",
    "poster": "media/htmlvideo-frame-glitch-title.jpg"
   }
  },
@@ -6857,6 +6899,7 @@
   "credit": "html-video by nexu-io",
   "how_to_make": "代码做片：html-video 模板（HTML/CSS + 数据驱动），按仓库 README 装好后选这个模板、填文案数据、本地导出 MP4。",
   "media": {
+   "video": "media/htmlvideo-frame-kinetic-type.mp4",
    "poster": "media/htmlvideo-frame-kinetic-type.jpg"
   }
  },
@@ -6893,6 +6936,7 @@
   "credit": "html-video by nexu-io",
   "how_to_make": "代码做片：html-video 模板（HTML/CSS + 数据驱动），按仓库 README 装好后选这个模板、填文案数据、本地导出 MP4。",
   "media": {
+   "video": "media/htmlvideo-frame-light-leak-cinema.mp4",
    "poster": "media/htmlvideo-frame-light-leak-cinema.jpg"
   }
  },
@@ -6929,6 +6973,7 @@
   "credit": "html-video by nexu-io",
   "how_to_make": "代码做片：html-video 模板（HTML/CSS + 数据驱动），按仓库 README 装好后选这个模板、填文案数据、本地导出 MP4。",
   "media": {
+   "video": "media/htmlvideo-frame-liquid-bg-hero.mp4",
    "poster": "media/htmlvideo-frame-liquid-bg-hero.jpg"
   }
  },
@@ -6964,6 +7009,7 @@
   "credit": "html-video by nexu-io",
   "how_to_make": "代码做片：html-video 模板（HTML/CSS + 数据驱动），按仓库 README 装好后选这个模板、填文案数据、本地导出 MP4。",
   "media": {
+   "video": "media/htmlvideo-frame-logo-outro.mp4",
    "poster": "media/htmlvideo-frame-logo-outro.jpg"
   }
  },
@@ -6998,6 +7044,7 @@
   "credit": "html-video by nexu-io",
   "how_to_make": "代码做片：html-video 模板（HTML/CSS + 数据驱动），按仓库 README 装好后选这个模板、填文案数据、本地导出 MP4。",
   "media": {
+   "video": "media/htmlvideo-frame-nyt-graph.mp4",
    "poster": "media/htmlvideo-frame-nyt-graph.jpg"
   }
  },
@@ -7034,6 +7081,7 @@
   "credit": "html-video by nexu-io",
   "how_to_make": "代码做片：html-video 模板（HTML/CSS + 数据驱动），按仓库 README 装好后选这个模板、填文案数据、本地导出 MP4。",
   "media": {
+   "video": "media/htmlvideo-frame-pentagram-stat.mp4",
    "poster": "media/htmlvideo-frame-pentagram-stat.jpg"
   }
  },
@@ -7068,6 +7116,7 @@
   "credit": "html-video by nexu-io",
   "how_to_make": "代码做片：html-video 模板（HTML/CSS + 数据驱动），按仓库 README 装好后选这个模板、填文案数据、本地导出 MP4。",
   "media": {
+   "video": "media/htmlvideo-frame-play-mode.mp4",
    "poster": "media/htmlvideo-frame-play-mode.jpg"
   }
  },
@@ -7102,6 +7151,7 @@
   "credit": "html-video by nexu-io",
   "how_to_make": "代码做片：html-video 模板（HTML/CSS + 数据驱动），按仓库 README 装好后选这个模板、填文案数据、本地导出 MP4。",
   "media": {
+   "video": "media/htmlvideo-frame-product-promo.mp4",
    "poster": "media/htmlvideo-frame-product-promo.jpg"
   }
  },
@@ -7137,6 +7187,7 @@
   "credit": "html-video by nexu-io",
   "how_to_make": "代码做片：html-video 模板（HTML/CSS + 数据驱动），按仓库 README 装好后选这个模板、填文案数据、本地导出 MP4。",
   "media": {
+   "video": "media/htmlvideo-frame-product-promo-30s.mp4",
    "poster": "media/htmlvideo-frame-product-promo-30s.jpg"
   }
  },
@@ -7172,6 +7223,7 @@
   "credit": "html-video by nexu-io",
   "how_to_make": "代码做片：html-video 模板（HTML/CSS + 数据驱动），按仓库 README 装好后选这个模板、填文案数据、本地导出 MP4。",
   "media": {
+   "video": "media/htmlvideo-frame-swiss-grid.mp4",
    "poster": "media/htmlvideo-frame-swiss-grid.jpg"
   }
  },
@@ -7208,6 +7260,7 @@
   "credit": "html-video by nexu-io",
   "how_to_make": "代码做片：html-video 模板（HTML/CSS + 数据驱动），按仓库 README 装好后选这个模板、填文案数据、本地导出 MP4。",
   "media": {
+   "video": "media/htmlvideo-frame-takram-organic.mp4",
    "poster": "media/htmlvideo-frame-takram-organic.jpg"
   }
  },
@@ -7242,6 +7295,7 @@
   "credit": "html-video by nexu-io",
   "how_to_make": "代码做片：html-video 模板（HTML/CSS + 数据驱动），按仓库 README 装好后选这个模板、填文案数据、本地导出 MP4。",
   "media": {
+   "video": "media/htmlvideo-frame-vignelli.mp4",
    "poster": "media/htmlvideo-frame-vignelli.jpg"
   }
  },
@@ -7277,6 +7331,7 @@
   "credit": "html-video by nexu-io",
   "how_to_make": "代码做片：html-video 模板（HTML/CSS + 数据驱动），按仓库 README 装好后选这个模板、填文案数据、本地导出 MP4。",
   "media": {
+   "video": "media/htmlvideo-frame-warm-grain.mp4",
    "poster": "media/htmlvideo-frame-warm-grain.jpg"
   }
  },
@@ -7313,6 +7368,7 @@
   "credit": "html-video by nexu-io",
   "how_to_make": "代码做片：html-video 模板（HTML/CSS + 数据驱动），按仓库 README 装好后选这个模板、填文案数据、本地导出 MP4。",
   "media": {
+   "video": "media/htmlvideo-vfx-text-cursor.mp4",
    "poster": "media/htmlvideo-vfx-text-cursor.jpg"
   }
  },
@@ -7488,8 +7544,9 @@
    "digital-human-koubo/skills/digital-human-koubo/assets/packaging/图鉴.jpg"
   ],
   "preview": {
-   "type": "image",
-   "path": "digital-human-koubo/skills/digital-human-koubo/assets/packaging/each/LowerThird.jpg"
+   "type": "video",
+   "path": "_remote/koubo-packaging-gallery.mp4",
+   "start": 14.9
   },
   "upstream_url": "https://github.com/andyhuo520/digital-human-koubo/tree/main/skills/digital-human-koubo/templates/packaging/src/kit",
   "components": "HandDraw, CalloutPill, LeaderLabel, TypedNameTag, LowerThird, NamePlate, SourceTag, FreezeFrame",
@@ -7499,6 +7556,7 @@
   "credit": "digital-human-koubo by andyhuo520",
   "how_to_make": "数字人口播：先用数字人工具出口播视频（我们走 ai-film-avatar / 客户专属技能），再按这个风格的剪辑规范和包装组件（Remotion）加字幕条、信息卡、B-roll。",
   "media": {
+   "video": "media/koubo-pack-callout-people.mp4",
    "poster": "media/koubo-pack-callout-people.jpg"
   }
  },
@@ -7525,8 +7583,9 @@
    "digital-human-koubo/skills/digital-human-koubo/assets/packaging/图鉴.jpg"
   ],
   "preview": {
-   "type": "image",
-   "path": "digital-human-koubo/skills/digital-human-koubo/assets/packaging/each/ChapterCard.jpg"
+   "type": "video",
+   "path": "_remote/koubo-packaging-gallery.mp4",
+   "start": 22.9
   },
   "upstream_url": "https://github.com/andyhuo520/digital-human-koubo/tree/main/skills/digital-human-koubo/templates/packaging/src/kit",
   "components": "ChapterCard, RecapBoard, ProgressChapters, ProgressTracker, Countdown, GhostWord",
@@ -7536,6 +7595,7 @@
   "credit": "digital-human-koubo by andyhuo520",
   "how_to_make": "数字人口播：先用数字人工具出口播视频（我们走 ai-film-avatar / 客户专属技能），再按这个风格的剪辑规范和包装组件（Remotion）加字幕条、信息卡、B-roll。",
   "media": {
+   "video": "media/koubo-pack-chapter-structure.mp4",
    "poster": "media/koubo-pack-chapter-structure.jpg"
   }
  },
@@ -7562,8 +7622,9 @@
    "digital-human-koubo/skills/digital-human-koubo/assets/packaging/图鉴.jpg"
   ],
   "preview": {
-   "type": "image",
-   "path": "digital-human-koubo/skills/digital-human-koubo/assets/packaging/each/SpecCard.jpg"
+   "type": "video",
+   "path": "_remote/koubo-packaging-gallery.mp4",
+   "start": 26.5
   },
   "upstream_url": "https://github.com/andyhuo520/digital-human-koubo/tree/main/skills/digital-human-koubo/templates/packaging/src/kit",
   "components": "EvidenceCard, DocFocus, SourceDoc, ZoomFocus, Counter, Odometer, GlassPanel, SpecCard, LineDraw, BarCompare, ReviewCards, ArchiveCards, MapRoute, CompareWipe, PaperCollage",
@@ -7573,6 +7634,7 @@
   "credit": "digital-human-koubo by andyhuo520",
   "how_to_make": "数字人口播：先用数字人工具出口播视频（我们走 ai-film-avatar / 客户专属技能），再按这个风格的剪辑规范和包装组件（Remotion）加字幕条、信息卡、B-roll。",
   "media": {
+   "video": "media/koubo-pack-evidence-data.mp4",
    "poster": "media/koubo-pack-evidence-data.jpg"
   }
  },
@@ -7636,8 +7698,9 @@
    "digital-human-koubo/skills/digital-human-koubo/assets/packaging/图鉴.jpg"
   ],
   "preview": {
-   "type": "image",
-   "path": "digital-human-koubo/skills/digital-human-koubo/assets/packaging/each/TeaserColdOpen.jpg"
+   "type": "video",
+   "path": "_remote/koubo-packaging-gallery.mp4",
+   "start": 43.0
   },
   "upstream_url": "https://github.com/andyhuo520/digital-human-koubo/tree/main/skills/digital-human-koubo/templates/packaging/src/kit",
   "components": "TeaserColdOpen, ColdOpenFreeze, SearchTyping, NumberSpike, SlamText, WordStack, TornStrip, TextBehind",
@@ -7647,6 +7710,7 @@
   "credit": "digital-human-koubo by andyhuo520",
   "how_to_make": "数字人口播：先用数字人工具出口播视频（我们走 ai-film-avatar / 客户专属技能），再按这个风格的剪辑规范和包装组件（Remotion）加字幕条、信息卡、B-roll。",
   "media": {
+   "video": "media/koubo-pack-hook-opening.mp4",
    "poster": "media/koubo-pack-hook-opening.jpg"
   }
  },
@@ -7673,8 +7737,9 @@
    "digital-human-koubo/skills/digital-human-koubo/assets/packaging/图鉴.jpg"
   ],
   "preview": {
-   "type": "image",
-   "path": "digital-human-koubo/skills/digital-human-koubo/assets/packaging/each/PunchInHost.jpg"
+   "type": "video",
+   "path": "_remote/koubo-packaging-gallery.mp4",
+   "start": 97.6
   },
   "upstream_url": "https://github.com/andyhuo520/digital-human-koubo/tree/main/skills/digital-human-koubo/templates/packaging/src/kit",
   "components": "PunchInHost, KeywordStack, RetentionCaption, TiltLine, Aside, Danmaku, ReactionPop, MemeWindow, PollPop, GlitchInterstitial, HostFloaters, ProgressChapters 等",
@@ -7684,6 +7749,7 @@
   "credit": "digital-human-koubo by andyhuo520",
   "how_to_make": "数字人口播：先用数字人工具出口播视频（我们走 ai-film-avatar / 客户专属技能），再按这个风格的剪辑规范和包装组件（Remotion）加字幕条、信息卡、B-roll。",
   "media": {
+   "video": "media/koubo-pack-rhythm-interact.mp4",
    "poster": "media/koubo-pack-rhythm-interact.jpg"
   }
  },
@@ -13355,7 +13421,10 @@
   "source_name": "Seedance 2.5 提示词精选",
   "credit": "awesome-seedance-2.5-prompts-skills by AtlasCloudAI, CC BY 4.0",
   "how_to_make": "视频模型：以这条 Seedance 2.5 提示词为底，替换主体、产品、场景后出片（ai-film-generate 技能，WaveSpeed）；生成视频前先报价等用户同意。",
-  "media": {}
+  "media": {
+   "video": "media/seedprompt-sd25off-05.mp4",
+   "poster": "media/seedprompt-sd25off-05.jpg"
+  }
  },
  {
   "id": "seedprompt-sd25off-06",
@@ -13428,7 +13497,10 @@
   "source_name": "Seedance 2.5 提示词精选",
   "credit": "awesome-seedance-2.5-prompts-skills by AtlasCloudAI, CC BY 4.0",
   "how_to_make": "视频模型：以这条 Seedance 2.5 提示词为底，替换主体、产品、场景后出片（ai-film-generate 技能，WaveSpeed）；生成视频前先报价等用户同意。",
-  "media": {}
+  "media": {
+   "video": "media/seedprompt-sd25off-07.mp4",
+   "poster": "media/seedprompt-sd25off-07.jpg"
+  }
  },
  {
   "id": "seedprompt-sd25off-08",
@@ -13574,7 +13646,10 @@
   "source_name": "Seedance 2.5 提示词精选",
   "credit": "awesome-seedance-2.5-prompts-skills by AtlasCloudAI, CC BY 4.0",
   "how_to_make": "视频模型：以这条 Seedance 2.5 提示词为底，替换主体、产品、场景后出片（ai-film-generate 技能，WaveSpeed）；生成视频前先报价等用户同意。",
-  "media": {}
+  "media": {
+   "video": "media/seedprompt-sd25off-11.mp4",
+   "poster": "media/seedprompt-sd25off-11.jpg"
+  }
  },
  {
   "id": "seedprompt-sd25prac-001",

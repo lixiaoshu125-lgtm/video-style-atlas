@@ -49,12 +49,13 @@ claude mcp add --scope user video-style-atlas -- python -I -X utf8 C:\Users\lang
 | 总目录（插件读） | `catalog.json`（`tools/build_catalog.py` 生成） |
 | 看板 | `site/index.html`，数据 `site/catalog.js`，预览 `site/media/` |
 | 插件 | `mcp/server.py`（只用 Python 标准库，不用装包） |
+| 网页工程的预览（HyperFrames / html-video） | `tools/render_html_previews.py`：本机 Chrome 逐帧截图，不花钱；单文件模板从头截，长工程挑变化最多的 6 秒 |
 
 ## 加一个来源
 
 1. 在 `sources.json` 加一条（仓库、星数、许可、署名），跑 `fetch_sources.py`。
 2. 照 `tools/adapters/SCHEMA.md` 写 `tools/adapters/<来源>.json`（可以派子代理读仓库整理）。
-3. 跑 `build_catalog.py`（会检查路径、补预览），刷新看板看一眼，提交推送。
+3. 跑 `build_catalog.py`（会检查路径、补预览）；上游只有网页工程没有成片的，再跑 `render_html_previews.py`；刷新看板看一眼，提交推送。
 
 ## 用风格做片的规矩
 

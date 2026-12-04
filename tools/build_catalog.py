@@ -36,7 +36,7 @@ def make_media(s):
     sid, p = s["id"], s.get("preview") or {}
     mp4, jpg = MEDIA / f"{sid}.mp4", MEDIA / f"{sid}.jpg"
     url = s.get("preview_url") or ""
-    if (p.get("type") in (None, "none")) and url.lower().split("?")[0].endswith(".mp4") and not mp4.exists():
+    if (p.get("type") in (None, "none")) and url.lower().split("?")[0].endswith((".mp4", ".mov", ".webm")) and not mp4.exists():
         local = SRC / "_remote" / f"{sid}.mp4"  # 外链示例视频先下到本机（不进仓库）
         local.parent.mkdir(parents=True, exist_ok=True)
         if not local.exists():

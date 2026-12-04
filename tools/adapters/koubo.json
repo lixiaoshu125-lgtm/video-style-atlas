@@ -194,8 +194,9 @@
     "digital-human-koubo/skills/digital-human-koubo/assets/packaging/图鉴.jpg"
    ],
    "preview": {
-    "type": "image",
-    "path": "digital-human-koubo/skills/digital-human-koubo/assets/packaging/each/TeaserColdOpen.jpg"
+    "type": "video",
+    "path": "_remote/koubo-packaging-gallery.mp4",
+    "start": 43.0
    },
    "upstream_url": "https://github.com/andyhuo520/digital-human-koubo/tree/main/skills/digital-human-koubo/templates/packaging/src/kit",
    "components": "TeaserColdOpen, ColdOpenFreeze, SearchTyping, NumberSpike, SlamText, WordStack, TornStrip, TextBehind"
@@ -223,8 +224,9 @@
     "digital-human-koubo/skills/digital-human-koubo/assets/packaging/图鉴.jpg"
    ],
    "preview": {
-    "type": "image",
-    "path": "digital-human-koubo/skills/digital-human-koubo/assets/packaging/each/SpecCard.jpg"
+    "type": "video",
+    "path": "_remote/koubo-packaging-gallery.mp4",
+    "start": 26.5
    },
    "upstream_url": "https://github.com/andyhuo520/digital-human-koubo/tree/main/skills/digital-human-koubo/templates/packaging/src/kit",
    "components": "EvidenceCard, DocFocus, SourceDoc, ZoomFocus, Counter, Odometer, GlassPanel, SpecCard, LineDraw, BarCompare, ReviewCards, ArchiveCards, MapRoute, CompareWipe, PaperCollage"
@@ -252,8 +254,9 @@
     "digital-human-koubo/skills/digital-human-koubo/assets/packaging/图鉴.jpg"
    ],
    "preview": {
-    "type": "image",
-    "path": "digital-human-koubo/skills/digital-human-koubo/assets/packaging/each/LowerThird.jpg"
+    "type": "video",
+    "path": "_remote/koubo-packaging-gallery.mp4",
+    "start": 14.9
    },
    "upstream_url": "https://github.com/andyhuo520/digital-human-koubo/tree/main/skills/digital-human-koubo/templates/packaging/src/kit",
    "components": "HandDraw, CalloutPill, LeaderLabel, TypedNameTag, LowerThird, NamePlate, SourceTag, FreezeFrame"
@@ -281,8 +284,9 @@
     "digital-human-koubo/skills/digital-human-koubo/assets/packaging/图鉴.jpg"
    ],
    "preview": {
-    "type": "image",
-    "path": "digital-human-koubo/skills/digital-human-koubo/assets/packaging/each/PunchInHost.jpg"
+    "type": "video",
+    "path": "_remote/koubo-packaging-gallery.mp4",
+    "start": 97.6
    },
    "upstream_url": "https://github.com/andyhuo520/digital-human-koubo/tree/main/skills/digital-human-koubo/templates/packaging/src/kit",
    "components": "PunchInHost, KeywordStack, RetentionCaption, TiltLine, Aside, Danmaku, ReactionPop, MemeWindow, PollPop, GlitchInterstitial, HostFloaters, ProgressChapters 等"
@@ -310,8 +314,9 @@
     "digital-human-koubo/skills/digital-human-koubo/assets/packaging/图鉴.jpg"
    ],
    "preview": {
-    "type": "image",
-    "path": "digital-human-koubo/skills/digital-human-koubo/assets/packaging/each/ChapterCard.jpg"
+    "type": "video",
+    "path": "_remote/koubo-packaging-gallery.mp4",
+    "start": 22.9
    },
    "upstream_url": "https://github.com/andyhuo520/digital-human-koubo/tree/main/skills/digital-human-koubo/templates/packaging/src/kit",
    "components": "ChapterCard, RecapBoard, ProgressChapters, ProgressTracker, Countdown, GhostWord"
