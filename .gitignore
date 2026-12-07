@@ -3,3 +3,5 @@ sources/
 __pycache__/
 # 这支演示片里有 Anthropic 的 Clawd 形象和第三方界面，Opuscar 的许可不覆盖，预览只留本机
 site/media/opuscar-living-screencast.*
+# 打包给 Vercel 的公开版（tools/pack_site.py 生成）
+dist/

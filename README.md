@@ -62,6 +62,10 @@ claude mcp add --scope user video-style-atlas -- python -I -X utf8 C:\Users\lang
 2. 照 `tools/adapters/SCHEMA.md` 写 `tools/adapters/<来源>.json`（可以派子代理读仓库整理）。
 3. 跑 `build_catalog.py`（会检查路径、补预览）；上游只有网页工程没有成片的，再跑 `render_html_previews.py`；刷新看板看一眼，提交推送。
 
+## 给别人看（传 Vercel）
+
+运行 `python -I -X utf8 tools/pack_site.py`，得到 `dist/video-style-atlas-site/`（和同名 .zip）：纯静态、`index.html` 在根目录，直接传 Vercel（Framework 选 Other，不用构建）。公开版不带 `sources/` 原文（Opuscar 文档不允许再分发），详情里的「展开风格文档原文」会隐藏；也不带有 Clawd 形象的那支预览。部署后网址默认公开，里面有公司内部资料整理的卡，只给团队看要在 Vercel 打开 Deployment Protection。
+
 ## 用风格做片的规矩
 
 - 只学风格的做法，构图、角色、文案按自己的主题重新设计，不照搬演示片内容；成片里不放上游的品牌、角色（如 Opuscar 片里的 Clawd）和第三方商标。

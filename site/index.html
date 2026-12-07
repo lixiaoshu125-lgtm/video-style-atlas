@@ -156,13 +156,13 @@ async function openCard(id){
     ${s.ad_count!=null?`<h4>广告里多常见</h4><p>公司运镜库 78 个真实广告片段里出现 ${s.ad_count} 次${(s.mood||[]).length?" · 情绪："+esc(s.mood.join("、")):""}</p>`:""}
     ${row("长什么样", s.look_cn)}${row("做广告 / 数字人片怎么用", s.ad_tip_cn)}${s.can_avatar?row("怎么放数字人", s.avatar_how_cn||"可以"):""}
     ${s.prompt_en?`<h4>${s.source==="adcam"?"提示词套用句（[subject] 换成画面主体）":"提示词原文"}</h4><pre class="raw">${esc(s.prompt_en)}</pre>`:""}
-    <h4>文件</h4><p><code>sources/${esc(s.doc||"")}</code></p>${(s.files||[]).filter(x=>x!==s.doc).map(x=>`<p><code>sources/${esc(x)}</code></p>`).join("")}
+    ${window.ATLAS_PUBLIC?"":`<h4>文件</h4><p><code>sources/${esc(s.doc||"")}</code></p>${(s.files||[]).filter(x=>x!==s.doc).map(x=>`<p><code>sources/${esc(x)}</code></p>`).join("")}`}
     <p><a href="${esc(s.upstream_url)}" target="_blank" rel="noopener">${/github\.com/.test(s.upstream_url)?"在 GitHub 上看原作 ↗":"在原站看（公司内部站）↗"}</a></p>
-    <p><button class="btn" id="showdoc">展开风格文档原文</button></p><div id="docbox"></div>
+    ${window.ATLAS_PUBLIC?"":`<p><button class="btn" id="showdoc">展开风格文档原文</button></p><div id="docbox"></div>`}
     <div class="ask">跟 AI 这样说：<b>用风格图鉴里的 ${esc(s.id)}（${esc(s.name_cn)}），给我的〔主题〕做一条〔时长〕的〔广告/发布片/数字人口播〕</b></div>
     <div class="lic">许可：${esc(s.license)}<br>署名：${esc(s.credit)}</div></div>`;
   $("#mask").classList.add("on");
-  $("#showdoc").onclick = async () => {
+  if ($("#showdoc")) $("#showdoc").onclick = async () => {
     try { const r = await fetch("../sources/" + s.doc.split("/").map(encodeURIComponent).join("/")); if(!r.ok) throw 0;
       $("#docbox").innerHTML = `<pre class="raw">${esc(await r.text())}</pre>`; }
     catch(e){ $("#docbox").innerHTML = `<p>读不到本地文档：要用 <code>python tools/serve.py</code> 打开看板，并先拉取来源仓库。</p>` }
