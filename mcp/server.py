@@ -10,6 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "sources"
 BOARD = "http://127.0.0.1:8770/site/index.html"
+ONLINE = "https://lixiaoshu125-lgtm.github.io/video-style-atlas/"  # 公开版，没开本机看板时用
 DOC_LIMIT = 24000
 
 sys.stdin = io.TextIOWrapper(sys.stdin.buffer, encoding="utf-8")
@@ -31,7 +32,7 @@ def brief(s):
         "用途": s.get("uses"), "做法": s.get("method"), "节奏": s.get("pace"),
         "能放数字人": s.get("can_avatar"), "来源": s.get("source_name"), "类型": s.get("kind"),
         **({"广告里出现次数": s["ad_count"]} if s.get("ad_count") is not None else {}),
-        "看预览": f"{BOARD}#{s['id']}",
+        "看预览": f"{BOARD}#{s['id']}", "在线看": f"{ONLINE}#{s['id']}",
     }
 
 
@@ -82,6 +83,7 @@ def get_style(id, include_doc=True):
         return {"错误": f"没有卡号 {id}", "可能是": cands[:10]}
     out = {k: v for k, v in s.items() if k != "media"}
     out["看预览"] = f"{BOARD}#{s['id']}"
+    out["在线看"] = f"{ONLINE}#{s['id']}"
     out["本地文件"] = {"文档": str(SRC / s["doc"]) if s.get("doc") else None,
                      "关键文件": [str(SRC / f) for f in s.get("files") or []]}
     if include_doc and s.get("source") == "seedprompt":

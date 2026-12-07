@@ -1,5 +1,7 @@
 # 视频风格图鉴（video-style-atlas）
 
+**在线看：https://lixiaoshu125-lgtm.github.io/video-style-atlas/**（公开版，推送到 main 后由 `.github/workflows/pages.yml` 自动打包发布，约 1 分钟生效）
+
 把网上开源、可靠的视频风格整合成一个**看板 + AI 插件**：做宣传广告、产品发布片、数字人视频时，先在看板上看预览挑风格，再跟 AI 说卡号，AI 通过插件读到这个风格的完整做法，按你的主题出片。
 
 思路来自 [得鹿梦鱼「梦鱼图鉴」](https://www.youtube.com/watch?v=D22NyBhQS-4)（2026-12-03 看）：第一步做本地可视化看板（每张卡有循环预览，背后是完整的导演笔记），第二步打包成 MCP 插件装进 AI 客户端。
@@ -62,9 +64,9 @@ claude mcp add --scope user video-style-atlas -- python -I -X utf8 C:\Users\lang
 2. 照 `tools/adapters/SCHEMA.md` 写 `tools/adapters/<来源>.json`（可以派子代理读仓库整理）。
 3. 跑 `build_catalog.py`（会检查路径、补预览）；上游只有网页工程没有成片的，再跑 `render_html_previews.py`；刷新看板看一眼，提交推送。
 
-## 给别人看（传 Vercel）
+## 给别人看
 
-运行 `python -I -X utf8 tools/pack_site.py`，得到 `dist/video-style-atlas-site/`（和同名 .zip）：纯静态、`index.html` 在根目录，直接传 Vercel（Framework 选 Other，不用构建）。公开版不带 `sources/` 原文（Opuscar 文档不允许再分发），详情里的「展开风格文档原文」会隐藏；也不带有 Clawd 形象的那支预览。部署后网址默认公开，里面有公司内部资料整理的卡，只给团队看要在 Vercel 打开 Deployment Protection。
+直接发上面的在线网址（GitHub Pages）。要传 Vercel 的话：运行 `python -I -X utf8 tools/pack_site.py`，得到 `dist/video-style-atlas-site/`（和同名 .zip）：纯静态、`index.html` 在根目录，直接传 Vercel（Framework 选 Other，不用构建）。公开版不带 `sources/` 原文（Opuscar 文档不允许再分发），详情里的「展开风格文档原文」会隐藏；也不带有 Clawd 形象的那支预览。部署后网址默认公开，里面有公司内部资料整理的卡，只给团队看要在 Vercel 打开 Deployment Protection。
 
 ## 用风格做片的规矩
 
