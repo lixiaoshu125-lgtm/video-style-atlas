@@ -30,7 +30,7 @@ def brief(s):
     return {
         "id": s["id"], "名字": s.get("name_cn"), "英文": s.get("name_en"), "长什么样": s.get("look_cn"),
         "用途": s.get("uses"), "做法": s.get("method"), "节奏": s.get("pace"),
-        "能放数字人": s.get("can_avatar"), "来源": s.get("source_name"), "类型": s.get("kind"),
+        "能放数字人": s.get("can_avatar"), "来源": s.get("source_name"), "类型": s.get("kind"), "细分": s.get("sub"),
         **({"广告里出现次数": s["ad_count"]} if s.get("ad_count") is not None else {}),
         "看预览": f"{BOARD}#{s['id']}", "在线看": f"{ONLINE}#{s['id']}",
     }
@@ -38,14 +38,16 @@ def brief(s):
 
 def score(s, words):
     hay = " ".join(str(s.get(k) or "") for k in
-                   ("id", "name_cn", "name_en", "look_cn", "ad_tip_cn", "avatar_how_cn", "uses", "prompt_en")).lower()
+                   ("id", "name_cn", "name_en", "look_cn", "ad_tip_cn", "avatar_how_cn", "uses", "sub", "prompt_en")).lower()
     return sum(hay.count(w) for w in words)
 
 
-def search_styles(query="", use="", method="", can_avatar=None, source="", kind="", limit=20):
+def search_styles(query="", use="", method="", can_avatar=None, source="", kind="", sub="", limit=20):
     items = catalog()
     if kind:
         items = [s for s in items if s.get("kind") == kind]
+    if sub:
+        items = [s for s in items if s.get("sub") == sub]
     if use:
         items = [s for s in items if use in (s.get("uses") or [])]
     if method:
@@ -65,7 +67,7 @@ def search_styles(query="", use="", method="", can_avatar=None, source="", kind=
     if not kind:  # 脚本结构（分几段、每段干什么）不和画面风格混排，单独给几条可配的
         structs = [s for s in items if s.get("kind") == "脚本结构"][:3]
         items = [s for s in items if s.get("kind") != "脚本结构"]
-    if use != "运镜参考" and kind != "运镜":  # 运镜条目只是镜头怎么动，不是整体风格：没专门找运镜时排到后面
+    if kind != "运镜":  # 运镜条目只是镜头怎么动，不是整体风格：没专门找运镜时排到后面
         items = [s for s in items if s.get("kind") != "运镜"] + [s for s in items if s.get("kind") == "运镜"]
     limit = max(1, min(int(limit or 20), 60))
     out = {"共找到": len(items), "列出": [brief(s) for s in items[:limit]]}
@@ -110,6 +112,7 @@ def list_facets():
             "按做法": Counter(s.get("method") for s in c).most_common(),
             "按来源": Counter(s.get("source_name") for s in c).most_common(),
             "按类型": Counter(s.get("kind") for s in c).most_common(),
+            "按细分": Counter(f"{s.get('kind')}·{s.get('sub')}" for s in c if s.get("sub")).most_common(),
             "能放数字人": sum(1 for s in c if s.get("can_avatar")),
             "看板": BOARD}
 
@@ -131,10 +134,11 @@ TOOLS = [
      "description": "在视频风格图鉴里搜风格（900 多种，分四类：动效零件＝字幕样式、光标、转场、高亮等叠加小效果；画面风格＝整片长什么样，如代码做片风格、发布片、数字人口播包装、Seedance 提示词；运镜＝一个镜头怎么动，含广告里最常用的 19 种；脚本结构＝发布片分几段、每段干什么）。按主题关键词、用途、类型过滤，返回卡号、中文名、长什么样、预览链接。做片前先用它挑 3–5 个画面风格候选给用户看预览，发布片再配一张脚本结构。",
      "inputSchema": {"type": "object", "properties": {
          "query": {"type": "string", "description": "主题或画面关键词，中英文都行，如『玻璃 产品 科技感』『水墨』『新闻主播』"},
-         "use": {"type": "string", "enum": ["宣传广告", "产品发布", "品牌片", "数字人口播", "知识解说", "数据新闻", "社媒短片", "MV音乐", "游戏预告", "片头片尾", "艺术动画", "纪录叙事", "运镜参考"]},
+         "use": {"type": "string", "enum": ["宣传广告", "产品发布", "品牌片", "数字人口播", "知识解说", "数据新闻", "社媒短片", "MV音乐", "游戏预告", "片头片尾", "艺术动画", "纪录叙事"], "description": "做哪种片子。每张卡只挂 0–2 个最主要的用途；字幕、人名条这类通用零件多半不挂用途，用 kind=动效零件 + sub 找"},
          "method": {"type": "string", "enum": ["代码渲染", "视频模型", "数字人包装", "混合"]},
          "can_avatar": {"type": "boolean", "description": "只要能放数字人的风格"},
          "kind": {"type": "string", "enum": ["画面风格", "运镜", "脚本结构", "动效零件"], "description": "只看某一类（动效零件＝字幕样式、光标、转场、高亮、人名条这类能叠在任何画面上的小效果）；不填时脚本结构单独列在「可配的脚本结构」"},
+         "sub": {"type": "string", "description": "细分（先定 kind）。画面风格：真人出镜/实拍写实/三维渲染/界面演示/排版大字/图形动效/数据图表/手绘插画/复古质感/抽象特效；动效零件：字幕/文字动效/人名条标题条/标注高亮/数据图表/界面元素/背景氛围/转场/Logo演绎/镜头效果；运镜：推拉变焦/摇移/环绕/跟拍/升降俯冲/固定与手持/角度构图/叙事组合"},
          "source": {"type": "string", "description": "来源短名：opuscar / mg / huashu / launches / htmlvideo / koubo / seedcam / seedprompt / adcam（公司广告运镜库）/ launchtpl（公司 launch 脚本结构）/ hfreg（HyperFrames 官方模板：画面块 + 动效零件）"},
          "limit": {"type": "integer", "default": 20}}}},
     {"name": "get_style",

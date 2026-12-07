@@ -60,6 +60,7 @@ pre.raw{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);b
 .sorts button{background:var(--bg1);border:1px solid var(--line);color:var(--t2);border-radius:20px;padding:2px 11px;cursor:pointer;font:inherit}
 .sorts button.on{border-color:var(--acc);color:var(--acc)}
 .tag.hot{color:#111;background:var(--warn);border-color:var(--warn);font-weight:700}
+.tag.kd{color:var(--acc,#2a6);border-color:currentColor;font-weight:600}
 .navp{position:absolute;top:50%;transform:translateY(-50%);z-index:3;background:rgba(255,255,255,.95);border:1px solid var(--line);color:var(--t1);width:38px;height:56px;border-radius:9px;font-size:22px;cursor:pointer}
 .navp.prev{left:-4px}.navp.next{right:-4px}
 .mask .wrap{position:relative;max-width:1260px;width:100%;display:flex;justify-content:center;padding:0 40px}
@@ -92,27 +93,36 @@ pre.raw{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);b
 <script src="catalog.js"></script>
 <script>
 const C = window.CATALOG || [];
-const USES = ["宣传广告","产品发布","品牌片","数字人口播","知识解说","数据新闻","社媒短片","MV音乐","游戏预告","片头片尾","艺术动画","纪录叙事","运镜参考"];
+const USES = ["宣传广告","产品发布","品牌片","数字人口播","知识解说","数据新闻","社媒短片","MV音乐","游戏预告","片头片尾","艺术动画","纪录叙事"];
+// 细分、用途的定义见 tools/分类规则.md
+const SUBS = {"画面风格":["真人出镜","实拍写实","三维渲染","界面演示","排版大字","图形动效","数据图表","手绘插画","复古质感","抽象特效"],
+  "动效零件":["字幕","文字动效","人名条标题条","标注高亮","数据图表","界面元素","背景氛围","转场","Logo演绎","镜头效果"],
+  "运镜":["推拉变焦","摇移","环绕","跟拍","升降俯冲","固定与手持","角度构图","叙事组合"]};
 const METHODS = ["代码渲染","视频模型","数字人包装","混合"];
 const KINDS = ["画面风格","运镜","脚本结构","动效零件"];
 const SORTS = [["默认","默认"],["hot","广告里最常用"],["video","有视频预览的先看"]];
-let f = {kind:"全部", use:"全部", method:"全部", source:"全部", avatar:false}, q = "", shown = 60, sortBy = "默认", list = [];
+let f = {kind:"全部", sub:"全部", use:"全部", method:"全部", source:"全部", avatar:false}, q = "", shown = 60, sortBy = "默认", list = [];
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const sources = [...new Map(C.map(s => [s.source, s.source_name])).entries()];
 
 function match(s){
-  return (f.kind==="全部" || s.kind===f.kind) && (f.use==="全部" || (s.uses||[]).includes(f.use)) && (f.method==="全部" || s.method===f.method) &&
+  return (f.kind==="全部" || s.kind===f.kind) && (f.sub==="全部" || s.sub===f.sub) && (f.use==="全部" || (s.uses||[]).includes(f.use)) && (f.method==="全部" || s.method===f.method) &&
     (f.source==="全部" || s.source===f.source) && (!f.avatar || s.can_avatar) &&
-    (!q || q.toLowerCase().split(/\s+/).every(w => [s.id,s.name_cn,s.name_en,s.look_cn,s.ad_tip_cn,(s.uses||[]).join(" "),(s.mood||[]).join(" "),s.kind].join(" ").toLowerCase().includes(w)));
+    (!q || q.toLowerCase().split(/\s+/).every(w => [s.id,s.name_cn,s.name_en,s.look_cn,s.ad_tip_cn,(s.uses||[]).join(" "),(s.mood||[]).join(" "),s.kind,s.sub].join(" ").toLowerCase().includes(w)));
 }
 function btn(kind, val, label, n){ return `<button data-k="${kind}" data-v="${esc(val)}" class="${f[kind]===val?'on':''}">${esc(label)}<span class="n">${n}</span></button>` }
 function nav(){
   const cnt = fn => C.filter(fn).length;
   let h = `<div class="grp">类型</div>` + btn("kind","全部","全部",C.length);
   for (const k of KINDS){ const n = cnt(s => s.kind===k); if(n) h += btn("kind",k,k,n) }
-  h += `<div class="grp">用途</div>` + btn("use","全部","全部",C.length);
-  for (const u of USES){ const n = cnt(s => (s.uses||[]).includes(u)); if(n) h += btn("use",u,u,n) }
+  const inKind = s => (f.kind==="全部" || s.kind===f.kind) && (f.sub==="全部" || s.sub===f.sub);
+  if (SUBS[f.kind]){
+    h += `<div class="grp">${esc(f.kind)} · 细分</div>` + btn("sub","全部","全部",cnt(s => s.kind===f.kind));
+    for (const u of SUBS[f.kind]){ const n = cnt(s => s.kind===f.kind && s.sub===u); if(n) h += btn("sub",u,u,n) }
+  }
+  h += `<div class="grp">用途（做哪种片子）</div>` + btn("use","全部","全部",cnt(inKind));
+  for (const u of USES){ const n = cnt(s => inKind(s) && (s.uses||[]).includes(u)); if(n) h += btn("use",u,u,n) }
   h += `<div class="grp">做法</div>` + btn("method","全部","全部",C.length);
   for (const m of METHODS){ const n = cnt(s => s.method===m); if(n) h += btn("method",m,m,n) }
   h += `<div class="grp">来源</div>` + btn("source","全部","全部",C.length);
@@ -138,7 +148,7 @@ function render(){
   $("#sorts").innerHTML = "排序：" + SORTS.map(([k,l]) => `<button data-s="${k}" class="${sortBy===k?'on':''}">${l}</button>`).join("");
   $("#grid").innerHTML = list.slice(0, shown).map(s => `<div class="card" data-id="${s.id}">${thumb(s)}
     <div class="meta"><h3>${esc(s.name_cn)}<small>${esc(s.source_name)}</small></h3><p>${esc(s.look_cn)}</p>
-    <div class="tags">${s.ad_count!=null?`<span class="tag hot">广告里 ${s.ad_count} 次</span>`:""}${s.kind==="脚本结构"?`<span class="tag">脚本结构</span>`:""}${(s.uses||[]).slice(0,3).map(u=>`<span class="tag">${u}</span>`).join("")}${s.pace?`<span class="tag">节奏${esc(s.pace)}</span>`:""}</div></div></div>`).join("");
+    <div class="tags">${s.ad_count!=null?`<span class="tag hot">广告里 ${s.ad_count} 次</span>`:""}${s.kind!=="画面风格"?`<span class="tag kd">${esc(s.kind)}${s.sub?" · "+esc(s.sub):""}</span>`:s.sub?`<span class="tag kd">${esc(s.sub)}</span>`:""}${(s.uses||[]).slice(0,2).map(u=>`<span class="tag">${u}</span>`).join("")}${s.pace?`<span class="tag">节奏${esc(s.pace)}</span>`:""}</div></div></div>`).join("");
   $("#more").style.display = list.length > shown ? "block" : "none";
   nav();
 }
@@ -152,7 +162,7 @@ async function openCard(id){
   const row = (t, v) => v ? `<h4>${t}</h4><p>${esc(v)}</p>` : "";
   $("#panel").innerHTML = `<button class="x" onclick="closeP()">×</button><div class="pv">${pv}</div><div class="doc">
     <h2>${esc(s.name_cn)}</h2><div class="en">${esc(s.name_en)} · ${esc(s.source_name)} · ${esc(s.method)}${s.pace?" · 节奏"+esc(s.pace):""}</div>
-    <div class="tags" style="margin-top:8px">${(s.uses||[]).map(u=>`<span class="tag">${u}</span>`).join("")}</div>
+    <div class="tags" style="margin-top:8px"><span class="tag kd">${esc(s.kind)}${s.sub?" · "+esc(s.sub):""}</span>${(s.uses||[]).map(u=>`<span class="tag">${u}</span>`).join("")}</div>
     ${s.ad_count!=null?`<h4>广告里多常见</h4><p>公司运镜库 78 个真实广告片段里出现 ${s.ad_count} 次${(s.mood||[]).length?" · 情绪："+esc(s.mood.join("、")):""}</p>`:""}
     ${row("长什么样", s.look_cn)}${(s.variants||[]).length>1?`<h4>同系列变体（文件夹名）</h4><p>${esc(s.variants.join("、"))}</p>`:""}${row("做广告 / 数字人片怎么用", s.ad_tip_cn)}${s.can_avatar?row("怎么放数字人", s.avatar_how_cn||"可以"):""}
     ${s.prompt_en?`<h4>${s.source==="adcam"?"提示词套用句（[subject] 换成画面主体）":"提示词原文"}</h4><pre class="raw">${esc(s.prompt_en)}</pre>`:""}
@@ -170,7 +180,7 @@ async function openCard(id){
 }
 function closeP(){ if(location.hash) history.replaceState(null,"",location.pathname); $("#mask").classList.remove("on"); $("#panel").innerHTML=""; }
 $("#nav").addEventListener("click", e => { const b = e.target.closest("button"); if(!b) return;
-  if (b.dataset.k==="avatar") f.avatar = !f.avatar; else f[b.dataset.k] = b.dataset.v; shown = 60; render(); });
+  if (b.dataset.k==="avatar") f.avatar = !f.avatar; else { f[b.dataset.k] = b.dataset.v; if (b.dataset.k==="kind") f.sub = "全部"; } shown = 60; render(); });
 $("#q").addEventListener("input", e => { q = e.target.value.trim(); shown = 60; render(); });
 $("#more").onclick = () => { shown += 60; render(); };
 $("#sorts").addEventListener("click", e => { const b = e.target.closest("button"); if(!b) return; sortBy = b.dataset.s; shown = 60; render(); });

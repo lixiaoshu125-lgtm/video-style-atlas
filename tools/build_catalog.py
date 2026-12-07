@@ -10,8 +10,15 @@ SRC = ROOT / "sources"
 MEDIA = ROOT / "site" / "media"
 MEDIA.mkdir(parents=True, exist_ok=True)
 
+# 用途、细分的定义和打标签规矩见 tools/分类规则.md；每张卡的分类写在 tools/tags.json（覆盖 adapter 里的原值）
 USES = ["宣传广告", "产品发布", "品牌片", "数字人口播", "知识解说", "数据新闻", "社媒短片", "MV音乐",
-        "游戏预告", "片头片尾", "艺术动画", "纪录叙事", "运镜参考"]
+        "游戏预告", "片头片尾", "艺术动画", "纪录叙事"]
+SUBS = {
+    "画面风格": ["真人出镜", "实拍写实", "三维渲染", "界面演示", "排版大字", "图形动效", "数据图表", "手绘插画", "复古质感", "抽象特效"],
+    "动效零件": ["字幕", "文字动效", "人名条标题条", "标注高亮", "数据图表", "界面元素", "背景氛围", "转场", "Logo演绎", "镜头效果"],
+    "运镜": ["推拉变焦", "摇移", "环绕", "跟拍", "升降俯冲", "固定与手持", "角度构图", "叙事组合"],
+    "脚本结构": [],
+}
 METHODS = ["代码渲染", "视频模型", "数字人包装", "混合"]
 
 # 每个来源怎么照着做片（插件 get_style 会一起返回）
@@ -97,6 +104,8 @@ def make_media(s):
 def main():
     src_info = {s["key"]: s for s in json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))["sources"]}
     styles, seen, problems = [], set(), []
+    tags_file = ROOT / "tools" / "tags.json"
+    tags = json.loads(tags_file.read_text(encoding="utf-8")) if tags_file.exists() else {}
     for f in sorted((ROOT / "tools" / "adapters").glob("*.json")):
         data = json.loads(f.read_text(encoding="utf-8"))
         key = data["source"]
@@ -107,7 +116,20 @@ def main():
                 continue
             seen.add(sid)
             s["source"] = key
-            s["uses"] = [u for u in s.get("uses", []) if u in USES] or ["艺术动画"]
+            s["kind"] = kind_of(s)
+            tg = tags.get(sid)
+            if tg:
+                s["kind"] = tg.get("kind") or s["kind"]
+                s["uses"], s["sub"] = tg.get("uses", []), tg.get("sub", "")
+            else:
+                problems.append(f"{sid}: 没在 tools/tags.json 里分类（照 tools/分类规则.md 补）")
+                s["uses"] = [u for u in s.get("uses", []) if u in USES][:2]
+                s["sub"] = ""
+            if s["kind"] not in ("画面风格", "脚本结构"):  # 字幕、转场、运镜放在哪种片子上都行，「可放数字人」对它们没有区分度，只会让这个筛选变成一大堆
+                s["can_avatar"] = False
+            bad = [u for u in s["uses"] if u not in USES]
+            if bad or len(s["uses"]) > 2 or (s["sub"] and s["sub"] not in SUBS.get(s["kind"], [])):
+                problems.append(f"{sid}: 用途或细分不在清单里 {s['uses']} {s['sub']}")
             if s.get("method") not in METHODS:
                 problems.append(f"{sid}: method 不对 {s.get('method')}")
             for path in [s.get("doc")] + list(s.get("files") or []):
@@ -118,7 +140,6 @@ def main():
             s["license"] = info.get("license", "")
             s["credit"] = info.get("credit", "")
             s["how_to_make"] = HOW.get(key, "")
-            s["kind"] = kind_of(s)
             if "--no-media" not in sys.argv or (s.get("preview") or {}).get("type") == "card":
                 s["media"] = make_media(s)
             else:
@@ -131,7 +152,7 @@ def main():
     lite = [{k: s.get(k) for k in ("id", "name_cn", "name_en", "look_cn", "uses", "method", "pace", "can_avatar",
                                     "avatar_how_cn", "ad_tip_cn", "doc", "files", "upstream_url", "source",
                                     "source_name", "license", "credit", "media", "preview_url", "preview_note", "preview_badge",
-                                    "kind", "ad_count", "mood", "prompt_en", "variants")} for s in styles]
+                                    "kind", "sub", "ad_count", "mood", "prompt_en", "variants")} for s in styles]
     (ROOT / "site" / "catalog.js").write_text("window.CATALOG = " + json.dumps(lite, ensure_ascii=False) + ";\n",
                                               encoding="utf-8")
     print(f"{len(styles)} 种风格 → catalog.json、site/catalog.js")
