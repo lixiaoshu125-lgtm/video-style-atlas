@@ -182,7 +182,7 @@ def main():
         idx = None
         for cand in [doc] + list(s.get("files") or []):
             p = SRC / cand if cand else None
-            if p and p.name == "index.html" and p.exists():
+            if p and (p.name == "index.html" or (p.suffix == ".html" and s.get("source") == "hfreg")) and p.exists():
                 idx = p
                 break
             if p and p.is_dir() and (p / "index.html").exists():

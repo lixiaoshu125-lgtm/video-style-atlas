@@ -94,7 +94,7 @@ pre.raw{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);b
 const C = window.CATALOG || [];
 const USES = ["宣传广告","产品发布","品牌片","数字人口播","知识解说","数据新闻","社媒短片","MV音乐","游戏预告","片头片尾","艺术动画","纪录叙事","运镜参考"];
 const METHODS = ["代码渲染","视频模型","数字人包装","混合"];
-const KINDS = ["画面风格","运镜","脚本结构"];
+const KINDS = ["画面风格","运镜","脚本结构","动效零件"];
 const SORTS = [["默认","默认"],["hot","广告里最常用"],["video","有视频预览的先看"]];
 let f = {kind:"全部", use:"全部", method:"全部", source:"全部", avatar:false}, q = "", shown = 60, sortBy = "默认", list = [];
 const $ = s => document.querySelector(s);
@@ -154,7 +154,7 @@ async function openCard(id){
     <h2>${esc(s.name_cn)}</h2><div class="en">${esc(s.name_en)} · ${esc(s.source_name)} · ${esc(s.method)}${s.pace?" · 节奏"+esc(s.pace):""}</div>
     <div class="tags" style="margin-top:8px">${(s.uses||[]).map(u=>`<span class="tag">${u}</span>`).join("")}</div>
     ${s.ad_count!=null?`<h4>广告里多常见</h4><p>公司运镜库 78 个真实广告片段里出现 ${s.ad_count} 次${(s.mood||[]).length?" · 情绪："+esc(s.mood.join("、")):""}</p>`:""}
-    ${row("长什么样", s.look_cn)}${row("做广告 / 数字人片怎么用", s.ad_tip_cn)}${s.can_avatar?row("怎么放数字人", s.avatar_how_cn||"可以"):""}
+    ${row("长什么样", s.look_cn)}${(s.variants||[]).length>1?`<h4>同系列变体（文件夹名）</h4><p>${esc(s.variants.join("、"))}</p>`:""}${row("做广告 / 数字人片怎么用", s.ad_tip_cn)}${s.can_avatar?row("怎么放数字人", s.avatar_how_cn||"可以"):""}
     ${s.prompt_en?`<h4>${s.source==="adcam"?"提示词套用句（[subject] 换成画面主体）":"提示词原文"}</h4><pre class="raw">${esc(s.prompt_en)}</pre>`:""}
     ${window.ATLAS_PUBLIC?"":`<h4>文件</h4><p><code>sources/${esc(s.doc||"")}</code></p>${(s.files||[]).filter(x=>x!==s.doc).map(x=>`<p><code>sources/${esc(x)}</code></p>`).join("")}`}
     <p><a href="${esc(s.upstream_url)}" target="_blank" rel="noopener">${/github\.com/.test(s.upstream_url)?"在 GitHub 上看原作 ↗":"在原站看（公司内部站）↗"}</a></p>

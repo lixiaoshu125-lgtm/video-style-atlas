@@ -16,7 +16,11 @@ for s in json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))["source
         subprocess.run(["git", "-C", str(d), "pull", "--ff-only", "-q"])
     else:
         print("克隆", s["repo"])
-        subprocess.run(["git", "clone", "-q", "--depth", "1", f"https://github.com/{s['repo']}.git", str(d)])
+        if s.get("sparse"):  # 大仓库只拉需要的目录
+            subprocess.run(["git", "clone", "-q", "--depth", "1", "--filter=blob:none", "--sparse", f"https://github.com/{s['repo']}.git", str(d)])
+            subprocess.run(["git", "-C", str(d), "sparse-checkout", "set", *s["sparse"]])
+        else:
+            subprocess.run(["git", "clone", "-q", "--depth", "1", f"https://github.com/{s['repo']}.git", str(d)])
 import runpy
 runpy.run_path(str(ROOT / "tools" / "internal_sources.py"), run_name="__main__")
 print("好了。再跑 tools/make_previews.py opuscar（下演示片剪预览）和 tools/build_catalog.py。")

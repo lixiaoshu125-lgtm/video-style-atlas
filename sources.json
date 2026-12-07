@@ -1,5 +1,5 @@
 {
- "_说明": "风格图鉴整合的开源来源。tools/fetch_sources.py 按这份清单克隆到 sources/（不进本仓库）。挑选标准：GitHub 星数高或官方出品、许可证写清楚、每种风格有成片预览或完整说明。2026-12-04 核对。 2026-12-06 加了两个公司内部站（adcam、launchtpl），它们不是 GitHub 仓库，由 tools/internal_sources.py 取数据生成本地文档。",
+ "_说明": "风格图鉴整合的开源来源。tools/fetch_sources.py 按这份清单克隆到 sources/（不进本仓库）。挑选标准：GitHub 星数高或官方出品、许可证写清楚、每种风格有成片预览或完整说明。2026-12-04 核对。 2026-12-06 加了两个公司内部站（adcam、launchtpl），它们不是 GitHub 仓库，由 tools/internal_sources.py 取数据生成本地文档。 2026-12-07 加 HyperFrames 官方模板库（hfreg，Neon 联网找了 24 个候选、gh 逐个核对后只收这一个）。",
  "sources": [
   {
    "key": "opuscar",
@@ -60,6 +60,19 @@
    "license": "Apache-2.0",
    "credit": "html-video by nexu-io",
    "what": "约 21 套 HTML 视频模板（产品宣传、数据、社媒、动态文字）"
+  },
+  {
+   "key": "hfreg",
+   "name": "HyperFrames 官方模板库",
+   "repo": "heygen-com/hyperframes",
+   "dir": "hyperframes",
+   "sparse": [
+    "registry"
+   ],
+   "stars": 96784,
+   "license": "Apache-2.0（个别着色器块另带 MIT，见各自 registry-item.json）",
+   "credit": "HyperFrames by HeyGen, https://github.com/heygen-com/hyperframes",
+   "what": "官方 registry：191 个画面块（同系列变体合成一张卡）+ 238 个动效零件（字幕样式、光标、转场、高亮、人名条…），每个都有官方预览视频和 HTML 源码。只拉 registry/ 目录。"
   },
   {
    "key": "koubo",
@@ -152,6 +165,58 @@
   {
    "repo": "https://vivago-camera-moves.vercel.app/ 的广告片段",
    "why": "78 个片段裁自 Meta 广告库和品牌 X 帖子，版权归各品牌，不收；卡里只记出处链接。「怎么自动识别」页（光流 + 大模型认运镜）是拆参考片用的，和挑风格无关，没收。"
+  },
+  {
+   "repo": "iart-ai/motion-skills",
+   "why": "2.7k 星 MIT，但仓库只有 12 个文件、一张总览动图，56 个动效技能没有逐个的预览和源码可照着做"
+  },
+  {
+   "repo": "yihui-dev/awesome-opus5-5-videos",
+   "why": "1.7 万星 MIT，但内容是网友用 AI 写代码做的爆款片合集（游戏、3D、讲解居多），原片版权在各作者，预览在外站 skillry.dev；广告相关少，先不收"
+  },
+  {
+   "repo": "ai-boost/awesome-image-video-prompts",
+   "why": "3.7k 星但 GPL-3.0，预览图收进来要跟着 GPL；以后要用可只记链接"
+  },
+  {
+   "repo": "Vincentwei1021/video-talkcraft",
+   "why": "2.7k 星，口播动效配方很对口，但许可是 PolyForm Noncommercial（不能商用）"
+  },
+  {
+   "repo": "lifeprompt-team/remotion-scenes",
+   "why": "MIT、201 个 Remotion 场景，但只有 77 星、预览要本地装 Remotion 才能渲；以后要补零件可再看"
+  },
+  {
+   "repo": "remotion-dev/skills",
+   "why": "官方 Remotion 写法规范，不是风格库，也没写许可证"
+  },
+  {
+   "repo": "haidrrrry/claude-remotion-skill",
+   "why": "1.6k 星 MIT，是写 Remotion 动效的通用规范，不是成批的风格"
+  },
+  {
+   "repo": "smixs/visual-skills",
+   "why": "840 星 CC BY，导演语法技能，没有逐个风格的预览"
+  },
+  {
+   "repo": "jnMetaCode/ai-shortfilm-prompts",
+   "why": "594 星 MIT，偏微短剧叙事，和广告 / 发布片不太对口"
+  },
+  {
+   "repo": "lipsyncvideoai/awesome-seedance-prompts",
+   "why": "没有许可证，11 星"
+  },
+  {
+   "repo": "renoise-ai/awesome-seedance-prompts",
+   "why": "CC BY 但只有 11 星，和已收的 Seedance 提示词精选重复多"
+  },
+  {
+   "repo": "midrender/examples",
+   "why": "没有许可证（Neon 写的 MIT 不对），预览要本地跑"
+  },
+  {
+   "repo": "其余星数个位到两位数的库（creatify ai-ad-prompt-guide、launch-video-kit、remotion-captions-themes、sakura-animate-text 等）",
+   "why": "星数太低或没有预览，暂不收；清单在 sources/_neon/结果-找更多风格库.md（本机）"
   }
  ]
 }

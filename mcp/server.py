@@ -128,14 +128,14 @@ def mix_styles(ids, plan=""):
 
 TOOLS = [
     {"name": "search_styles",
-     "description": "在视频风格图鉴里搜风格（500 多种，分三类：画面风格＝整片长什么样，如代码做片风格、发布片、数字人口播包装、Seedance 提示词；运镜＝一个镜头怎么动，含广告里最常用的 19 种；脚本结构＝发布片分几段、每段干什么）。按主题关键词、用途、类型过滤，返回卡号、中文名、长什么样、预览链接。做片前先用它挑 3–5 个画面风格候选给用户看预览，发布片再配一张脚本结构。",
+     "description": "在视频风格图鉴里搜风格（900 多种，分四类：动效零件＝字幕样式、光标、转场、高亮等叠加小效果；画面风格＝整片长什么样，如代码做片风格、发布片、数字人口播包装、Seedance 提示词；运镜＝一个镜头怎么动，含广告里最常用的 19 种；脚本结构＝发布片分几段、每段干什么）。按主题关键词、用途、类型过滤，返回卡号、中文名、长什么样、预览链接。做片前先用它挑 3–5 个画面风格候选给用户看预览，发布片再配一张脚本结构。",
      "inputSchema": {"type": "object", "properties": {
          "query": {"type": "string", "description": "主题或画面关键词，中英文都行，如『玻璃 产品 科技感』『水墨』『新闻主播』"},
          "use": {"type": "string", "enum": ["宣传广告", "产品发布", "品牌片", "数字人口播", "知识解说", "数据新闻", "社媒短片", "MV音乐", "游戏预告", "片头片尾", "艺术动画", "纪录叙事", "运镜参考"]},
          "method": {"type": "string", "enum": ["代码渲染", "视频模型", "数字人包装", "混合"]},
          "can_avatar": {"type": "boolean", "description": "只要能放数字人的风格"},
-         "kind": {"type": "string", "enum": ["画面风格", "运镜", "脚本结构"], "description": "只看某一类；不填时脚本结构单独列在「可配的脚本结构」"},
-         "source": {"type": "string", "description": "来源短名：opuscar / mg / huashu / launches / htmlvideo / koubo / seedcam / seedprompt / adcam（公司广告运镜库）/ launchtpl（公司 launch 脚本结构）"},
+         "kind": {"type": "string", "enum": ["画面风格", "运镜", "脚本结构", "动效零件"], "description": "只看某一类（动效零件＝字幕样式、光标、转场、高亮、人名条这类能叠在任何画面上的小效果）；不填时脚本结构单独列在「可配的脚本结构」"},
+         "source": {"type": "string", "description": "来源短名：opuscar / mg / huashu / launches / htmlvideo / koubo / seedcam / seedprompt / adcam（公司广告运镜库）/ launchtpl（公司 launch 脚本结构）/ hfreg（HyperFrames 官方模板：画面块 + 动效零件）"},
          "limit": {"type": "integer", "default": 20}}}},
     {"name": "get_style",
      "description": "按卡号取一种风格的完整做法：画面描述、广告用法、怎么放数字人、本地文件路径、怎么照着做片、许可，以及上游风格文档原文。用户说了卡名或你选定风格后调用，然后照文档按用户主题出片。",
