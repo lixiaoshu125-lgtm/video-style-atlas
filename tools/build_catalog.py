@@ -24,7 +24,20 @@ HOW = {
     "koubo": "数字人口播：先用数字人工具出口播视频（我们走 ai-film-avatar / 客户专属技能），再按这个风格的剪辑规范和包装组件（Remotion）加字幕条、信息卡、B-roll。",
     "seedcam": "视频模型：把这个运镜的提示词写法用到 Seedance 2.5（WaveSpeed）里，按 ai-film-generate 技能出片；生成视频前先报价等用户同意。",
     "seedprompt": "视频模型：以这条 Seedance 2.5 提示词为底，替换主体、产品、场景后出片（ai-film-generate 技能，WaveSpeed）；生成视频前先报价等用户同意。",
+    "adcam": "运镜：这是广告里常用的一种镜头运动，不是整片风格。先按这一刻要的情绪选它，把文档里的「套用句」（prompt_en）的 [subject] 换成画面主体，写进 Seedance 等视频模型的提示词（ai-film-generate 技能；生成视频前先报价等用户同意）；推近要写明推到什么景别为止。「界面放大」用代码在录屏上做缩放平移，不用视频模型。",
+    "launchtpl": "脚本结构：这是一条发布片 / 宣传片的分段骨架，不管画面长什么样。先按文档的分段表和时长版本（30 / 60 / 90 秒）把用户的主题写成脚本，再另挑一张画面风格卡（search_styles kind=画面风格）照着出画面；代表样片是别家的发布片，只学结构不照搬画面。",
 }
+
+# 卡的类型：画面风格（整片长什么样）、运镜（一个镜头怎么动）、脚本结构（片子分几段、每段干什么）
+KINDS = ["画面风格", "运镜", "脚本结构"]
+
+
+def kind_of(s):
+    if s["source"] == "launchtpl":
+        return "脚本结构"
+    if s["source"] in ("seedcam", "adcam") or (s.get("uses") or [""])[0] == "运镜参考":
+        return "运镜"
+    return "画面风格"
 
 
 def ff(*a):
@@ -34,6 +47,9 @@ def ff(*a):
 def make_media(s):
     """按 adapter 里的 preview 补预览，已有就跳过。返回看板用的媒体信息。"""
     sid, p = s["id"], s.get("preview") or {}
+    if p.get("type") == "card":  # 借用另一张卡的预览（同一种运镜的开源示例），不另存文件
+        return {k: f"media/{p['id']}.{ext}" for k, ext in (("video", "mp4"), ("poster", "jpg"))
+                if (MEDIA / f"{p['id']}.{ext}").exists()}
     mp4, jpg = MEDIA / f"{sid}.mp4", MEDIA / f"{sid}.jpg"
     url = s.get("preview_url") or ""
     if (p.get("type") in (None, "none")) and url.lower().split("?")[0].endswith((".mp4", ".mov", ".webm")) and not mp4.exists():
@@ -99,7 +115,8 @@ def main():
             s["license"] = info.get("license", "")
             s["credit"] = info.get("credit", "")
             s["how_to_make"] = HOW.get(key, "")
-            if "--no-media" not in sys.argv:
+            s["kind"] = kind_of(s)
+            if "--no-media" not in sys.argv or (s.get("preview") or {}).get("type") == "card":
                 s["media"] = make_media(s)
             else:
                 s["media"] = {k: v for k, v in (("video", f"media/{sid}.mp4"), ("poster", f"media/{sid}.jpg"))
@@ -110,7 +127,8 @@ def main():
     (ROOT / "catalog.json").write_text(json.dumps(styles, ensure_ascii=False, indent=1), encoding="utf-8")
     lite = [{k: s.get(k) for k in ("id", "name_cn", "name_en", "look_cn", "uses", "method", "pace", "can_avatar",
                                     "avatar_how_cn", "ad_tip_cn", "doc", "files", "upstream_url", "source",
-                                    "source_name", "license", "credit", "media", "preview_url", "preview_note")} for s in styles]
+                                    "source_name", "license", "credit", "media", "preview_url", "preview_note", "preview_badge",
+                                    "kind", "ad_count", "mood", "prompt_en")} for s in styles]
     (ROOT / "site" / "catalog.js").write_text("window.CATALOG = " + json.dumps(lite, ensure_ascii=False) + ";\n",
                                               encoding="utf-8")
     print(f"{len(styles)} 种风格 → catalog.json、site/catalog.js")

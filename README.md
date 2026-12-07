@@ -16,8 +16,10 @@
 | [hyperframes-launches](https://github.com/heygen-com/hyperframes-launches) | 744 | 20 支 HeyGen 真实产品发布片工程 | Apache-2.0 |
 | [Seedance 2.5 运镜库](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) | 459 | 137 种电影运镜 + 参考小视频 | MIT |
 | [Seedance 2.5 提示词精选](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills) | 281 | README 精选的 150 条 Seedance 提示词（50 条有示例视频） | CC BY 4.0 |
+| [公司广告运镜库](https://vivago-camera-moves.vercel.app/)（老板做的内部站） | — | 广告里最常用的 19 种运镜：广告里拿来干什么、情绪、怎么认、提示词套用句、在 78 个真实广告片段里出现几次、Higgsfield 预设对照。预览借用 Seedance 运镜库同种运镜的示例（品牌广告片段不收）；「界面放大」是我们做的示意动画 | 公司内部资料 |
+| [公司 launch 脚本结构](https://launchvideo-clone.vercel.app/#/script-templates)（AIwatch launch 视频库） | — | 从约 8000 条 AI 产品 launch 视频归纳的 6 种发布片脚本结构（分段表、30/60/90 秒版、代表样片链接）。预览是我们做的结构示意动画 | 公司内部资料 |
 
-合计 **502 种**（2026-12-04）。挑选标准：星数高或官方出品、许可证写清楚、每种风格有成片预览或完整说明。没收的和原因也写在 `sources.json`。
+合计 **527 种**（2026-12-06），分三类：**画面风格** 365（整片长什么样）、**运镜** 156（一个镜头怎么动）、**脚本结构** 6（片子分几段、每段干什么）。看板左栏按类型筛，「广告里最常用」排序把广告里出现最多的运镜排前面，详情里 ← → 翻卡、按 / 键搜索。挑选标准：星数高或官方出品、许可证写清楚、每种风格有成片预览或完整说明。没收的和原因也写在 `sources.json`（含 2026-12-06 看过的四个公司内部站里没收的部分：IOSF 视频评估站、AI 艺术家作品池、launch 库的逐条视频、运镜库的品牌广告片段）。
 
 **来源仓库不放进本仓库**（`sources/` 不提交）：本仓库只放我们自己写的中文目录、预览小片和插件，用的时候按 `sources.json` 拉到本机，插件从本机读原文。这样也守住 Opuscar 文档「不再分发」的许可。
 
@@ -25,7 +27,7 @@
 
 ```powershell
 cd C:\Users\langh\repos\video-style-atlas
-python -I -X utf8 tools/fetch_sources.py      # 拉来源仓库（约 4 GB）
+python -I -X utf8 tools/fetch_sources.py      # 拉来源仓库（约 4 GB），再从两个公司内部站取数据生成 sources/adcam、sources/launchtpl
 python -I -X utf8 tools/build_catalog.py      # 合目录、补预览
 claude mcp add --scope user video-style-atlas -- python -I -X utf8 C:\Users\langh\repos\video-style-atlas\mcp\server.py
 ```
@@ -51,10 +53,12 @@ claude mcp add --scope user video-style-atlas -- python -I -X utf8 C:\Users\lang
 | 插件 | `mcp/server.py`（只用 Python 标准库，不用装包） |
 | 没有示例视频的提示词卡的示意图 | `tools/gen_prompt_stills.py`：Runware 上的 Seedream 5.5，每张 0.02 美元；看板上标「AI 示意图」。2026-12-04 生了 100 张（含重生 13 张拼格 / 横倒的），共 2.28 美元 |
 | 网页工程的预览（HyperFrames / html-video） | `tools/render_html_previews.py`：本机 Chrome 逐帧截图，不花钱；单文件模板从头截，长工程挑变化最多的 6 秒 |
+| 公司内部站整理成本地文档 | `tools/internal_sources.py`：取运镜库 `data.json` 和 launch 库 `script_templates.json`，生成 `sources/adcam/*.md`、`sources/launchtpl/*.md`（站更新了重跑一次） |
+| 我们自己做的示意动画预览 | `tools/render_own_previews.py`：`tools/own_previews/` 里的网页（脚本结构时间条、虚构界面的界面放大），逐帧截图，不花钱 |
 
 ## 加一个来源
 
-1. 在 `sources.json` 加一条（仓库、星数、许可、署名），跑 `fetch_sources.py`。
+1. 在 `sources.json` 加一条（仓库、星数、许可、署名），跑 `fetch_sources.py`。不是 GitHub 仓库的（如公司内部站）标 `"internal": true`，在 `internal_sources.py` 里加取数据的函数。
 2. 照 `tools/adapters/SCHEMA.md` 写 `tools/adapters/<来源>.json`（可以派子代理读仓库整理）。
 3. 跑 `build_catalog.py`（会检查路径、补预览）；上游只有网页工程没有成片的，再跑 `render_html_previews.py`；刷新看板看一眼，提交推送。
 

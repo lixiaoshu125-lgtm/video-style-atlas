@@ -18,7 +18,9 @@
       "doc": "相对 sources/ 的路径：这个风格最主要的说明文档（STYLE.md / 提示词 md / README）",
       "files": ["相对 sources/ 的路径：做片要用的关键文件（代码入口、提示词、配置），最多 5 个"],
       "preview": {"type": "video | image | gif | none", "path": "相对 sources/ 的路径", "start": 0},
-      "upstream_url": "这个风格在 GitHub 上的网址（具体到目录或文件）"
+      "upstream_url": "这个风格在 GitHub 上的网址（具体到目录或文件）",
+      "ad_count": "可选：运镜卡在公司运镜库真实广告片段里出现几次（看板「广告里最常用」排序用）",
+      "preview_badge": "可选：预览不是成片时，卡片角上的提示字（如『借用同类运镜示例』），和 preview_note 一起写"
     }
   ]
 }
@@ -29,5 +31,7 @@
 规矩：
 - 只写在仓库里真实看到的东西，路径必须真实存在（写完自己逐个 `ls` 核对）。
 - `look_cn`、`ad_tip_cn` 用自己的话写，不要大段抄原文。
+- `preview` 也可以写 `{"type": "card", "id": "<另一张卡号>"}`：直接借那张卡的预览（同一种运镜的开源示例），不另存文件。
+- `kind`（画面风格 / 运镜 / 脚本结构）不用写，`build_catalog.py` 按来源和用途自动算。
 - 预览优先用现成的 mp4（找代表性的一段，`start` 写从第几秒开始好看），没有就用 jpg/png/gif，都没有写 `none`。
 - 文件用 UTF-8，`ensure_ascii=False`，最后用 `python -I -c "import json;json.load(open(r'<路径>',encoding='utf-8'))"` 验证能读。

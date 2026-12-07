@@ -29,7 +29,8 @@ def brief(s):
     return {
         "id": s["id"], "名字": s.get("name_cn"), "英文": s.get("name_en"), "长什么样": s.get("look_cn"),
         "用途": s.get("uses"), "做法": s.get("method"), "节奏": s.get("pace"),
-        "能放数字人": s.get("can_avatar"), "来源": s.get("source_name"),
+        "能放数字人": s.get("can_avatar"), "来源": s.get("source_name"), "类型": s.get("kind"),
+        **({"广告里出现次数": s["ad_count"]} if s.get("ad_count") is not None else {}),
         "看预览": f"{BOARD}#{s['id']}",
     }
 
@@ -40,8 +41,10 @@ def score(s, words):
     return sum(hay.count(w) for w in words)
 
 
-def search_styles(query="", use="", method="", can_avatar=None, source="", limit=20):
+def search_styles(query="", use="", method="", can_avatar=None, source="", kind="", limit=20):
     items = catalog()
+    if kind:
+        items = [s for s in items if s.get("kind") == kind]
     if use:
         items = [s for s in items if use in (s.get("uses") or [])]
     if method:
@@ -55,12 +58,21 @@ def search_styles(query="", use="", method="", can_avatar=None, source="", limit
         ranked = sorted(((score(s, words), s) for s in items), key=lambda x: -x[0])
         hits = [s for sc, s in ranked if sc > 0]
         items = hits or [s for _, s in ranked]  # 没有字面命中就返回过滤后的全部，让 AI 自己挑
-    if use != "运镜参考":  # 运镜条目只是镜头怎么动，不是整体风格：没专门找运镜时排到后面
-        items = [s for s in items if (s.get("uses") or [""])[0] != "运镜参考"] + \
-                [s for s in items if (s.get("uses") or [""])[0] == "运镜参考"]
+    elif kind == "运镜":  # 只看运镜又没给关键词：广告里最常用的排前面
+        items = sorted(items, key=lambda s: -(s.get("ad_count") or -1))
+    structs = []
+    if not kind:  # 脚本结构（分几段、每段干什么）不和画面风格混排，单独给几条可配的
+        structs = [s for s in items if s.get("kind") == "脚本结构"][:3]
+        items = [s for s in items if s.get("kind") != "脚本结构"]
+    if use != "运镜参考" and kind != "运镜":  # 运镜条目只是镜头怎么动，不是整体风格：没专门找运镜时排到后面
+        items = [s for s in items if s.get("kind") != "运镜"] + [s for s in items if s.get("kind") == "运镜"]
     limit = max(1, min(int(limit or 20), 60))
-    return {"共找到": len(items), "列出": [brief(s) for s in items[:limit]],
-            "下一步": "挑中后用 get_style(id) 取完整做法；把候选的「看预览」链接给用户看再拍板。"}
+    out = {"共找到": len(items), "列出": [brief(s) for s in items[:limit]]}
+    if structs:
+        out["可配的脚本结构"] = [brief(s) for s in structs]
+    out["下一步"] = ("挑中后用 get_style(id) 取完整做法；把候选的「看预览」链接给用户看再拍板。"
+                  "做发布片 / 宣传片时，画面风格卡配一张脚本结构卡（kind=脚本结构），镜头怎么动查运镜卡（kind=运镜）。")
+    return out
 
 
 def get_style(id, include_doc=True):
@@ -72,7 +84,7 @@ def get_style(id, include_doc=True):
     out["看预览"] = f"{BOARD}#{s['id']}"
     out["本地文件"] = {"文档": str(SRC / s["doc"]) if s.get("doc") else None,
                      "关键文件": [str(SRC / f) for f in s.get("files") or []]}
-    if include_doc and s.get("prompt_en"):
+    if include_doc and s.get("source") == "seedprompt":
         out["风格文档原文"] = "（这是一条视频模型提示词，见 prompt_en；按用户主题替换主体、产品、场景后用）"
     elif include_doc and s.get("doc"):
         p = SRC / s["doc"]
@@ -95,6 +107,7 @@ def list_facets():
             "按用途": Counter(u for s in c for u in s.get("uses") or []).most_common(),
             "按做法": Counter(s.get("method") for s in c).most_common(),
             "按来源": Counter(s.get("source_name") for s in c).most_common(),
+            "按类型": Counter(s.get("kind") for s in c).most_common(),
             "能放数字人": sum(1 for s in c if s.get("can_avatar")),
             "看板": BOARD}
 
@@ -113,13 +126,14 @@ def mix_styles(ids, plan=""):
 
 TOOLS = [
     {"name": "search_styles",
-     "description": "在视频风格图鉴里搜风格（约 400 多种：代码做片风格、发布片、数字人口播包装、Seedance 运镜和提示词）。按主题关键词和用途过滤，返回卡号、中文名、长什么样、预览链接。做片前先用它挑 3–5 个候选给用户看预览。",
+     "description": "在视频风格图鉴里搜风格（500 多种，分三类：画面风格＝整片长什么样，如代码做片风格、发布片、数字人口播包装、Seedance 提示词；运镜＝一个镜头怎么动，含广告里最常用的 19 种；脚本结构＝发布片分几段、每段干什么）。按主题关键词、用途、类型过滤，返回卡号、中文名、长什么样、预览链接。做片前先用它挑 3–5 个画面风格候选给用户看预览，发布片再配一张脚本结构。",
      "inputSchema": {"type": "object", "properties": {
          "query": {"type": "string", "description": "主题或画面关键词，中英文都行，如『玻璃 产品 科技感』『水墨』『新闻主播』"},
          "use": {"type": "string", "enum": ["宣传广告", "产品发布", "品牌片", "数字人口播", "知识解说", "数据新闻", "社媒短片", "MV音乐", "游戏预告", "片头片尾", "艺术动画", "纪录叙事", "运镜参考"]},
          "method": {"type": "string", "enum": ["代码渲染", "视频模型", "数字人包装", "混合"]},
          "can_avatar": {"type": "boolean", "description": "只要能放数字人的风格"},
-         "source": {"type": "string", "description": "来源短名：opuscar / mg / huashu / launches / htmlvideo / koubo / seedcam / seedprompt"},
+         "kind": {"type": "string", "enum": ["画面风格", "运镜", "脚本结构"], "description": "只看某一类；不填时脚本结构单独列在「可配的脚本结构」"},
+         "source": {"type": "string", "description": "来源短名：opuscar / mg / huashu / launches / htmlvideo / koubo / seedcam / seedprompt / adcam（公司广告运镜库）/ launchtpl（公司 launch 脚本结构）"},
          "limit": {"type": "integer", "default": 20}}}},
     {"name": "get_style",
      "description": "按卡号取一种风格的完整做法：画面描述、广告用法、怎么放数字人、本地文件路径、怎么照着做片、许可，以及上游风格文档原文。用户说了卡名或你选定风格后调用，然后照文档按用户主题出片。",

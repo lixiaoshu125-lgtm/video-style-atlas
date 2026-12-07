@@ -1,0 +1,165 @@
+{
+ "source": "launchtpl",
+ "styles": [
+  {
+   "id": "launchtpl-problem-solution-launch",
+   "name_cn": "痛点到新能力型",
+   "name_en": "problem solution launch",
+   "look_cn": "先一句具体卡点，再一句话定义产品，接两三步演示和结果，最后 CTA；最通用的发布片骨架。",
+   "uses": [
+    "产品发布",
+    "宣传广告"
+   ],
+   "method": "混合",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "B2B、AI Agent、效率工具的默认结构。画面可配 launches-pr-to-video-launch（功能清单）或 htmlvideo-frame-product-promo-30s。",
+   "doc": "launchtpl/problem_solution_launch.md",
+   "files": [
+    "launchtpl/problem_solution_launch.md",
+    "launchtpl/script_templates.json"
+   ],
+   "preview": {
+    "type": "none"
+   },
+   "preview_badge": "结构示意动画",
+   "preview_note": "预览是我们用网页代码做的结构示意动画：把这一型 60 秒片子的几段压成 6 秒看节奏。这是脚本结构，画面风格另挑一张卡配。",
+   "upstream_url": "https://launchvideo-clone.vercel.app/#/script-templates"
+  },
+  {
+   "id": "launchtpl-demo-first",
+   "name_cn": "Demo 先行型",
+   "name_en": "demo first",
+   "look_cn": "第一秒直接放最强成品画面，再补一句这是怎么做到的，倒回过程，再来第二个例子。",
+   "uses": [
+    "产品发布",
+    "宣传广告",
+    "社媒短片"
+   ],
+   "method": "混合",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "生成式 AI、视频和设计工具：结果画面够直观才用。画面可配 launches-vfx-heygen-combined、opuscar-dark-keynote。",
+   "doc": "launchtpl/demo_first.md",
+   "files": [
+    "launchtpl/demo_first.md",
+    "launchtpl/script_templates.json"
+   ],
+   "preview": {
+    "type": "none"
+   },
+   "preview_badge": "结构示意动画",
+   "preview_note": "预览是我们用网页代码做的结构示意动画：把这一型 60 秒片子的几段压成 6 秒看节奏。这是脚本结构，画面风格另挑一张卡配。",
+   "upstream_url": "https://launchvideo-clone.vercel.app/#/script-templates"
+  },
+  {
+   "id": "launchtpl-use-case-workflow",
+   "name_cn": "Use Case 工作流型",
+   "name_en": "use case workflow",
+   "look_cn": "锁定一个角色（销售、研究员）和一件具体任务，三步走完流程，最后给结果。",
+   "uses": [
+    "宣传广告",
+    "产品发布",
+    "数字人口播"
+   ],
+   "method": "混合",
+   "pace": "中",
+   "can_avatar": true,
+   "avatar_how_cn": "数字人当那个「角色」出镜讲自己的任务，界面演示放分屏或画中画。",
+   "ad_tip_cn": "客户案例和岗位工作流片。人、任务、动作、结果四样缺一不可；数字人分屏讲配 koubo-tutorial 的界面仿真。",
+   "doc": "launchtpl/use_case_workflow.md",
+   "files": [
+    "launchtpl/use_case_workflow.md",
+    "launchtpl/script_templates.json"
+   ],
+   "preview": {
+    "type": "none"
+   },
+   "preview_badge": "结构示意动画",
+   "preview_note": "预览是我们用网页代码做的结构示意动画：把这一型 60 秒片子的几段压成 6 秒看节奏。这是脚本结构，画面风格另挑一张卡配。",
+   "upstream_url": "https://launchvideo-clone.vercel.app/#/script-templates"
+  },
+  {
+   "id": "launchtpl-capability-stack",
+   "name_cn": "能力/API 型",
+   "name_en": "capability stack",
+   "look_cn": "先定义新增了什么能力边界，给最短调用路径，再用两三个输入输出例子证明。",
+   "uses": [
+    "产品发布",
+    "知识解说"
+   ],
+   "method": "混合",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "模型、API、开发者工具发布。先讲能做以前做不了的事，再上参数；画面可配 launches-website-to-hyperframes、htmlvideo-vfx-text-cursor。",
+   "doc": "launchtpl/capability_stack.md",
+   "files": [
+    "launchtpl/capability_stack.md",
+    "launchtpl/script_templates.json"
+   ],
+   "preview": {
+    "type": "none"
+   },
+   "preview_badge": "结构示意动画",
+   "preview_note": "预览是我们用网页代码做的结构示意动画：把这一型 60 秒片子的几段压成 6 秒看节奏。这是脚本结构，画面风格另挑一张卡配。",
+   "upstream_url": "https://launchvideo-clone.vercel.app/#/script-templates"
+  },
+  {
+   "id": "launchtpl-proof-backed-launch",
+   "name_cn": "背书正式发布型",
+   "name_en": "proof backed launch",
+   "look_cn": "开头抛融资额、客户数或大合作，解释为什么重要，再用一两个画面证明产品。",
+   "uses": [
+    "品牌片",
+    "产品发布",
+    "宣传广告"
+   ],
+   "method": "混合",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "融资公告、大厂合作、里程碑片。背书要翻译成「为什么值得信」；大数字可配 htmlvideo-frame-pentagram-stat、opuscar-dark-keynote。",
+   "doc": "launchtpl/proof_backed_launch.md",
+   "files": [
+    "launchtpl/proof_backed_launch.md",
+    "launchtpl/script_templates.json"
+   ],
+   "preview": {
+    "type": "none"
+   },
+   "preview_badge": "结构示意动画",
+   "preview_note": "预览是我们用网页代码做的结构示意动画：把这一型 60 秒片子的几段压成 6 秒看节奏。这是脚本结构，画面风格另挑一张卡配。",
+   "upstream_url": "https://launchvideo-clone.vercel.app/#/script-templates"
+  },
+  {
+   "id": "launchtpl-founder-narrative",
+   "name_cn": "创始人叙事型",
+   "name_en": "founder narrative",
+   "look_cn": "创始人先出镜讲为什么在乎这个问题、旧办法为什么不行，再切产品画面证明，最后讲愿景。",
+   "uses": [
+    "数字人口播",
+    "品牌片",
+    "产品发布"
+   ],
+   "method": "混合",
+   "pace": "慢",
+   "can_avatar": true,
+   "avatar_how_cn": "创始人数字人口播当主线，每句观点后切一个产品画面撑住。",
+   "ad_tip_cn": "创始人口播、公司愿景、招聘片；数字人口播每句配一个产品画面。包装可配 koubo-launch-side、koubo-pack-text-behind。",
+   "doc": "launchtpl/founder_narrative.md",
+   "files": [
+    "launchtpl/founder_narrative.md",
+    "launchtpl/script_templates.json"
+   ],
+   "preview": {
+    "type": "none"
+   },
+   "preview_badge": "结构示意动画",
+   "preview_note": "预览是我们用网页代码做的结构示意动画：把这一型 60 秒片子的几段压成 6 秒看节奏。这是脚本结构，画面风格另挑一张卡配。",
+   "upstream_url": "https://launchvideo-clone.vercel.app/#/script-templates"
+  }
+ ]
+}

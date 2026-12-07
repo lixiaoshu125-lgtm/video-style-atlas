@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "sources"
 SRC.mkdir(exist_ok=True)
 for s in json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))["sources"]:
-    if not s.get("dir"):
+    if not s.get("dir") or s.get("internal"):  # 公司内部站不是仓库，下面单独取
         continue
     d = SRC / s["dir"]
     if d.exists():
@@ -17,4 +17,6 @@ for s in json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))["source
     else:
         print("克隆", s["repo"])
         subprocess.run(["git", "clone", "-q", "--depth", "1", f"https://github.com/{s['repo']}.git", str(d)])
+import runpy
+runpy.run_path(str(ROOT / "tools" / "internal_sources.py"), run_name="__main__")
 print("好了。再跑 tools/make_previews.py opuscar（下演示片剪预览）和 tools/build_catalog.py。")
