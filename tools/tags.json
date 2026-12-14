@@ -954,5 +954,16 @@
  "seedprompt-sd25zh-097": {"sub": "实拍写实", "uses": ["片头片尾"]},
  "seedprompt-sd25zh-098": {"sub": "实拍写实", "uses": ["品牌片"]},
  "seedprompt-sd25zh-099": {"sub": "三维渲染", "uses": ["社媒短片"]},
- "seedprompt-sd25zh-100": {"sub": "实拍写实", "uses": ["社媒短片"]}
+ "seedprompt-sd25zh-100": {"sub": "实拍写实", "uses": ["社媒短片"]},
+ "shotcraft-title-demote-to-label": {"sub": "文字动效", "uses": [], "kind": "动效零件"},
+ "shotcraft-scanline-annotate-focus": {"sub": "标注高亮", "uses": [], "kind": "动效零件"},
+ "shotcraft-product-card-progressive-assemble": {"sub": "界面元素", "uses": ["产品发布"], "kind": "动效零件"},
+ "shotcraft-hashtag-to-pill-materialize": {"sub": "界面元素", "uses": ["产品发布"], "kind": "动效零件"},
+ "shotcraft-autolayout-gap-dial": {"sub": "界面元素", "uses": ["产品发布"], "kind": "动效零件"},
+ "shotcraft-theme-switch-moves": {"sub": "界面元素", "uses": ["产品发布"], "kind": "动效零件"},
+ "shotcraft-brand-frame-snap": {"sub": "镜头效果", "uses": [], "kind": "动效零件"},
+ "shotcraft-row-embed": {"sub": "界面元素", "uses": [], "kind": "动效零件"},
+ "shotcraft-avatar-bracket-carousel": {"sub": "界面元素", "uses": [], "kind": "动效零件"},
+ "shotcraft-doc-park-left-pill-deal": {"sub": "界面元素", "uses": [], "kind": "动效零件"},
+ "shotcraft-bezier-source-converge-merge": {"sub": "数据图表", "uses": [], "kind": "动效零件"}
 }

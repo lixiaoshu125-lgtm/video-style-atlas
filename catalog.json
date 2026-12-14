@@ -34156,5 +34156,400 @@
    "video": "media/launchtpl-use-case-workflow.mp4",
    "poster": "media/launchtpl-use-case-workflow.jpg"
   }
+ },
+ {
+  "id": "shotcraft-autolayout-gap-dial",
+  "name_cn": "间距拨盘推开布局",
+  "name_en": "Autolayout Gap Dial",
+  "look_cn": "一排链接块带选框和间距标注，数字逐格跳、块被实时推开，再欠阻尼弹簧回弹归位",
+  "uses": [
+   "产品发布"
+  ],
+  "method": "代码渲染",
+  "pace": "中",
+  "can_avatar": false,
+  "avatar_how_cn": "",
+  "ad_tip_cn": "设计工具、低代码产品「改一个数界面跟着动」的卖点镜头；数字和位移要同一帧。",
+  "part": true,
+  "doc": "video-shotcraft/references/shots/interaction/autolayout-gap-dial.md",
+  "files": [
+   "video-shotcraft/references/shots/interaction/autolayout-gap-dial.md",
+   "video-shotcraft/demos/interaction/autolayout-gap-dial/AutolayoutGapDial.tsx"
+  ],
+  "preview": {
+   "type": "video",
+   "path": "video-shotcraft/gallery/media/autolayout-gap-dial.mp4",
+   "start": 0
+  },
+  "upstream_url": "https://github.com/Vincentwei1021/video-shotcraft/blob/main/references/shots/interaction/autolayout-gap-dial.md",
+  "source": "shotcraft",
+  "kind": "动效零件",
+  "sub": "界面元素",
+  "source_name": "video-shotcraft",
+  "license": "Apache-2.0（代码和文档）；配方卡和预览片是作者自己的实现，部分手法研究自公开商业宣传片，作者说明全部重写、无原素材（references/shots/ATTRIBUTION.md）；作者用 Remotion 渲染，Remotion 公司商用要按人头付费，我们照配方用 HyperFrames 做",
+  "credit": "video-shotcraft by Vincentwei1021, https://github.com/Vincentwei1021/video-shotcraft",
+  "how_to_make": "动效零件：读卡文件（意图、参数表、命门、已知坑）和 demos/ 里的 Remotion 参考实现，用 HyperFrames（HTML + GSAP，按帧算样式）照着做；不用 Remotion（公司商用按人头付费）。2026-12-13 用 HyperFrames 照 3 张卡重做过，和原版几乎一样。",
+  "media": {
+   "video": "media/shotcraft-autolayout-gap-dial.mp4",
+   "poster": "media/shotcraft-autolayout-gap-dial.jpg"
+  }
+ },
+ {
+  "id": "shotcraft-avatar-bracket-carousel",
+  "name_cn": "对焦框内头像轮换",
+  "name_en": "Avatar Bracket Carousel",
+  "look_cn": "「Your ___ agent」填空句，四角对焦框钉住不动，头像在框内垂直轮换三次，标签同步换",
+  "uses": [],
+  "method": "代码渲染",
+  "pace": "中",
+  "can_avatar": false,
+  "avatar_how_cn": "",
+  "ad_tip_cn": "讲「一个位置多种角色」的一句话镜头；句子和框不动，只有槽里的人换。",
+  "part": true,
+  "doc": "video-shotcraft/references/shots/ui-entrance/avatar-bracket-carousel.md",
+  "files": [
+   "video-shotcraft/references/shots/ui-entrance/avatar-bracket-carousel.md",
+   "video-shotcraft/demos/ui-entrance/avatar-bracket-carousel/AvatarBracketCarousel.tsx"
+  ],
+  "preview": {
+   "type": "video",
+   "path": "video-shotcraft/gallery/media/avatar-bracket-carousel.mp4",
+   "start": 0
+  },
+  "upstream_url": "https://github.com/Vincentwei1021/video-shotcraft/blob/main/references/shots/ui-entrance/avatar-bracket-carousel.md",
+  "source": "shotcraft",
+  "kind": "动效零件",
+  "sub": "界面元素",
+  "source_name": "video-shotcraft",
+  "license": "Apache-2.0（代码和文档）；配方卡和预览片是作者自己的实现，部分手法研究自公开商业宣传片，作者说明全部重写、无原素材（references/shots/ATTRIBUTION.md）；作者用 Remotion 渲染，Remotion 公司商用要按人头付费，我们照配方用 HyperFrames 做",
+  "credit": "video-shotcraft by Vincentwei1021, https://github.com/Vincentwei1021/video-shotcraft",
+  "how_to_make": "动效零件：读卡文件（意图、参数表、命门、已知坑）和 demos/ 里的 Remotion 参考实现，用 HyperFrames（HTML + GSAP，按帧算样式）照着做；不用 Remotion（公司商用按人头付费）。2026-12-13 用 HyperFrames 照 3 张卡重做过，和原版几乎一样。",
+  "media": {
+   "video": "media/shotcraft-avatar-bracket-carousel.mp4",
+   "poster": "media/shotcraft-avatar-bracket-carousel.jpg"
+  }
+ },
+ {
+  "id": "shotcraft-bezier-source-converge-merge",
+  "name_cn": "多来源汇聚成一点",
+  "name_en": "Bezier Source Converge Merge",
+  "look_cn": "左侧四个来源沿细贝塞尔曲线滑向右侧汇聚点缩小消失，数据包沿线滑行，最后只留品牌标志",
+  "uses": [],
+  "method": "代码渲染",
+  "pace": "中",
+  "can_avatar": false,
+  "avatar_how_cn": "",
+  "ad_tip_cn": "讲集成、聚合、统一入口：先连上、再吞并、最后只剩一个；三段各有清晰起止。",
+  "part": true,
+  "doc": "video-shotcraft/references/shots/ui-entrance/bezier-source-converge-merge.md",
+  "files": [
+   "video-shotcraft/references/shots/ui-entrance/bezier-source-converge-merge.md",
+   "video-shotcraft/demos/ui-entrance/bezier-source-converge-merge/BezierSourceConvergeMerge.tsx"
+  ],
+  "preview": {
+   "type": "video",
+   "path": "video-shotcraft/gallery/media/bezier-source-converge-merge.mp4",
+   "start": 0
+  },
+  "upstream_url": "https://github.com/Vincentwei1021/video-shotcraft/blob/main/references/shots/ui-entrance/bezier-source-converge-merge.md",
+  "source": "shotcraft",
+  "kind": "动效零件",
+  "sub": "数据图表",
+  "source_name": "video-shotcraft",
+  "license": "Apache-2.0（代码和文档）；配方卡和预览片是作者自己的实现，部分手法研究自公开商业宣传片，作者说明全部重写、无原素材（references/shots/ATTRIBUTION.md）；作者用 Remotion 渲染，Remotion 公司商用要按人头付费，我们照配方用 HyperFrames 做",
+  "credit": "video-shotcraft by Vincentwei1021, https://github.com/Vincentwei1021/video-shotcraft",
+  "how_to_make": "动效零件：读卡文件（意图、参数表、命门、已知坑）和 demos/ 里的 Remotion 参考实现，用 HyperFrames（HTML + GSAP，按帧算样式）照着做；不用 Remotion（公司商用按人头付费）。2026-12-13 用 HyperFrames 照 3 张卡重做过，和原版几乎一样。",
+  "media": {
+   "video": "media/shotcraft-bezier-source-converge-merge.mp4",
+   "poster": "media/shotcraft-bezier-source-converge-merge.jpg"
+  }
+ },
+ {
+  "id": "shotcraft-brand-frame-snap",
+  "name_cn": "品牌色画框翻色",
+  "name_en": "Brand Frame Snap",
+  "look_cn": "粗纯色画框先长出来包住全屏，录屏窗口落进框里；切模式时整圈画框同帧硬翻色",
+  "uses": [],
+  "method": "代码渲染",
+  "pace": "中",
+  "can_avatar": false,
+  "avatar_how_cn": "",
+  "ad_tip_cn": "给真实录屏做全片品牌包装，颜色当章节或模式的记号；比加水印不廉价。",
+  "part": true,
+  "doc": "video-shotcraft/references/shots/effects/brand-frame-snap.md",
+  "files": [
+   "video-shotcraft/references/shots/effects/brand-frame-snap.md",
+   "video-shotcraft/demos/effects/brand-frame-snap/BrandFrameSnap.tsx"
+  ],
+  "preview": {
+   "type": "video",
+   "path": "video-shotcraft/gallery/media/brand-frame-snap.mp4",
+   "start": 0
+  },
+  "upstream_url": "https://github.com/Vincentwei1021/video-shotcraft/blob/main/references/shots/effects/brand-frame-snap.md",
+  "source": "shotcraft",
+  "kind": "动效零件",
+  "sub": "镜头效果",
+  "source_name": "video-shotcraft",
+  "license": "Apache-2.0（代码和文档）；配方卡和预览片是作者自己的实现，部分手法研究自公开商业宣传片，作者说明全部重写、无原素材（references/shots/ATTRIBUTION.md）；作者用 Remotion 渲染，Remotion 公司商用要按人头付费，我们照配方用 HyperFrames 做",
+  "credit": "video-shotcraft by Vincentwei1021, https://github.com/Vincentwei1021/video-shotcraft",
+  "how_to_make": "动效零件：读卡文件（意图、参数表、命门、已知坑）和 demos/ 里的 Remotion 参考实现，用 HyperFrames（HTML + GSAP，按帧算样式）照着做；不用 Remotion（公司商用按人头付费）。2026-12-13 用 HyperFrames 照 3 张卡重做过，和原版几乎一样。",
+  "media": {
+   "video": "media/shotcraft-brand-frame-snap.mp4",
+   "poster": "media/shotcraft-brand-frame-snap.jpg"
+  }
+ },
+ {
+  "id": "shotcraft-doc-park-left-pill-deal",
+  "name_cn": "文档靠左逐条发牌",
+  "name_en": "Doc Park Left Pill Deal",
+  "look_cn": "文档向左滑出只留三分之一并缓慢滚动，右侧按旁白节奏弹入三张药丸，字幕逐词加深",
+  "uses": [],
+  "method": "代码渲染",
+  "pace": "慢",
+  "can_avatar": false,
+  "avatar_how_cn": "",
+  "ad_tip_cn": "旁白驱动的「逐条给结论」段；让来源文档留在画面里，结论才有出处。",
+  "part": true,
+  "doc": "video-shotcraft/references/shots/ui-entrance/doc-park-left-pill-deal.md",
+  "files": [
+   "video-shotcraft/references/shots/ui-entrance/doc-park-left-pill-deal.md",
+   "video-shotcraft/demos/ui-entrance/doc-park-left-pill-deal/DocParkLeftPillDeal.tsx"
+  ],
+  "preview": {
+   "type": "video",
+   "path": "video-shotcraft/gallery/media/doc-park-left-pill-deal.mp4",
+   "start": 0
+  },
+  "upstream_url": "https://github.com/Vincentwei1021/video-shotcraft/blob/main/references/shots/ui-entrance/doc-park-left-pill-deal.md",
+  "source": "shotcraft",
+  "kind": "动效零件",
+  "sub": "界面元素",
+  "source_name": "video-shotcraft",
+  "license": "Apache-2.0（代码和文档）；配方卡和预览片是作者自己的实现，部分手法研究自公开商业宣传片，作者说明全部重写、无原素材（references/shots/ATTRIBUTION.md）；作者用 Remotion 渲染，Remotion 公司商用要按人头付费，我们照配方用 HyperFrames 做",
+  "credit": "video-shotcraft by Vincentwei1021, https://github.com/Vincentwei1021/video-shotcraft",
+  "how_to_make": "动效零件：读卡文件（意图、参数表、命门、已知坑）和 demos/ 里的 Remotion 参考实现，用 HyperFrames（HTML + GSAP，按帧算样式）照着做；不用 Remotion（公司商用按人头付费）。2026-12-13 用 HyperFrames 照 3 张卡重做过，和原版几乎一样。",
+  "media": {
+   "video": "media/shotcraft-doc-park-left-pill-deal.mp4",
+   "poster": "media/shotcraft-doc-park-left-pill-deal.jpg"
+  }
+ },
+ {
+  "id": "shotcraft-hashtag-to-pill-materialize",
+  "name_cn": "话题词变胶囊",
+  "name_en": "Hashtag to Pill Materialize",
+  "look_cn": "打出 #词，一帧硬切成大胶囊，停一拍缩小滑到页面标签位，再硬切露出成品页",
+  "uses": [
+   "产品发布"
+  ],
+  "method": "代码渲染",
+  "pace": "中",
+  "can_avatar": false,
+  "avatar_how_cn": "",
+  "ad_tip_cn": "笔记、标签、分类功能的演示段；两次硬切夹一次滑动，别用渐变把「变成实体」软化掉。",
+  "part": true,
+  "doc": "video-shotcraft/references/shots/interaction/hashtag-to-pill-materialize.md",
+  "files": [
+   "video-shotcraft/references/shots/interaction/hashtag-to-pill-materialize.md",
+   "video-shotcraft/demos/interaction/hashtag-to-pill-materialize/HashtagToPillMaterialize.tsx"
+  ],
+  "preview": {
+   "type": "video",
+   "path": "video-shotcraft/gallery/media/hashtag-to-pill-materialize.mp4",
+   "start": 0
+  },
+  "upstream_url": "https://github.com/Vincentwei1021/video-shotcraft/blob/main/references/shots/interaction/hashtag-to-pill-materialize.md",
+  "source": "shotcraft",
+  "kind": "动效零件",
+  "sub": "界面元素",
+  "source_name": "video-shotcraft",
+  "license": "Apache-2.0（代码和文档）；配方卡和预览片是作者自己的实现，部分手法研究自公开商业宣传片，作者说明全部重写、无原素材（references/shots/ATTRIBUTION.md）；作者用 Remotion 渲染，Remotion 公司商用要按人头付费，我们照配方用 HyperFrames 做",
+  "credit": "video-shotcraft by Vincentwei1021, https://github.com/Vincentwei1021/video-shotcraft",
+  "how_to_make": "动效零件：读卡文件（意图、参数表、命门、已知坑）和 demos/ 里的 Remotion 参考实现，用 HyperFrames（HTML + GSAP，按帧算样式）照着做；不用 Remotion（公司商用按人头付费）。2026-12-13 用 HyperFrames 照 3 张卡重做过，和原版几乎一样。",
+  "media": {
+   "video": "media/shotcraft-hashtag-to-pill-materialize.mp4",
+   "poster": "media/shotcraft-hashtag-to-pill-materialize.jpg"
+  }
+ },
+ {
+  "id": "shotcraft-product-card-progressive-assemble",
+  "name_cn": "详情卡逐字段自建",
+  "name_en": "Product Card Progressive Assemble",
+  "look_cn": "详情卡像被逐字段填写：光标领跑，图、标题、标签、划线原价、新价、正文高亮依次落位，整卡缓慢前推",
+  "uses": [
+   "产品发布"
+  ],
+  "method": "代码渲染",
+  "pace": "中",
+  "can_avatar": false,
+  "avatar_how_cn": "",
+  "ad_tip_cn": "讲「数据自己长出来、自动抽取」的主镜头；价格划线降级是全段唯一的语义事件，放在中段。",
+  "part": true,
+  "doc": "video-shotcraft/references/shots/ui-entrance/product-card-progressive-assemble.md",
+  "files": [
+   "video-shotcraft/references/shots/ui-entrance/product-card-progressive-assemble.md",
+   "video-shotcraft/demos/ui-entrance/product-card-progressive-assemble/ProductCardProgressiveAssemble.tsx"
+  ],
+  "preview": {
+   "type": "video",
+   "path": "video-shotcraft/gallery/media/product-card-progressive-assemble.mp4",
+   "start": 0
+  },
+  "upstream_url": "https://github.com/Vincentwei1021/video-shotcraft/blob/main/references/shots/ui-entrance/product-card-progressive-assemble.md",
+  "source": "shotcraft",
+  "kind": "动效零件",
+  "sub": "界面元素",
+  "source_name": "video-shotcraft",
+  "license": "Apache-2.0（代码和文档）；配方卡和预览片是作者自己的实现，部分手法研究自公开商业宣传片，作者说明全部重写、无原素材（references/shots/ATTRIBUTION.md）；作者用 Remotion 渲染，Remotion 公司商用要按人头付费，我们照配方用 HyperFrames 做",
+  "credit": "video-shotcraft by Vincentwei1021, https://github.com/Vincentwei1021/video-shotcraft",
+  "how_to_make": "动效零件：读卡文件（意图、参数表、命门、已知坑）和 demos/ 里的 Remotion 参考实现，用 HyperFrames（HTML + GSAP，按帧算样式）照着做；不用 Remotion（公司商用按人头付费）。2026-12-13 用 HyperFrames 照 3 张卡重做过，和原版几乎一样。",
+  "media": {
+   "video": "media/shotcraft-product-card-progressive-assemble.mp4",
+   "poster": "media/shotcraft-product-card-progressive-assemble.jpg"
+  }
+ },
+ {
+  "id": "shotcraft-row-embed",
+  "name_cn": "内容行降下嵌入",
+  "name_en": "Row Embed",
+  "look_cn": "内容行像卡片从空中降下，rotateX 收平嵌进页面，嵌入瞬间底边闪一道强调色缝",
+  "uses": [],
+  "method": "代码渲染",
+  "pace": "中",
+  "can_avatar": false,
+  "avatar_how_cn": "",
+  "ad_tip_cn": "列表、详情页「数据长进页面」的批量入场；行越落越快，强调色缝当咔哒声的视觉。",
+  "part": true,
+  "doc": "video-shotcraft/references/shots/ui-entrance/row-embed.md",
+  "files": [
+   "video-shotcraft/references/shots/ui-entrance/row-embed.md",
+   "video-shotcraft/demos/ui-entrance/row-embed/RowEmbed.tsx"
+  ],
+  "preview": {
+   "type": "video",
+   "path": "video-shotcraft/gallery/media/row-embed.mp4",
+   "start": 0
+  },
+  "upstream_url": "https://github.com/Vincentwei1021/video-shotcraft/blob/main/references/shots/ui-entrance/row-embed.md",
+  "source": "shotcraft",
+  "kind": "动效零件",
+  "sub": "界面元素",
+  "source_name": "video-shotcraft",
+  "license": "Apache-2.0（代码和文档）；配方卡和预览片是作者自己的实现，部分手法研究自公开商业宣传片，作者说明全部重写、无原素材（references/shots/ATTRIBUTION.md）；作者用 Remotion 渲染，Remotion 公司商用要按人头付费，我们照配方用 HyperFrames 做",
+  "credit": "video-shotcraft by Vincentwei1021, https://github.com/Vincentwei1021/video-shotcraft",
+  "how_to_make": "动效零件：读卡文件（意图、参数表、命门、已知坑）和 demos/ 里的 Remotion 参考实现，用 HyperFrames（HTML + GSAP，按帧算样式）照着做；不用 Remotion（公司商用按人头付费）。2026-12-13 用 HyperFrames 照 3 张卡重做过，和原版几乎一样。",
+  "media": {
+   "video": "media/shotcraft-row-embed.mp4",
+   "poster": "media/shotcraft-row-embed.jpg"
+  }
+ },
+ {
+  "id": "shotcraft-scanline-annotate-focus",
+  "name_cn": "扫描线逐块标注",
+  "name_en": "Scanline Annotate Focus",
+  "look_cn": "一条扫描线匀速掠过页面，扫过的区块被四角取景框弹簧收拢，再贴出逐字打出的机器标签",
+  "uses": [],
+  "method": "代码渲染",
+  "pace": "中",
+  "can_avatar": false,
+  "avatar_how_cn": "",
+  "ad_tip_cn": "做「AI 正在读你的页面」这类分析镜头；机器色和品牌色要分开用，先扫到再弹框。",
+  "part": true,
+  "doc": "video-shotcraft/references/shots/effects/scanline-annotate-focus.md",
+  "files": [
+   "video-shotcraft/references/shots/effects/scanline-annotate-focus.md",
+   "video-shotcraft/demos/effects/scanline-annotate-focus/ScanlineAnnotateFocus.tsx"
+  ],
+  "preview": {
+   "type": "video",
+   "path": "video-shotcraft/gallery/media/scanline-annotate-focus.mp4",
+   "start": 0
+  },
+  "upstream_url": "https://github.com/Vincentwei1021/video-shotcraft/blob/main/references/shots/effects/scanline-annotate-focus.md",
+  "source": "shotcraft",
+  "kind": "动效零件",
+  "sub": "标注高亮",
+  "source_name": "video-shotcraft",
+  "license": "Apache-2.0（代码和文档）；配方卡和预览片是作者自己的实现，部分手法研究自公开商业宣传片，作者说明全部重写、无原素材（references/shots/ATTRIBUTION.md）；作者用 Remotion 渲染，Remotion 公司商用要按人头付费，我们照配方用 HyperFrames 做",
+  "credit": "video-shotcraft by Vincentwei1021, https://github.com/Vincentwei1021/video-shotcraft",
+  "how_to_make": "动效零件：读卡文件（意图、参数表、命门、已知坑）和 demos/ 里的 Remotion 参考实现，用 HyperFrames（HTML + GSAP，按帧算样式）照着做；不用 Remotion（公司商用按人头付费）。2026-12-13 用 HyperFrames 照 3 张卡重做过，和原版几乎一样。",
+  "media": {
+   "video": "media/shotcraft-scanline-annotate-focus.mp4",
+   "poster": "media/shotcraft-scanline-annotate-focus.jpg"
+  }
+ },
+ {
+  "id": "shotcraft-theme-switch-moves",
+  "name_cn": "深浅主题切换两式",
+  "name_en": "Theme Switch Moves",
+  "look_cn": "A 斜向亮线扫过画面就地换肤；B 命令面板收成一点、涟漪从点荡开换肤。预览是 A 式",
+  "uses": [
+   "产品发布"
+  ],
+  "method": "代码渲染",
+  "pace": "中",
+  "can_avatar": false,
+  "avatar_how_cn": "",
+  "ad_tip_cn": "讲深色模式、换肤功能：同一个界面当面变色。B 式因果链更完整，涟漪圆心要对准面板收缩点。",
+  "part": true,
+  "doc": "video-shotcraft/references/shots/interaction/theme-switch-moves.md",
+  "files": [
+   "video-shotcraft/references/shots/interaction/theme-switch-moves.md",
+   "video-shotcraft/demos/interaction/theme-switch-moves/ThemeSweepToggle.tsx",
+   "video-shotcraft/demos/interaction/theme-switch-moves/PaletteThemeRipple.tsx"
+  ],
+  "preview": {
+   "type": "video",
+   "path": "video-shotcraft/gallery/media/theme-sweep-toggle.mp4",
+   "start": 0
+  },
+  "upstream_url": "https://github.com/Vincentwei1021/video-shotcraft/blob/main/references/shots/interaction/theme-switch-moves.md",
+  "source": "shotcraft",
+  "kind": "动效零件",
+  "sub": "界面元素",
+  "source_name": "video-shotcraft",
+  "license": "Apache-2.0（代码和文档）；配方卡和预览片是作者自己的实现，部分手法研究自公开商业宣传片，作者说明全部重写、无原素材（references/shots/ATTRIBUTION.md）；作者用 Remotion 渲染，Remotion 公司商用要按人头付费，我们照配方用 HyperFrames 做",
+  "credit": "video-shotcraft by Vincentwei1021, https://github.com/Vincentwei1021/video-shotcraft",
+  "how_to_make": "动效零件：读卡文件（意图、参数表、命门、已知坑）和 demos/ 里的 Remotion 参考实现，用 HyperFrames（HTML + GSAP，按帧算样式）照着做；不用 Remotion（公司商用按人头付费）。2026-12-13 用 HyperFrames 照 3 张卡重做过，和原版几乎一样。",
+  "media": {
+   "video": "media/shotcraft-theme-switch-moves.mp4",
+   "poster": "media/shotcraft-theme-switch-moves.jpg"
+  }
+ },
+ {
+  "id": "shotcraft-title-demote-to-label",
+  "name_cn": "大标题降格成角标",
+  "name_en": "Title Demote to Label",
+  "look_cn": "大标题居中站稳一拍，再连续缩小飞到左上角变成小节标签，内容在下面接着长出来",
+  "uses": [],
+  "method": "代码渲染",
+  "pace": "慢",
+  "can_avatar": false,
+  "avatar_how_cn": "",
+  "ad_tip_cn": "章节开场、教程分节用，标题不退场当门牌。已用 HyperFrames 照卡重做过，几乎一样。",
+  "part": true,
+  "doc": "video-shotcraft/references/shots/typography/title-demote-to-label.md",
+  "files": [
+   "video-shotcraft/references/shots/typography/title-demote-to-label.md",
+   "video-shotcraft/demos/typography/title-demote-to-label/TitleDemoteToLabel.tsx"
+  ],
+  "preview": {
+   "type": "video",
+   "path": "video-shotcraft/gallery/media/title-demote-to-label.mp4",
+   "start": 0
+  },
+  "upstream_url": "https://github.com/Vincentwei1021/video-shotcraft/blob/main/references/shots/typography/title-demote-to-label.md",
+  "hyperframes_remake": "C:/Users/langh/OneDrive/文档/1claude设置/AI视频工具探索/3-video-shotcraft/hyperframes重做/title-demote-to-label/index.html",
+  "source": "shotcraft",
+  "kind": "动效零件",
+  "sub": "文字动效",
+  "source_name": "video-shotcraft",
+  "license": "Apache-2.0（代码和文档）；配方卡和预览片是作者自己的实现，部分手法研究自公开商业宣传片，作者说明全部重写、无原素材（references/shots/ATTRIBUTION.md）；作者用 Remotion 渲染，Remotion 公司商用要按人头付费，我们照配方用 HyperFrames 做",
+  "credit": "video-shotcraft by Vincentwei1021, https://github.com/Vincentwei1021/video-shotcraft",
+  "how_to_make": "动效零件：读卡文件（意图、参数表、命门、已知坑）和 demos/ 里的 Remotion 参考实现，用 HyperFrames（HTML + GSAP，按帧算样式）照着做；不用 Remotion（公司商用按人头付费）。2026-12-13 用 HyperFrames 照 3 张卡重做过，和原版几乎一样。",
+  "media": {
+   "video": "media/shotcraft-title-demote-to-label.mp4",
+   "poster": "media/shotcraft-title-demote-to-label.jpg"
+  }
  }
 ]

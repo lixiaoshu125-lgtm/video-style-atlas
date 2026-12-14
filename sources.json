@@ -123,6 +123,17 @@
    "license": "公司内部资料（AIwatch launch 视频库）：我们和合作方写脚本随便用；代表样片是别家公司的发布片，只记链接",
    "credit": "AIwatch launch 视频库 · 脚本模板（公司内部）https://launchvideo-clone.vercel.app/",
    "what": "从约 8000 条 AI 产品 launch 视频归纳的 6 种发布片脚本结构，每种有分段表、适合 / 别用、30/60/90 秒版本和代表样片链接。预览是我们做的结构示意动画。"
+  },
+  {
+   "key": "shotcraft",
+   "name": "video-shotcraft",
+   "repo": "Vincentwei1021/video-shotcraft",
+   "dir": "video-shotcraft",
+   "stars": 27000,
+   "license": "Apache-2.0（代码和文档）；配方卡和预览片是作者自己的实现，部分手法研究自公开商业宣传片，作者说明全部重写、无原素材（references/shots/ATTRIBUTION.md）；作者用 Remotion 渲染，Remotion 公司商用要按人头付费，我们照配方用 HyperFrames 做",
+   "credit": "video-shotcraft by Vincentwei1021, https://github.com/Vincentwei1021/video-shotcraft",
+   "what": "124 张产品宣传片镜头配方卡（界面动效为主）+ Remotion 参考实现 + 在线画廊；只收了库里没有的 11 张动效零件",
+   "note": "预览片不在 git 里（在仓库 release）：克隆后跑 gallery/fetch-media.sh，或从 https://vincentwei1021.github.io/video-shotcraft/media/<样式名>.mp4 下载，放到 sources/video-shotcraft/gallery/media/。fetch_sources.py 拉不到。"
   }
  ],
  "没收的": [
