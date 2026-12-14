@@ -24,7 +24,9 @@
     "start": 0
    },
    "upstream_url": "https://github.com/Vincentwei1021/video-shotcraft/blob/main/references/shots/typography/title-demote-to-label.md",
-   "hyperframes_remake": "C:/Users/langh/OneDrive/文档/1claude设置/AI视频工具探索/3-video-shotcraft/hyperframes重做/title-demote-to-label/index.html"
+   "hyperframes_remake": "C:/Users/langh/OneDrive/文档/1claude设置/AI视频工具探索/3-video-shotcraft/hyperframes重做/title-demote-to-label/index.html",
+   "preview_badge": "作者样片",
+   "preview_note": "预览是 video-shotcraft 作者用 Remotion 渲的样片。我们 2026-12-13 用 HyperFrames 照这张卡重做过，并排几乎看不出差别。"
   },
   {
    "id": "shotcraft-scanline-annotate-focus",
@@ -48,7 +50,9 @@
     "path": "video-shotcraft/gallery/media/scanline-annotate-focus.mp4",
     "start": 0
    },
-   "upstream_url": "https://github.com/Vincentwei1021/video-shotcraft/blob/main/references/shots/effects/scanline-annotate-focus.md"
+   "upstream_url": "https://github.com/Vincentwei1021/video-shotcraft/blob/main/references/shots/effects/scanline-annotate-focus.md",
+   "preview_badge": "作者样片·没验过",
+   "preview_note": "预览是 video-shotcraft 作者用 Remotion 渲的样片。参数照抄作者的卡，我们没用 HyperFrames 验过（作者说是在占位素材上调的起点，真实素材要回验）。"
   },
   {
    "id": "shotcraft-product-card-progressive-assemble",
@@ -72,7 +76,9 @@
     "path": "video-shotcraft/gallery/media/product-card-progressive-assemble.mp4",
     "start": 0
    },
-   "upstream_url": "https://github.com/Vincentwei1021/video-shotcraft/blob/main/references/shots/ui-entrance/product-card-progressive-assemble.md"
+   "upstream_url": "https://github.com/Vincentwei1021/video-shotcraft/blob/main/references/shots/ui-entrance/product-card-progressive-assemble.md",
+   "preview_badge": "作者样片·没验过",
+   "preview_note": "预览是 video-shotcraft 作者用 Remotion 渲的样片。参数照抄作者的卡，我们没用 HyperFrames 验过（作者说是在占位素材上调的起点，真实素材要回验）。"
   },
   {
    "id": "shotcraft-hashtag-to-pill-materialize",
@@ -96,7 +102,9 @@
     "path": "video-shotcraft/gallery/media/hashtag-to-pill-materialize.mp4",
     "start": 0
    },
-   "upstream_url": "https://github.com/Vincentwei1021/video-shotcraft/blob/main/references/shots/interaction/hashtag-to-pill-materialize.md"
+   "upstream_url": "https://github.com/Vincentwei1021/video-shotcraft/blob/main/references/shots/interaction/hashtag-to-pill-materialize.md",
+   "preview_badge": "作者样片·没验过",
+   "preview_note": "预览是 video-shotcraft 作者用 Remotion 渲的样片。参数照抄作者的卡，我们没用 HyperFrames 验过（作者说是在占位素材上调的起点，真实素材要回验）。"
   },
   {
    "id": "shotcraft-autolayout-gap-dial",
@@ -120,7 +128,9 @@
     "path": "video-shotcraft/gallery/media/autolayout-gap-dial.mp4",
     "start": 0
    },
-   "upstream_url": "https://github.com/Vincentwei1021/video-shotcraft/blob/main/references/shots/interaction/autolayout-gap-dial.md"
+   "upstream_url": "https://github.com/Vincentwei1021/video-shotcraft/blob/main/references/shots/interaction/autolayout-gap-dial.md",
+   "preview_badge": "作者样片·没验过",
+   "preview_note": "预览是 video-shotcraft 作者用 Remotion 渲的样片。参数照抄作者的卡，我们没用 HyperFrames 验过（作者说是在占位素材上调的起点，真实素材要回验）。"
   },
   {
    "id": "shotcraft-theme-switch-moves",
@@ -145,7 +155,9 @@
     "path": "video-shotcraft/gallery/media/theme-sweep-toggle.mp4",
     "start": 0
    },
-   "upstream_url": "https://github.com/Vincentwei1021/video-shotcraft/blob/main/references/shots/interaction/theme-switch-moves.md"
+   "upstream_url": "https://github.com/Vincentwei1021/video-shotcraft/blob/main/references/shots/interaction/theme-switch-moves.md",
+   "preview_badge": "作者样片·没验过",
+   "preview_note": "预览是 video-shotcraft 作者用 Remotion 渲的样片。参数照抄作者的卡，我们没用 HyperFrames 验过（作者说是在占位素材上调的起点，真实素材要回验）。"
   },
   {
    "id": "shotcraft-brand-frame-snap",
@@ -169,7 +181,9 @@
     "path": "video-shotcraft/gallery/media/brand-frame-snap.mp4",
     "start": 0
    },
-   "upstream_url": "https://github.com/Vincentwei1021/video-shotcraft/blob/main/references/shots/effects/brand-frame-snap.md"
+   "upstream_url": "https://github.com/Vincentwei1021/video-shotcraft/blob/main/references/shots/effects/brand-frame-snap.md",
+   "preview_badge": "作者样片·没验过",
+   "preview_note": "预览是 video-shotcraft 作者用 Remotion 渲的样片。参数照抄作者的卡，我们没用 HyperFrames 验过（作者说是在占位素材上调的起点，真实素材要回验）。"
   },
   {
    "id": "shotcraft-row-embed",
@@ -193,7 +207,9 @@
     "path": "video-shotcraft/gallery/media/row-embed.mp4",
     "start": 0
    },
-   "upstream_url": "https://github.com/Vincentwei1021/video-shotcraft/blob/main/references/shots/ui-entrance/row-embed.md"
+   "upstream_url": "https://github.com/Vincentwei1021/video-shotcraft/blob/main/references/shots/ui-entrance/row-embed.md",
+   "preview_badge": "作者样片·没验过",
+   "preview_note": "预览是 video-shotcraft 作者用 Remotion 渲的样片。参数照抄作者的卡，我们没用 HyperFrames 验过（作者说是在占位素材上调的起点，真实素材要回验）。"
   },
   {
    "id": "shotcraft-avatar-bracket-carousel",
@@ -217,7 +233,9 @@
     "path": "video-shotcraft/gallery/media/avatar-bracket-carousel.mp4",
     "start": 0
    },
-   "upstream_url": "https://github.com/Vincentwei1021/video-shotcraft/blob/main/references/shots/ui-entrance/avatar-bracket-carousel.md"
+   "upstream_url": "https://github.com/Vincentwei1021/video-shotcraft/blob/main/references/shots/ui-entrance/avatar-bracket-carousel.md",
+   "preview_badge": "作者样片·没验过",
+   "preview_note": "预览是 video-shotcraft 作者用 Remotion 渲的样片。参数照抄作者的卡，我们没用 HyperFrames 验过（作者说是在占位素材上调的起点，真实素材要回验）。"
   },
   {
    "id": "shotcraft-doc-park-left-pill-deal",
@@ -241,7 +259,9 @@
     "path": "video-shotcraft/gallery/media/doc-park-left-pill-deal.mp4",
     "start": 0
    },
-   "upstream_url": "https://github.com/Vincentwei1021/video-shotcraft/blob/main/references/shots/ui-entrance/doc-park-left-pill-deal.md"
+   "upstream_url": "https://github.com/Vincentwei1021/video-shotcraft/blob/main/references/shots/ui-entrance/doc-park-left-pill-deal.md",
+   "preview_badge": "作者样片·没验过",
+   "preview_note": "预览是 video-shotcraft 作者用 Remotion 渲的样片。参数照抄作者的卡，我们没用 HyperFrames 验过（作者说是在占位素材上调的起点，真实素材要回验）。"
   },
   {
    "id": "shotcraft-bezier-source-converge-merge",
@@ -265,7 +285,9 @@
     "path": "video-shotcraft/gallery/media/bezier-source-converge-merge.mp4",
     "start": 0
    },
-   "upstream_url": "https://github.com/Vincentwei1021/video-shotcraft/blob/main/references/shots/ui-entrance/bezier-source-converge-merge.md"
+   "upstream_url": "https://github.com/Vincentwei1021/video-shotcraft/blob/main/references/shots/ui-entrance/bezier-source-converge-merge.md",
+   "preview_badge": "作者样片·没验过",
+   "preview_note": "预览是 video-shotcraft 作者用 Remotion 渲的样片。参数照抄作者的卡，我们没用 HyperFrames 验过（作者说是在占位素材上调的起点，真实素材要回验）。"
   }
  ]
 }
