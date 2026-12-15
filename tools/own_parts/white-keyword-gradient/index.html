@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<title>white-keyword-gradient</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1920px; height: 1080px; overflow: hidden; background: #fbfbfd; }
+  #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; font-family: "SF Pro Display", -apple-system, "Segoe UI Variable Display", "Segoe UI", Inter, "Helvetica Neue", Arial, "Microsoft YaHei", sans-serif; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="5.0" data-width="1920" data-height="1080"></div>
+<script src="assets/gsap.min.js"></script>
+<script src="assets/lib.js"></script>
+<script>
+const root = document.getElementById('root');
+/* 白底大字，两行；第二行的关键词被一道渐变色从左扫到右染上色。整块字很慢地放大一点。 */
+const wrap = h('div', { ...FILL, display:'flex', flexDirection:'column', alignItems:'center', justifyContent:'center', gap:8, fontSize:150, fontWeight:700, letterSpacing:'-0.04em', lineHeight:1.06, color:'#1d1d1f' });
+const l1 = h('div', {}, 'All day battery.');
+const key = h('span', { position:'relative', display:'inline-block' }, 'All night, too.');
+const keyColor = h('span', { position:'absolute', left:0, top:0, whiteSpace:'nowrap', backgroundImage:'linear-gradient(90deg,#0a84ff 0%,#7d5cff 50%,#ff5aa5 100%)', webkitBackgroundClip:'text', backgroundClip:'text', color:'transparent' }, 'All night, too.');
+key.append(keyColor);
+const l2 = h('div', {}, key); wrap.append(l1, l2); root.append(wrap);
+function render(f) {
+  const a = ramp(f, 4, 16), b = ramp(f, 16, 16), sweep = ramp(f, 44, 48, EASE.inOut);
+  l1.style.opacity = a; l1.style.transform = `translateY(${((1-a)*36).toFixed(2)}px)`;
+  l2.style.opacity = b; l2.style.transform = `translateY(${((1-b)*36).toFixed(2)}px)`;
+  keyColor.style.clipPath = `inset(-20px ${(mix(102, -2, sweep)).toFixed(2)}% -20px -2%)`;
+  wrap.style.transform = `scale(${(1 + f/150*0.035).toFixed(4)})`;
+  wrap.style.opacity = 1 - ramp(f, 138, 12, EASE.inOut);
+}
+register(render, 150);
+</script>
+</body>
+</html>

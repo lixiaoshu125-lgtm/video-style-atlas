@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<title>spec-number-card</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+  #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; font-family: "SF Pro Display", -apple-system, "Segoe UI Variable Display", "Segoe UI", Inter, "Helvetica Neue", Arial, "Microsoft YaHei", sans-serif; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="5.5" data-width="1920" data-height="1080"></div>
+<script src="assets/gsap.min.js"></script>
+<script src="assets/lib.js"></script>
+<script>
+const root = document.getElementById('root');
+/* 参数大数字卡：小标签在上，巨大的数字从 0 滚到位（先快后慢，落定时不过冲），单位贴在数字右边，下面一行小字。三个参数硬切。 */
+const SPECS = [{ label:'Main camera', to:48, unit:'MP', sub:'Quad-pixel sensor', at:0 }, { label:'Battery', to:27, unit:'hrs', sub:'Video playback', at:55 }, { label:'Weight', to:139, unit:'g', sub:'Lighter than a deck of cards', at:110 }];
+const cards = SPECS.map(s => { const c = h('div', { ...FILL, display:'flex', flexDirection:'column', alignItems:'center', justifyContent:'center', color:'#f5f5f7' });
+  s.lab = h('div', { fontSize:40, fontWeight:600, color:'#86868b', letterSpacing:'0.01em', marginBottom:6 }, s.label);
+  s.num = h('span', { fontSize:380, fontWeight:700, letterSpacing:'-0.05em', lineHeight:0.95, fontVariantNumeric:'tabular-nums' }, '0');
+  s.un = h('span', { fontSize:120, fontWeight:700, marginLeft:14, letterSpacing:'-0.03em', color:'#f5f5f7' }, s.unit);
+  s.subEl = h('div', { fontSize:44, fontWeight:500, color:'#a1a1a6', marginTop:18 }, s.sub);
+  c.append(s.lab, h('div', { display:'flex', alignItems:'baseline' }, s.num, s.un), s.subEl); root.append(c); return c; });
+function render(f) {
+  SPECS.forEach((s, i) => { const end = SPECS[i+1] ? SPECS[i+1].at : 165, c = cards[i], on = f >= s.at && f < end;
+    c.style.visibility = on ? 'visible' : 'hidden'; if (!on) return; const k = f - s.at;
+    const roll = ramp(k, 2, 26, EASE.out5); s.num.textContent = Math.round(s.to * roll);
+    s.lab.style.opacity = ramp(k, 0, 8); s.un.style.opacity = ramp(k, 16, 10);
+    const sp = ramp(k, 24, 12); s.subEl.style.opacity = sp; s.subEl.style.transform = `translateY(${((1-sp)*18).toFixed(2)}px)`;
+    c.style.transform = `scale(${(1 + k/55*0.02).toFixed(4)})`;
+    c.style.opacity = i === SPECS.length-1 ? 1 - ramp(f, 153, 12, EASE.inOut) : 1; });
+}
+register(render, 165);
+</script>
+</body>
+</html>

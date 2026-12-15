@@ -34,6 +34,7 @@ HOW = {
     "adcam": "运镜：这是广告里常用的一种镜头运动，不是整片风格。先按这一刻要的情绪选它，把文档里的「套用句」（prompt_en）的 [subject] 换成画面主体，写进 Seedance 等视频模型的提示词（ai-film-generate 技能；生成视频前先报价等用户同意）；推近要写明推到什么景别为止。「界面放大」用代码在录屏上做缩放平移，不用视频模型。",
     "hfreg": "代码做片：HyperFrames 官方模板（HTML + GSAP，逐帧渲成 MP4）。画面块是一整段场景，动效零件是叠在画面上的小效果（字幕样式、光标、转场、高亮、人名条），可以混进任何风格。照 doc 指向的 HTML 改文案、颜色、素材；正式渲染用 HyperFrames（`npx hyperframes render`，要先装），或本仓库 tools/render_html_previews.py 的逐帧截图做法。变体见 variants。",
     "shotcraft": "动效零件：读卡文件（意图、参数表、命门、已知坑）和 demos/ 里的 Remotion 参考实现，用 HyperFrames（HTML + GSAP，按帧算样式）照着做；不用 Remotion（公司商用按人头付费）。2026-12-13 用 HyperFrames 照 3 张卡重做过，和原版几乎一样。",
+    "own": "动效零件（自家写的）：读 doc 指向的 说明.md（画面、什么时候用、参数、翻车点），直接改同文件夹的 index.html（HyperFrames 工程：改文案、颜色、时间点），在那个文件夹跑 `npx --yes hyperframes@0.10.43 render -o 输出.mp4 .` 渲成 MP4（本机免费），再叠到片子里。预览里的文案和产品是占位；这些卡没在片子里用过、用户没看过，第一次用先出几秒小样给用户看。",
     "launchtpl": "脚本结构：这是一条发布片 / 宣传片的分段骨架，不管画面长什么样。先按文档的分段表和时长版本（30 / 60 / 90 秒）把用户的主题写成脚本，再另挑一张画面风格卡（search_styles kind=画面风格）照着出画面；代表样片是别家的发布片，只学结构不照搬画面。",
 }
 
@@ -102,7 +103,18 @@ def make_media(s):
     return out
 
 
+def sync_own():
+    """自家写的动效零件源文件在 tools/own_parts/（进仓库），同步一份到 sources/own/（插件从 sources/ 读原文）。"""
+    import shutil
+    own = ROOT / "tools" / "own_parts"
+    if own.exists():
+        for d in own.iterdir():
+            if d.is_dir() and not d.name.startswith("_"):
+                shutil.copytree(d, SRC / "own" / d.name, dirs_exist_ok=True)
+
+
 def main():
+    sync_own()
     src_info = {s["key"]: s for s in json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))["sources"]}
     styles, seen, problems = [], set(), []
     tags_file = ROOT / "tools" / "tags.json"

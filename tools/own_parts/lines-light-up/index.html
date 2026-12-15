@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<title>lines-light-up</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+  #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; font-family: "SF Pro Display", -apple-system, "Segoe UI Variable Display", "Segoe UI", Inter, "Helvetica Neue", Arial, "Microsoft YaHei", sans-serif; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="5.0" data-width="1920" data-height="1080"></div>
+<script src="assets/gsap.min.js"></script>
+<script src="assets/lib.js"></script>
+<script>
+const root = document.getElementById('root');
+/* 三行字叠着，一开始都是暗灰；按拍一行一行点亮成白色，点亮下一行时上一行退回暗灰。读的人眼睛只跟着亮的那行。 */
+const TXT = ['Ask it anything.', 'Hand it anything.', 'Forget about the rest.'], AT = [14, 52, 90];
+const box = h('div', { ...FILL, display:'flex', flexDirection:'column', justifyContent:'center', paddingLeft:200, gap:14, fontSize:132, fontWeight:700, letterSpacing:'-0.04em', lineHeight:1.08 });
+const rows = TXT.map(t => { const e = h('div', {}, t); box.append(e); return e; }); root.append(box);
+function render(f) {
+  const intro = ramp(f, 0, 12);
+  rows.forEach((e, i) => { const up = ramp(f, AT[i], 8), down = AT[i+1] !== undefined ? ramp(f, AT[i+1], 10) : 0, lit = up * (1 - down);
+    const g = Math.round(mix(58, 245, lit)); e.style.color = `rgb(${g},${g},${Math.round(mix(62, 247, lit))})`;
+    e.style.opacity = intro; e.style.transform = `translateX(${(lit*14).toFixed(2)}px)`; });
+  box.style.opacity = 1 - ramp(f, 138, 12, EASE.inOut);
+}
+register(render, 150);
+</script>
+</body>
+</html>

@@ -1,0 +1,201 @@
+{
+ "source": "own",
+ "styles": [
+  {
+   "id": "own-black-statement",
+   "name_cn": "黑底大字一句一屏",
+   "name_en": "Black Statement Cards",
+   "look_cn": "纯黑底，白色无衬线粗体大字居中，一屏只有一句（一两个词）；按拍硬切换下一句，字从略小略糊到位只用 0.2 秒，最后一句关键词上蓝紫渐变。苹果发布片式的干净字卡",
+   "uses": [
+    "产品发布"
+   ],
+   "method": "代码渲染",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "发布片里讲卖点的段落：一句话一屏，和产品特写交替着切。每句最多 3 个词；切点对音乐的拍子。",
+   "part": true,
+   "doc": "own/black-statement/说明.md",
+   "files": [
+    "own/black-statement/index.html",
+    "own/black-statement/说明.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "own/black-statement/preview.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/lixiaoshu125-lgtm/video-style-atlas/tree/main/tools/own_parts/black-statement",
+   "preview_badge": "自家示意",
+   "preview_note": "预览是我们 2026-12-15 用 HyperFrames 渲的示意，文案和产品是占位。没在片子里用过，用户没看过；参数是起点，不是量出来的。"
+  },
+  {
+   "id": "own-white-keyword-gradient",
+   "name_cn": "白底大字关键词上色",
+   "name_en": "White Card Keyword Gradient",
+   "look_cn": "近白底（#fbfbfd），深灰近黑粗体大字两行，逐行上浮到位；第二行关键词被一道蓝紫粉渐变从左到右扫过染上色，整块字极慢放大。苹果官网式白底字卡",
+   "uses": [
+    "产品发布"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "讲一个需要读两行的卖点（续航、价格、对比）时用；夹在黑底段落中间能换口气。白底段前后各留一个硬切。",
+   "part": true,
+   "doc": "own/white-keyword-gradient/说明.md",
+   "files": [
+    "own/white-keyword-gradient/index.html",
+    "own/white-keyword-gradient/说明.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "own/white-keyword-gradient/preview.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/lixiaoshu125-lgtm/video-style-atlas/tree/main/tools/own_parts/white-keyword-gradient",
+   "preview_badge": "自家示意",
+   "preview_note": "预览是我们 2026-12-15 用 HyperFrames 渲的示意，文案和产品是占位。没在片子里用过，用户没看过；参数是起点，不是量出来的。"
+  },
+  {
+   "id": "own-spec-number-card",
+   "name_cn": "参数大数字卡",
+   "name_en": "Big Number Spec Card",
+   "look_cn": "黑底，小灰字标签在上，中间一个占半屏高的白色大数字从 0 滚到位（先快后慢、不过冲），单位贴在数字右下，下面一行灰色小字；一个参数一屏，硬切到下一个。苹果发布片式参数卡",
+   "uses": [
+    "产品发布"
+   ],
+   "method": "代码渲染",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "讲硬参数（像素、续航、重量、尺寸）时用，每个参数配一个产品特写前后交替。数字必须是客户确认过的。",
+   "part": true,
+   "doc": "own/spec-number-card/说明.md",
+   "files": [
+    "own/spec-number-card/index.html",
+    "own/spec-number-card/说明.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "own/spec-number-card/preview.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/lixiaoshu125-lgtm/video-style-atlas/tree/main/tools/own_parts/spec-number-card",
+   "preview_badge": "自家示意",
+   "preview_note": "预览是我们 2026-12-15 用 HyperFrames 渲的示意，文案和产品是占位。没在片子里用过，用户没看过；参数是起点，不是量出来的。"
+  },
+  {
+   "id": "own-spec-bento-grid",
+   "name_cn": "参数格子汇总屏",
+   "name_en": "Bento Spec Grid",
+   "look_cn": "黑底上 7 个深灰圆角格子拼成一屏（大小不一），每格一个大数字或短词加一行灰色小字，个别数字上彩色；格子错开 0.17 秒依次上浮弹出，到齐后整屏慢推。苹果发布会结尾的汇总屏",
+   "uses": [
+    "产品发布"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "发布片结尾、落版之前：把全片讲过的卖点收在一屏里。也可以当「一图看懂」的封面。",
+   "part": true,
+   "doc": "own/spec-bento-grid/说明.md",
+   "files": [
+    "own/spec-bento-grid/index.html",
+    "own/spec-bento-grid/说明.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "own/spec-bento-grid/preview.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/lixiaoshu125-lgtm/video-style-atlas/tree/main/tools/own_parts/spec-bento-grid",
+   "preview_badge": "自家示意",
+   "preview_note": "预览是我们 2026-12-15 用 HyperFrames 渲的示意，文案和产品是占位。没在片子里用过，用户没看过；参数是起点，不是量出来的。"
+  },
+  {
+   "id": "own-lines-light-up",
+   "name_cn": "三行字逐行点亮",
+   "name_en": "Lines Light Up",
+   "look_cn": "黑底，三行粗体大字靠左叠放，开始全是暗灰；按拍一行一行变成白色并右移一点，下一行亮时上一行退回暗灰。苹果式「三个理由」字卡",
+   "uses": [
+    "产品发布"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "一句旁白说三件事、或三个排比短句时用：亮到哪行，旁白说到哪行。点亮的时刻对旁白的重音或音乐的拍子。",
+   "part": true,
+   "doc": "own/lines-light-up/说明.md",
+   "files": [
+    "own/lines-light-up/index.html",
+    "own/lines-light-up/说明.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "own/lines-light-up/preview.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/lixiaoshu125-lgtm/video-style-atlas/tree/main/tools/own_parts/lines-light-up",
+   "preview_badge": "自家示意",
+   "preview_note": "预览是我们 2026-12-15 用 HyperFrames 渲的示意，文案和产品是占位。没在片子里用过，用户没看过；参数是起点，不是量出来的。"
+  },
+  {
+   "id": "own-type-over-product-cut",
+   "name_cn": "字跟着产品特写换",
+   "name_en": "Type Over Product Cuts",
+   "look_cn": "黑底产品特写（镜头圈、按键、边框）占满画面并慢慢推近，一侧压一个白色大词；每换一个特写硬切并换一个词，最后切到产品全貌、词移到下方居中。苹果发布片硬件段的字加特写",
+   "uses": [
+    "产品发布"
+   ],
+   "method": "代码渲染",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "硬件亮点段：一个部件一个词，1.2 秒左右一切，切点对鼓点。预览里的产品是画的占位，做片时换成真的产品镜头（渲染或实拍），字用代码叠上去。",
+   "part": true,
+   "doc": "own/type-over-product-cut/说明.md",
+   "files": [
+    "own/type-over-product-cut/index.html",
+    "own/type-over-product-cut/说明.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "own/type-over-product-cut/preview.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/lixiaoshu125-lgtm/video-style-atlas/tree/main/tools/own_parts/type-over-product-cut",
+   "preview_badge": "自家示意",
+   "preview_note": "预览是我们 2026-12-15 用 HyperFrames 渲的示意，文案和产品是占位。没在片子里用过，用户没看过；参数是起点，不是量出来的。"
+  },
+  {
+   "id": "own-end-lockup-clean",
+   "name_cn": "干净结尾落版",
+   "name_en": "Clean End Lockup",
+   "look_cn": "纯黑底，产品名白色粗体大字居中：字距从很宽收紧到位、同时由糊变清（约 1.1 秒）；一拍后下面上浮一行灰色小字标语；再一拍底部淡入小号品牌标。没有别的元素",
+   "uses": [
+    "产品发布"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "片尾最后 3–4 秒。前一镜（产品全貌或汇总屏）硬切或黑一拍进来；配乐在产品名到位那一下落最后一个和弦。",
+   "part": true,
+   "doc": "own/end-lockup-clean/说明.md",
+   "files": [
+    "own/end-lockup-clean/index.html",
+    "own/end-lockup-clean/说明.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "own/end-lockup-clean/preview.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/lixiaoshu125-lgtm/video-style-atlas/tree/main/tools/own_parts/end-lockup-clean",
+   "preview_badge": "自家示意",
+   "preview_note": "预览是我们 2026-12-15 用 HyperFrames 渲的示意，文案和产品是占位。没在片子里用过，用户没看过；参数是起点，不是量出来的。"
+  }
+ ]
+}

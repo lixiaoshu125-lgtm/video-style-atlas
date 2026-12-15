@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<title>type-over-product-cut</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+  #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; font-family: "SF Pro Display", -apple-system, "Segoe UI Variable Display", "Segoe UI", Inter, "Helvetica Neue", Arial, "Microsoft YaHei", sans-serif; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="5.0" data-width="1920" data-height="1080"></div>
+<script src="assets/gsap.min.js"></script>
+<script src="assets/lib.js"></script>
+<script>
+const root = document.getElementById('root');
+function product(w, hh) {
+  const body = h('div', { position:'absolute', left:-w/2, top:-hh/2, width:w, height:hh, borderRadius:w*0.13,
+    background:'linear-gradient(135deg,#3b3d42 0%,#1b1c1f 38%,#2a2c30 62%,#0e0f11 100%)',
+    boxShadow:'inset 0 0 0 3px rgba(255,255,255,.10), inset 0 2px 0 rgba(255,255,255,.28), 0 60px 120px rgba(0,0,0,.7)' });
+  const lens = (x, y, r) => h('div', { position:'absolute', left:x-r, top:y-r, width:2*r, height:2*r, borderRadius:'50%',
+    background:'radial-gradient(circle at 38% 34%, #6d7f9c 0%, #1a2030 34%, #05060a 62%, #000 100%)', boxShadow:'0 0 0 '+(r*0.16)+'px #2d2f33, 0 0 0 '+(r*0.22)+'px rgba(255,255,255,.14)' });
+  body.append(lens(w*0.27, w*0.27, w*0.13), lens(w*0.27, w*0.62, w*0.13), lens(w*0.62, w*0.445, w*0.09));
+  body.append(h('div', { position:'absolute', right:-13, top:hh*0.30, width:14, height:hh*0.13, borderRadius:6, background:'linear-gradient(90deg,#8a8e96,#3a3c41 60%,#1c1d20)', boxShadow:'0 0 0 1px rgba(255,255,255,.25), 0 0 18px rgba(160,190,255,.35)' }));
+  body.append(h('div', { position:'absolute', right:0, top:hh*0.06, width:5, height:hh*0.88, background:'linear-gradient(180deg, rgba(255,255,255,0), rgba(255,255,255,.35) 40%, rgba(255,255,255,.12) 70%, rgba(255,255,255,0))' }));
+  body.append(h('div', { position:'absolute', left:0, top:0, width:'100%', height:'100%', borderRadius:w*0.13, background:'linear-gradient(115deg, rgba(255,255,255,0) 30%, rgba(255,255,255,.16) 46%, rgba(255,255,255,0) 58%)' }));
+  return body;
+}
+
+/* 字跟着产品特写换：每个特写一个词，硬切；特写在慢慢推近，字不动、压在画面一侧。产品是画的占位（不带牌子的金属块），做片时换成真的产品镜头。 */
+const SHOTS = [ { word:'Camera.', x:1250, y:620, s:2.6, r:-8, tx:160, at:0 }, { word:'Key.', x:-200, y:1000, s:3.4, r:6, tx:1180, at:38 }, { word:'Edge.', x:980, y:1500, s:3.0, r:-74, tx:160, at:76 }, { word:'All of it.', x:960, y:440, s:0.70, r:0, tx:0, at:112, center:true } ];
+const stage = h('div', { ...FILL }), glow = h('div', { ...FILL, background:'radial-gradient(ellipse 60% 55% at 50% 45%, rgba(90,110,150,.30), rgba(0,0,0,0) 70%)' });
+const holder = h('div', { position:'absolute', left:0, top:0 }); holder.append(product(520, 1000)); stage.append(glow, holder); root.append(stage);
+const word = h('div', { position:'absolute', top:0, height:1080, display:'flex', alignItems:'center', fontSize:190, fontWeight:700, letterSpacing:'-0.045em', color:'#f5f5f7', textShadow:'0 4px 40px rgba(0,0,0,.6)' }); root.append(word);
+function render(f) {
+  let i = 0; SHOTS.forEach((s, k) => { if (f >= s.at) i = k; }); const s = SHOTS[i], end = SHOTS[i+1] ? SHOTS[i+1].at : 150, k = (f - s.at) / (end - s.at);
+  holder.style.transform = `translate(${s.x}px,${s.y}px) rotate(${s.r + k*1.5}deg) scale(${(s.s * (1 + k*0.07)).toFixed(4)})`;
+  word.textContent = s.word;
+  if (s.center) { word.style.left = '0px'; word.style.width = '1920px'; word.style.justifyContent = 'center'; word.style.alignItems = 'flex-end'; word.style.paddingBottom = '80px'; word.style.fontSize = '104px'; }
+  else { word.style.left = s.tx + 'px'; word.style.width = 'auto'; word.style.justifyContent = 'flex-start'; word.style.alignItems = 'center'; word.style.paddingBottom = '0'; word.style.fontSize = '190px'; }
+  word.style.opacity = ramp(f, s.at, 3);
+  root.style.opacity = 1 - ramp(f, 140, 10, EASE.inOut);
+}
+register(render, 150);
+</script>
+</body>
+</html>

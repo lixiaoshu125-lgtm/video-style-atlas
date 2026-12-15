@@ -5,3 +5,6 @@ __pycache__/
 site/media/opuscar-living-screencast.*
 # 打包给 Vercel 的公开版（tools/pack_site.py 生成）
 dist/
+# HyperFrames 渲染时写的本机状态（带本机路径），不进仓库
+.hyperframes/
+renders/

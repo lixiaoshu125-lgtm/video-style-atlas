@@ -1,0 +1,8 @@
+{
+  "name": "type-over-product-cut",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render": "npx --yes hyperframes@0.10.43 render"
+  }
+}

@@ -134,6 +134,18 @@
    "credit": "video-shotcraft by Vincentwei1021, https://github.com/Vincentwei1021/video-shotcraft",
    "what": "124 张产品宣传片镜头配方卡（界面动效为主）+ Remotion 参考实现 + 在线画廊；只收了库里没有的 11 张动效零件",
    "note": "预览片不在 git 里（在仓库 release）：克隆后跑 gallery/fetch-media.sh，或从 https://vincentwei1021.github.io/video-shotcraft/media/<样式名>.mp4 下载，放到 sources/video-shotcraft/gallery/media/。fetch_sources.py 拉不到。"
+  },
+  {
+   "key": "own",
+   "name": "自家做的动效零件",
+   "repo": "lixiaoshu125-lgtm/video-style-atlas",
+   "dir": "own",
+   "internal": true,
+   "stars": null,
+   "license": "我们自己写的，随便用（HyperFrames 是 Apache-2.0）",
+   "credit": "",
+   "what": "库里缺、自己用 HyperFrames 写的动效零件。2026-12-15 第一批 7 张：苹果发布片式的干净大字卡（黑底一句一屏、白底关键词上色、参数大数字、参数格子汇总、三行逐行点亮、字跟产品特写换、干净落版）",
+   "note": "源文件在本仓库 tools/own_parts/<卡名>/（index.html + 说明.md），build_catalog.py 会把它们同步到 sources/own/；预览用 HyperFrames 渲到 sources/own/<卡名>/preview.mp4。都是示意，没在片子里用过。"
   }
  ],
  "没收的": [

@@ -17,6 +17,10 @@
 - 做发布片 / 宣传片：先挑画面风格给用户看预览；再从「可配的脚本结构」里按产品类型挑一种（`launchtpl-*`，文档里有分段表和 30/60/90 秒版），把用户的主题写成分段脚本；每个镜头怎么动用 `search_styles(kind="运镜")` 查，不给关键词时按「广告里出现次数」排，`adcam-*` 是公司运镜库整理的广告常用运镜，文档里有提示词套用句。
 - 运镜卡和脚本结构卡的预览是借用的示例或我们做的示意动画，不是成片样子；画面长什么样只看画面风格卡。
 
+## 找动效零件别只按用途筛（2026-12-15 加）
+- 动效零件多数不挂用途（规矩是 0–2 个）。`kind=动效零件, sub=文字动效, use=产品发布` 只有 11 张，不加 `use` 是 70 张。先用 `kind` + `sub` 看全，再用 `query` 写画面（如「黑底 大字 参数」）收窄。
+- 苹果发布片那种干净字卡是 `own-*` 七张（自家写的，HyperFrames 工程在 `tools/own_parts/`，照 说明.md 改文案直接渲）：`own-black-statement`、`own-white-keyword-gradient`、`own-spec-number-card`、`own-spec-bento-grid`、`own-lines-light-up`、`own-type-over-product-cut`、`own-end-lockup-clean`。预览是示意，没在片子里用过、用户没看过，第一次用先出小样。库里另有现成的平静 / 沉稳标题卡（`hfpart-titlecard-calm`、`hfpart-titlecard-lockup`）、字距收紧入场（`hfpart-tracking-in`）、参数清单（`hf-mk-specs-list`）。
+
 ## 混着用
 `mix_styles(ids, plan)`。代码渲染和视频模型混搭时：代码做字幕、版式、动效层，视频模型出实拍感画面，最后合成。先出 30 秒样片。
 

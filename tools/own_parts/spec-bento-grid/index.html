@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<title>spec-bento-grid</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+  #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; font-family: "SF Pro Display", -apple-system, "Segoe UI Variable Display", "Segoe UI", Inter, "Helvetica Neue", Arial, "Microsoft YaHei", sans-serif; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="5.0" data-width="1920" data-height="1080"></div>
+<script src="assets/gsap.min.js"></script>
+<script src="assets/lib.js"></script>
+<script>
+const root = document.getElementById('root');
+/* 参数格子汇总（发布片结尾那一屏）：深灰圆角格子错开弹出，每格一个大数字或短词加一行小字；全部到位后整屏很慢地推近。 */
+const T = [ [0,0,2,1,'48MP','Main camera','#f5f5f7'], [2,0,1,1,'IP67','Water resistant','#7cc4ff'], [3,0,1,2,'27h','Battery','#f5f5f7'],
+            [0,1,1,1,'139g','Weight','#b78bff'], [1,1,2,1,'One key','Does it all','#f5f5f7'], [0,2,2,1,'4.3″','Fits a pocket','#f5f5f7'], [2,2,2,1,'5 colors','Pick yours','#ffb86b'] ];
+const G = 24, CW = (1920 - 200 - G*3) / 4, CH = (1080 - 160 - G*2) / 3;
+const grid = h('div', { ...FILL }); root.append(grid);
+const tiles = T.map(([x, y, w, hh, big, small, col], i) => { const el = h('div', { position:'absolute', left:100 + x*(CW+G), top:80 + y*(CH+G), width:w*CW + (w-1)*G, height:hh*CH + (hh-1)*G,
+    borderRadius:36, background:'linear-gradient(160deg,#1c1c1e,#111113)', boxShadow:'inset 0 1px 0 rgba(255,255,255,.08)', display:'flex', flexDirection:'column', justifyContent:'center', padding:'0 48px' },
+    h('div', { fontSize: big.length > 5 ? 96 : 128, fontWeight:700, letterSpacing:'-0.04em', color:col, lineHeight:1 }, big), h('div', { fontSize:36, fontWeight:500, color:'#86868b', marginTop:14 }, small));
+  grid.append(el); return el; });
+function render(f) {
+  tiles.forEach((el, i) => { const p = ramp(f, 6 + i*5, 16, EASE.out5); el.style.opacity = p; el.style.transform = `translateY(${((1-p)*40).toFixed(2)}px) scale(${mix(0.94, 1, p).toFixed(4)})`; });
+  grid.style.transform = `scale(${(1 + ramp(f, 50, 100, EASE.linear)*0.03).toFixed(4)})`;
+  grid.style.opacity = 1 - ramp(f, 138, 12, EASE.inOut);
+}
+register(render, 150);
+</script>
+</body>
+</html>
