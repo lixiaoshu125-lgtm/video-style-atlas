@@ -146,6 +146,18 @@
    "credit": "",
    "what": "库里缺、自己用 HyperFrames 写的动效零件。2026-12-15 第一批 7 张：苹果发布片式的干净大字卡（黑底一句一屏、白底关键词上色、参数大数字、参数格子汇总、三行逐行点亮、字跟产品特写换、干净落版）",
    "note": "源文件在本仓库 tools/own_parts/<卡名>/（index.html + 说明.md），build_catalog.py 会把它们同步到 sources/own/；预览用 HyperFrames 渲到 sources/own/<卡名>/preview.mp4。都是示意，没在片子里用过。"
+  },
+  {
+   "key": "refstyle",
+   "name": "参考片拆出的风格",
+   "repo": "lixiaoshu125-lgtm/video-style-atlas",
+   "dir": "refstyle",
+   "internal": true,
+   "stars": null,
+   "license": "我们自己归纳的写法，随便用；预览是参考片抽帧，只用来认风格，不能放进自己的片子",
+   "credit": "",
+   "what": "看到好的参考片、库里没有对应风格时，自己拆一张风格卡：画面长什么样（抽帧看过、量过色）、为什么好看、照着写的提示词骨架、翻车点。2026-12-17 第一张：《请慢一点》日本盛夏二维手绘。",
+   "note": "源文件在本仓库 tools/ref_styles/<卡名>/（风格.md + preview.jpg），build_catalog.py 会同步到 sources/refstyle/。不转载参考片作者的提示词原文。"
   }
  ],
  "没收的": [

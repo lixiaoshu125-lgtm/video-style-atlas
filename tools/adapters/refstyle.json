@@ -1,0 +1,35 @@
+{
+ "source": "refstyle",
+ "styles": [
+  {
+   "id": "refstyle-jp-summer-2d-avantgarde",
+   "name_cn": "日本盛夏二维手绘·先锋实验",
+   "name_en": "Japanese High-Summer 2D Hand-drawn, Experimental",
+   "look_cn": "天蓝+白积雨云+翠绿打底，黄裙红靴红灯点色；松弛描边平涂，超低机位极广角，人体能拉长再弹回；加速段色块撕裂、速度线乱抖",
+   "uses": [
+    "艺术动画",
+    "品牌片"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "有故事、有情绪起伏的品牌短片 / 公益片：清透开场、高潮颜色变疯、结尾回到柔和。出处《请慢一点》（可灵 4.5），博主出片验证过，自家没试过。",
+   "doc": "refstyle/jp-summer-2d-avantgarde/风格.md",
+   "files": [
+    "refstyle/jp-summer-2d-avantgarde/风格.md",
+    "refstyle/jp-summer-2d-avantgarde/preview.jpg"
+   ],
+   "preview": {
+    "type": "image",
+    "path": "refstyle/jp-summer-2d-avantgarde/preview.jpg",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/lixiaoshu125-lgtm/video-style-atlas/tree/main/tools/ref_styles/jp-summer-2d-avantgarde",
+   "preview_badge": "参考片抽帧",
+   "preview_note": "《请慢一点》原片第 0、7、10、16 秒抽帧拼的（露珠微距、超低机位盛夏街、急刹身体拉长、加速段色块撕裂）。原片是博主用可灵 4.5 文生视频一次出的；我们没用这个风格出过片。",
+   "prompt_en": "Japanese 2D hand-drawn animation, experimental and playful, 16:9.\nLoose, slightly rough ink outlines that wobble a little; bold flat colors, almost no shading.\nHigh-summer palette: wide sky blue, huge white cumulus clouds, bright green street trees,\nsmall accents of lemon yellow and red; overhead power lines, old apartment blocks, a grey sunlit road.\nVery wide-angle lens, often from ground level or looking straight up; buildings and poles lean into frame.\nBodies are elastic: when a character stops suddenly, the body stretches forward and snaps back like rubber.\n{一个镜头一种运镜，写清从什么景别到什么景别}\nColors follow the story: {平静段 clear and bright} → {高潮段 colors tear into saturated blocks with speed lines} → {收尾 soft and clear again}.\nKeep the hand-drawn 2D style throughout, no drift to realism, no 3D shading. No subtitles, no logo, no watermark.",
+   "ref_film": "《请慢一点》（45 秒，可灵 4.5 文生视频，博主出片；爆款库有这条）"
+  }
+ ]
+}
