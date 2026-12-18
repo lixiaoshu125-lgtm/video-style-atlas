@@ -164,7 +164,7 @@ def main():
             s["source_name"] = info.get("name", key)
             s["license"] = info.get("license", "")
             s["credit"] = info.get("credit", "")
-            s["how_to_make"] = HOW.get(key, "")
+            s["how_to_make"] = s.get("how_to_make") or HOW.get(key, "")  # 单张卡自己写了做法就用它的（如 own-title-rise-behind-product 是 Python 不是 HyperFrames）
             if "--no-media" not in sys.argv or (s.get("preview") or {}).get("type") == "card":
                 s["media"] = make_media(s)
             else:

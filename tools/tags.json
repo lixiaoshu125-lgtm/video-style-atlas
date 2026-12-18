@@ -973,5 +973,6 @@
  "own-lines-light-up": {"sub": "文字动效", "uses": ["产品发布"], "kind": "动效零件"},
  "own-type-over-product-cut": {"sub": "文字动效", "uses": ["产品发布"], "kind": "动效零件"},
  "own-end-lockup-clean": {"sub": "Logo演绎", "uses": ["产品发布"], "kind": "动效零件"},
+ "own-title-rise-behind-product": {"sub": "文字动效", "uses": ["产品发布"], "kind": "动效零件"},
  "refstyle-jp-summer-2d-avantgarde": {"sub": "手绘插画", "uses": ["艺术动画", "品牌片"]}
 }

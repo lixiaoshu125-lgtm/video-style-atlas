@@ -19,7 +19,7 @@
 
 ## 找动效零件别只按用途筛（2026-12-15 加）
 - 动效零件多数不挂用途（规矩是 0–2 个）。`kind=动效零件, sub=文字动效, use=产品发布` 只有 11 张，不加 `use` 是 70 张。先用 `kind` + `sub` 看全，再用 `query` 写画面（如「黑底 大字 参数」）收窄。
-- 苹果发布片那种干净字卡是 `own-*` 七张（自家写的，HyperFrames 工程在 `tools/own_parts/`，照 说明.md 改文案直接渲）：`own-black-statement`、`own-white-keyword-gradient`、`own-spec-number-card`、`own-spec-bento-grid`、`own-lines-light-up`、`own-type-over-product-cut`、`own-end-lockup-clean`。预览是示意，没在片子里用过、用户没看过，第一次用先出小样。库里另有现成的平静 / 沉稳标题卡（`hfpart-titlecard-calm`、`hfpart-titlecard-lockup`）、字距收紧入场（`hfpart-tracking-in`）、参数清单（`hf-mk-specs-list`）。
+- 苹果发布片那种干净字卡是 `own-*` 七张（自家写的，HyperFrames 工程在 `tools/own_parts/`，照 说明.md 改文案直接渲）：`own-black-statement`、`own-white-keyword-gradient`、`own-spec-number-card`、`own-spec-bento-grid`、`own-lines-light-up`、`own-type-over-product-cut`、`own-end-lockup-clean`。预览是示意，没在片子里用过、用户没看过，第一次用先出小样。2026-12-18 加第 8 张 `own-title-rise-behind-product`（大字从产品背后升起、被产品挡住；这张是 Python 代码不是 HyperFrames，跑同文件夹 `title_behind.py`；Heatstone 保温杯片里用过两次、用户两次看片都没点这处，样本 1 条片）。库里另有现成的平静 / 沉稳标题卡（`hfpart-titlecard-calm`、`hfpart-titlecard-lockup`）、字距收紧入场（`hfpart-tracking-in`）、参数清单（`hf-mk-specs-list`）。
 
 ## 参考片拆出的风格（`refstyle-*`，2026-12-17 起）
 - 从别人出得好的片子里拆出来的画面风格，写的是参考片作者出片验证过的样子，**我们自己没用这个风格出过片**。第一张：`refstyle-jp-summer-2d-avantgarde` 日本盛夏二维手绘（《请慢一点》，可灵 4.5）。做二维动画、叙事短片时和 `seedprompt-sd25zh-078`、`mg-05-cel-boil` 一起拿出来给用户比。

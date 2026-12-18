@@ -22257,7 +22257,7 @@
   "pace": "中",
   "can_avatar": false,
   "avatar_how_cn": "需要主播中景，先用人像分割抠像，只抠要用的几秒",
-  "ad_tip_cn": "价格对比或核心卖点（如 999 变 99）用景深大字，一片用 2–4 次，开场抛命题最抢眼。",
+  "ad_tip_cn": "价格对比或核心卖点（如 999 变 99）用景深大字，一片用 2–4 次，开场抛命题最抢眼。产品片里字在产品后面（不用逐帧抠像）看 own-title-rise-behind-product。",
   "doc": "digital-human-koubo/skills/digital-human-koubo/references/packaging.md",
   "files": [
    "digital-human-koubo/skills/digital-human-koubo/references/packaging.md",
@@ -34767,6 +34767,45 @@
   "media": {
    "video": "media/own-spec-number-card.mp4",
    "poster": "media/own-spec-number-card.jpg"
+  }
+ },
+ {
+  "id": "own-title-rise-behind-product",
+  "name_cn": "大字从产品背后升起",
+  "name_en": "Title Rise Behind Product (text occlusion)",
+  "look_cn": "黑底，产品名 / 品牌名的标题大字从产品背后升起，下半截被产品挡住，先暗后亮；产品同时下沉、由暗变亮。大字在产品背后一层，不压在产品上。硬件发布片开场和落版的大字",
+  "uses": [
+   "产品发布"
+  ],
+  "method": "代码渲染",
+  "pace": "中",
+  "can_avatar": false,
+  "avatar_how_cn": "",
+  "ad_tip_cn": "硬件发布片开头的产品名标题，或落版的品牌名标题大字登场。拿产品透明底图或三维渲染的透明通道当遮罩，标题被产品挡住的地方不出字（遮挡，字在后）；一条片里开场、落版各用一次。",
+  "part": true,
+  "doc": "own/title-rise-behind-product/说明.md",
+  "files": [
+   "own/title-rise-behind-product/title_behind.py",
+   "own/title-rise-behind-product/说明.md"
+  ],
+  "preview": {
+   "type": "video",
+   "path": "own/title-rise-behind-product/preview.mp4",
+   "start": 0
+  },
+  "upstream_url": "https://github.com/lixiaoshu125-lgtm/video-style-atlas/tree/main/tools/own_parts/title-rise-behind-product",
+  "preview_badge": "自家片子的做法",
+  "preview_note": "预览是 2026-12-18 用这张卡的 title_behind.py 跑出来的：产品是我们自己的虚构保温杯 Heatstone 的 Blender 渲染帧（透明底序列，杯子在转，遮罩逐帧跟着变）。Heatstone 片里用过两次（1 条片），用户两次看片都没点这一处。",
+  "how_to_make": "动效零件（自家写的，Python，不是 HyperFrames）：读 doc 指向的 说明.md（画面、两种遮罩、参数表、翻车点、用户怎么说），跑同文件夹的 title_behind.py（只用 numpy + Pillow，装了 ffmpeg 出 mp4）：给一张透明底产品 PNG 或一个渲染帧文件夹，加一个词，本机免费。合成式子：字画在空画布上 ×（1 − 产品遮罩），再和产品画面取最大值。出自 iPhone 17 Pro 发布片 1.2–2.5 秒，我们在 Heatstone 保温杯片里用过两次（样本 1 条片），只当参考。",
+  "source": "own",
+  "kind": "动效零件",
+  "sub": "文字动效",
+  "source_name": "自家做的动效零件",
+  "license": "我们自己写的，随便用（HyperFrames 是 Apache-2.0）",
+  "credit": "",
+  "media": {
+   "video": "media/own-title-rise-behind-product.mp4",
+   "poster": "media/own-title-rise-behind-product.jpg"
   }
  },
  {

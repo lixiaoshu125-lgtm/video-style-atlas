@@ -335,7 +335,7 @@
    "pace": "中",
    "can_avatar": true,
    "avatar_how_cn": "需要主播中景，先用人像分割抠像，只抠要用的几秒",
-   "ad_tip_cn": "价格对比或核心卖点（如 999 变 99）用景深大字，一片用 2–4 次，开场抛命题最抢眼。",
+   "ad_tip_cn": "价格对比或核心卖点（如 999 变 99）用景深大字，一片用 2–4 次，开场抛命题最抢眼。产品片里字在产品后面（不用逐帧抠像）看 own-title-rise-behind-product。",
    "doc": "digital-human-koubo/skills/digital-human-koubo/references/packaging.md",
    "files": [
     "digital-human-koubo/skills/digital-human-koubo/references/packaging.md",
