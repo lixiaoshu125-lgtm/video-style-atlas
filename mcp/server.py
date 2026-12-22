@@ -9,8 +9,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "sources"
-BOARD = "http://127.0.0.1:8770/site/index.html"
-ONLINE = "https://lixiaoshu125-lgtm.github.io/video-style-atlas/"  # 公开版，没开本机看板时用
+ONLINE = "https://lixiaoshu125-lgtm.github.io/video-style-atlas/"  # 在线版，不用开本机服务，#卡号 直接跳到那张卡
+sys.path.insert(0, str(ROOT / "tools"))
+import sou  # noqa: E402  搜索词怎么配、搜不到怎么说（七个库共用的做法，2026-12-22）
 DOC_LIMIT = 24000
 
 sys.stdin = io.TextIOWrapper(sys.stdin.buffer, encoding="utf-8")
@@ -32,18 +33,38 @@ def brief(s):
         "用途": s.get("uses"), "做法": s.get("method"), "节奏": s.get("pace"),
         "能放数字人": s.get("can_avatar"), "来源": s.get("source_name"), "类型": s.get("kind"), "细分": s.get("sub"),
         **({"广告里出现次数": s["ad_count"]} if s.get("ad_count") is not None else {}),
-        "看预览": f"{BOARD}#{s['id']}", "在线看": f"{ONLINE}#{s['id']}",
+        "看预览": f"{ONLINE}#{s['id']}",
     }
 
 
+def _full(s):
+    return " ".join(str(s.get(k) or "") for k in ("id", "name_cn", "name_en", "look_cn", "ad_tip_cn", "avatar_how_cn", "uses", "sub", "prompt_en"))
+
+
+def _short(s):  # 单个字只在这里找：中英文名字
+    return f"{s.get('name_cn') or ''} {s.get('name_en') or ''}"
+
+
 def score(s, words):
-    hay = " ".join(str(s.get(k) or "") for k in
-                   ("id", "name_cn", "name_en", "look_cn", "ad_tip_cn", "avatar_how_cn", "uses", "sub", "prompt_en")).lower()
-    return sum(hay.count(w) for w in words)
+    hay = _full(s).lower()
+    return sum(hay.count(w) for w in words if sou.hit(w, hay, _short(s).lower()))
 
 
 def search_styles(query="", use="", method="", can_avatar=None, source="", kind="", sub="", limit=20):
-    items = catalog()
+    C = catalog()
+    f = {k: v for k, v in {"kind": kind, "sub": sub, "use": use, "method": method, "source": source}.items() if v}
+    get = {"kind": lambda s: s.get("kind"), "sub": lambda s: s.get("sub"), "use": lambda s: s.get("uses") or [], "method": lambda s: s.get("method"),
+           "source": lambda s: s.get("source")}
+    for k, v in f.items():  # 筛选词填错：列出能填的
+        if k == "source" and any(v in (s.get("source_name") or "") for s in C):
+            continue
+        bad = sou.check_filter(k, v, C, get[k], "eq")
+        if bad:
+            return {"共找到": 0, "列出": [], **bad}
+    words = sou.words(query)
+    if not words and not f and can_avatar is None:
+        return sou.nothing(words, len(C))
+    items = C
     if kind:
         items = [s for s in items if s.get("kind") == kind]
     if sub:
@@ -56,13 +77,28 @@ def search_styles(query="", use="", method="", can_avatar=None, source="", kind=
         items = [s for s in items if s.get("source") == source or source in (s.get("source_name") or "")]
     if can_avatar is not None:
         items = [s for s in items if bool(s.get("can_avatar")) == bool(can_avatar)]
-    words = [w for w in re.split(r"[\s,，、;；/]+", (query or "").lower()) if w]
-    if words:
-        ranked = sorted(((score(s, words), s) for s in items), key=lambda x: -x[0])
-        hits = [s for sc, s in ranked if sc > 0]
-        items = hits or [s for _, s in ranked]  # 没有字面命中就返回过滤后的全部，让 AI 自己挑
+        f["can_avatar"] = can_avatar
+    fdesc = "、".join(f"{k}={v}" for k, v in f.items())
+    info, got, wh = {}, {}, {}
+    if not items:
+        info["没找到"] = f"筛选条件（{fdesc}）叠在一起一条都没有。"
+    elif words:
+        scope = len(items)
+        rows, per = sou.rank(items, words, _full, _short)
+        rows, all_hit = sou.pick(rows, words)
+        tiers = lambda s: [_short(s), " ".join([s.get("look_cn") or "", " ".join(s.get("uses") or []), s.get("sub") or "", s.get("ad_tip_cn") or ""])]
+        rows = sou.order(rows, tiers)  # 名字里中的在前，再是长什么样 / 用途
+        wh = {s["id"]: sou.snip(_full(s), g, [_short(s), " ".join([s.get("look_cn") or "", " ".join(s.get("uses") or []), s.get("sub") or ""])]) for s, g in rows}  # 只要返回里看得到的字段没有这个词，就摘出在哪中的
+        items = [s for s, _ in rows]   # 2026-12-22 改：没有命中就是 0 条，不再拿过滤后的全部凑数
+        got = {s["id"]: g for s, g in rows}
+        info.update(sou.notes(words, per, all_hit, len(rows), scope, f"筛选（{fdesc}）留下的" if fdesc else "风格图鉴"))
+        if not rows:
+            info["没找到"] = "没有命中：图鉴里没有和这些词相关的风格，不要拿不相干的卡顶。可以换个说法（画面长什么样、用途），或只用 use / kind 筛选自己翻。"
     elif kind == "运镜":  # 只看运镜又没给关键词：广告里最常用的排前面
         items = sorted(items, key=lambda s: -(s.get("ad_count") or -1))
+        info["说明"] = f"没填搜索词，下面是筛选条件（{fdesc}）留下的全部，广告里最常用的排前面。"
+    else:
+        info["说明"] = f"没填搜索词，下面是筛选条件（{fdesc}）留下的全部，按库里顺序，不是匹配排序。"
     structs = []
     if not kind:  # 脚本结构（分几段、每段干什么）不和画面风格混排，单独给几条可配的
         structs = [s for s in items if s.get("kind") == "脚本结构"][:3]
@@ -70,11 +106,14 @@ def search_styles(query="", use="", method="", can_avatar=None, source="", kind=
     if kind != "运镜":  # 运镜条目只是镜头怎么动，不是整体风格：没专门找运镜时排到后面
         items = [s for s in items if s.get("kind") != "运镜"] + [s for s in items if s.get("kind") == "运镜"]
     limit = max(1, min(int(limit or 20), 60))
-    out = {"共找到": len(items), "列出": [brief(s) for s in items[:limit]]}
+    show = items[:limit]
+    out = {"共找到": len(items), "总数说明": sou.total_line(len(items), len(show)) if items else "0 条", **info,
+           "列出": [{**brief(s), **({"中了": got[s["id"]]} if info.get("注意") else {}), **({"在哪中的": wh[s["id"]]} if wh.get(s["id"]) else {})} for s in show]}
     if structs:
         out["可配的脚本结构"] = [brief(s) for s in structs]
     out["下一步"] = ("挑中后用 get_style(id) 取完整做法；把候选的「看预览」链接给用户看再拍板。"
-                  "做发布片 / 宣传片时，画面风格卡配一张脚本结构卡（kind=脚本结构），镜头怎么动查运镜卡（kind=运镜）。")
+                  "做发布片 / 宣传片时，画面风格卡配一张脚本结构卡（kind=脚本结构），镜头怎么动查运镜卡（kind=运镜）。" if show
+                  else "图鉴里没有就照实告诉用户没有，别拿不相干的卡顶；list_facets 看有哪些用途、类型。")
     return out
 
 
@@ -84,8 +123,7 @@ def get_style(id, include_doc=True):
         cands = [x["id"] for x in catalog() if id.lower() in x["id"].lower() or id in (x.get("name_cn") or "")]
         return {"错误": f"没有卡号 {id}", "可能是": cands[:10]}
     out = {k: v for k, v in s.items() if k != "media"}
-    out["看预览"] = f"{BOARD}#{s['id']}"
-    out["在线看"] = f"{ONLINE}#{s['id']}"
+    out["看预览"] = f"{ONLINE}#{s['id']}"
     out["本地文件"] = {"文档": str(SRC / s["doc"]) if s.get("doc") else None,
                      "关键文件": [str(SRC / f) for f in s.get("files") or []]}
     if include_doc and s.get("source") == "seedprompt":
@@ -114,7 +152,7 @@ def list_facets():
             "按类型": Counter(s.get("kind") for s in c).most_common(),
             "按细分": Counter(f"{s.get('kind')}·{s.get('sub')}" for s in c if s.get("sub")).most_common(),
             "能放数字人": sum(1 for s in c if s.get("can_avatar")),
-            "看板": BOARD}
+            "在线看": ONLINE}
 
 
 def mix_styles(ids, plan=""):
@@ -131,7 +169,7 @@ def mix_styles(ids, plan=""):
 
 TOOLS = [
     {"name": "search_styles",
-     "description": "在视频风格图鉴里搜风格（900 多种，分四类：动效零件＝字幕样式、光标、转场、高亮等叠加小效果；画面风格＝整片长什么样，如代码做片风格、发布片、数字人口播包装、Seedance 提示词；运镜＝一个镜头怎么动，含广告里最常用的 19 种；脚本结构＝发布片分几段、每段干什么）。按主题关键词、用途、类型过滤，返回卡号、中文名、长什么样、预览链接。做片前先用它挑 3–5 个画面风格候选给用户看预览，发布片再配一张脚本结构。",
+     "description": "在视频风格图鉴里搜风格（900 多种，分四类：动效零件＝字幕样式、光标、转场、高亮等叠加小效果；画面风格＝整片长什么样，如代码做片风格、发布片、数字人口播包装、Seedance 提示词；运镜＝一个镜头怎么动，含广告里最常用的 19 种；脚本结构＝发布片分几段、每段干什么）。按主题关键词、用途、类型过滤，返回真实总数、卡号、中文名、长什么样、在线预览链接；没有命中就是 0 条（不凑数），单个字只在名字里找，筛选词填错会列出能填的。做片前先用它挑 3–5 个画面风格候选给用户看预览，发布片再配一张脚本结构。",
      "inputSchema": {"type": "object", "properties": {
          "query": {"type": "string", "description": "主题或画面关键词，中英文都行，如『玻璃 产品 科技感』『水墨』『新闻主播』"},
          "use": {"type": "string", "enum": ["宣传广告", "产品发布", "品牌片", "数字人口播", "知识解说", "数据新闻", "社媒短片", "MV音乐", "游戏预告", "片头片尾", "艺术动画", "纪录叙事"], "description": "做哪种片子。每张卡只挂 0–2 个最主要的用途；字幕、人名条这类通用零件多半不挂用途，用 kind=动效零件 + sub 找"},
