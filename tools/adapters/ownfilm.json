@@ -1,0 +1,589 @@
+{
+ "source": "ownfilm",
+ "styles": [
+  {
+   "id": "ownfilm-big-thin-type-on-closeup",
+   "name_cn": "细宋体大字压特写",
+   "name_en": "Serif headline over a macro close-up",
+   "look_cn": "满屏老照片纸面近景（裂纹、折痕、花草），上面一行细宋体米白大字，一屏一句，字带着它说的毛病",
+   "uses": [
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "讲几个功能、要有质感的字卡时用，尤其产品处理的东西有细节可拍；没有可放大的材质、或句子很长时别用。",
+   "doc": "ownfilm/big-thin-type-on-closeup/风格.md",
+   "files": [
+    "ownfilm/big-thin-type-on-closeup/风格.md",
+    "ownfilm/big-thin-type-on-closeup/preview.mp4"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ownfilm/big-thin-type-on-closeup/preview.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/lixiaoshu125-lgtm/video-style-atlas/tree/main/tools/own_films/big-thin-type-on-closeup",
+   "preview_badge": "自家片的画面",
+   "preview_note": "出自『老照片』第2.9到8.4秒。产品和名字都是虚构的。",
+   "how_to_make": "网页画字加三维相纸近景，逐帧截图。思源宋体字重400，1080p里字高约200到230像素，逐词由虚变实；划痕切进字里、灰字、糊字。代码在本机 `jiqiren-jiqun\\做片\\20261222_老照片\\代码_v4\\`",
+   "aka": [
+    "大字压在特写上",
+    "宋体字卡",
+    "字自己带划痕",
+    "杂志感字幕卡",
+    "高级一点的功能标题"
+   ],
+   "part": true
+  },
+  {
+   "id": "ownfilm-bright-color-block-desk",
+   "name_cn": "亮房间里的大色块",
+   "name_en": "Bright color-block tabletop",
+   "look_cn": "蓝、黄、绿纯色墙配浅木桌，大红杯加明黄底座占画面大；白天窗光，影子实；固定或慢推，硬切",
+   "uses": [
+    "宣传广告",
+    "社媒短片"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "几十块的可爱小东西、要一眼看清产品时用；要真实生活感或高级冷淡时别用",
+   "doc": "ownfilm/bright-color-block-desk/风格.md",
+   "files": [
+    "ownfilm/bright-color-block-desk/风格.md",
+    "ownfilm/bright-color-block-desk/preview.mp4"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ownfilm/bright-color-block-desk/preview.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/lixiaoshu125-lgtm/video-style-atlas/tree/main/tools/own_films/bright-color-block-desk",
+   "preview_badge": "自家片的画面",
+   "preview_note": "亮底撞不倒的杯子，第 3.5 到 8.5 秒。产品和名字都是虚构的。",
+   "how_to_make": "Blender 全代码建场景、做碰撞模拟、渲染（采样 64）。每处一面纯色墙加浅桌面，红色只给产品；太阳加强、补光减半，让窗格影落下来。本机 `jiqiren-jiqun\\做片\\20261223_亮底撞不倒的杯子\\代码\\`",
+   "aka": [
+    "糖果色桌面",
+    "撞色三维小场景",
+    "亮底玩具风",
+    "彩色墙产品片",
+    "白天窗光桌面"
+   ]
+  },
+  {
+   "id": "ownfilm-button-press-closeup",
+   "name_cn": "按钮特写一按变亮",
+   "name_en": "Button press close-up",
+   "look_cn": "近黑底橙紫柔光，圆点光标落到大按钮上，按下变实心橙，两圈描边向外扩开",
+   "uses": [
+    "产品发布",
+    "宣传广告"
+   ],
+   "method": "代码渲染",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "软件片里要让人看清点了哪里时用；整页缩小的界面里别指望看清这一下",
+   "doc": "ownfilm/button-press-closeup/风格.md",
+   "files": [
+    "ownfilm/button-press-closeup/风格.md",
+    "ownfilm/button-press-closeup/preview.mp4"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ownfilm/button-press-closeup/preview.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/lixiaoshu125-lgtm/video-style-atlas/tree/main/tools/own_films/button-press-closeup",
+   "preview_badge": "自家片的画面",
+   "preview_note": "界面动效，第 2.7 到 6.7 秒。产品和名字都是虚构的。",
+   "how_to_make": "网页代码画界面，整片用“帧号决定画面”的写法逐帧截图；约 1.3 秒一镜：推近、光标落下、按钮变实心、两圈描边外扩。本机 `jiqiren-jiqun\\做片\\20261222_界面动效\\代码\\`",
+   "aka": [
+    "点按钮特写",
+    "点击涟漪",
+    "按下去变色扩圈",
+    "光标点一下",
+    "按钮放大点击"
+   ],
+   "part": true
+  },
+  {
+   "id": "ownfilm-calendar-stack-one-gap",
+   "name_cn": "叠起的日历透一束光",
+   "name_en": "Stacked calendars with one beam through the free slot",
+   "look_cn": "深藏蓝底，五层半透明日历斜着叠起，一束橙光穿过唯一空格，左侧大白字，随后镜头扎进那一格",
+   "uses": [
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "讲『很多份叠在一起找出共同的那一个』时用；层内小字只当色块，需要读细节时别用。",
+   "doc": "ownfilm/calendar-stack-one-gap/风格.md",
+   "files": [
+    "ownfilm/calendar-stack-one-gap/风格.md",
+    "ownfilm/calendar-stack-one-gap/preview.mp4"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ownfilm/calendar-stack-one-gap/preview.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/lixiaoshu125-lgtm/video-style-atlas/tree/main/tools/own_films/calendar-stack-one-gap",
+   "preview_badge": "自家片的画面",
+   "preview_note": "预览出自『界面动效_新手考试』第10秒到第14.7秒。产品和名字都是虚构的。",
+   "how_to_make": "网页 CSS 3D 摆五层面板，倾斜约52度、转-38度、层距230像素；光柱用半透明渐变面拼，只有它和空格用橙色；之后压平转正推进那一格。逐帧截图合成。代码在本机 jiqiren-jiqun\\做片\\20261222_界面动效_新手考试\\代码\\",
+   "aka": [
+    "日历叠层",
+    "图层叠起来找空档",
+    "分层爆炸图界面",
+    "一束光穿过多层面板",
+    "钻进格子转场"
+   ],
+   "part": true
+  },
+  {
+   "id": "ownfilm-dark-ui-macro-inserts",
+   "name_cn": "黑界面配微距特写",
+   "name_en": "Dark UI with macro inserts",
+   "look_cn": "近黑底、黑白灰界面，颜色全来自里面的画面；穿插唱针、蝶翅满屏微距，远近混着切",
+   "uses": [
+    "产品发布",
+    "宣传广告"
+   ],
+   "method": "混合",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "影像、创作类软件要显高级时用；全片只放纹理特写会单调，别这么用",
+   "doc": "ownfilm/dark-ui-macro-inserts/风格.md",
+   "files": [
+    "ownfilm/dark-ui-macro-inserts/风格.md",
+    "ownfilm/dark-ui-macro-inserts/preview.mp4"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ownfilm/dark-ui-macro-inserts/preview.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/lixiaoshu125-lgtm/video-style-atlas/tree/main/tools/own_films/dark-ui-macro-inserts",
+   "preview_badge": "自家片的画面",
+   "preview_note": "聚合平台，第 14.5 到 20 秒（铺满版成片）。产品和名字都是虚构的。",
+   "how_to_make": "界面用网页写、逐帧截图；微距画面自己搭三维场景用 Blender 渲，少数用生图加代码慢推。界面只留黑白灰。本机 `jiqiren-jiqun\\做片\\20261222_聚合平台\\代码\\`",
+   "aka": [
+    "黑底高级软件片",
+    "微距质感穿插",
+    "暗色界面广告",
+    "彩色只给内容",
+    "近看材质"
+   ]
+  },
+  {
+   "id": "ownfilm-desk-product-name-endcard",
+   "name_cn": "实物旁边出大名字",
+   "name_en": "In-scene product end card with big name",
+   "look_cn": "暖橙小方块停在桌沿右侧，左边灰绿墙压暗处出大号产品名和一行小字，窗格斜影不变",
+   "uses": [
+    "宣传广告"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "小实物产品片尾，让人同时记住样子和名字；没有干净空处或要列多条卖点时别用。",
+   "doc": "ownfilm/desk-product-name-endcard/风格.md",
+   "files": [
+    "ownfilm/desk-product-name-endcard/风格.md",
+    "ownfilm/desk-product-name-endcard/preview.mp4"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ownfilm/desk-product-name-endcard/preview.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/lixiaoshu125-lgtm/video-style-atlas/tree/main/tools/own_films/desk-product-name-endcard",
+   "preview_badge": "自家片的画面",
+   "preview_note": "预览出自『理线小方块』第26秒到第30秒。产品和名字都是虚构的。",
+   "how_to_make": "Blender 渲原场景近景，产品偏右；后期叠字：左侧墙压暗约38%，产品名178像素特粗、一句话70像素中粗（1080p），先后淡入，停约2秒。代码在本机 jiqiren-jiqun\\做片\\20261222_理线小方块\\代码\\",
+   "aka": [
+    "片尾落版",
+    "产品定版",
+    "结尾出品牌名",
+    "场景里直接出字",
+    "左字右产品"
+   ],
+   "part": true
+  },
+  {
+   "id": "ownfilm-flat-color-ui-promo",
+   "name_cn": "换色平底软件广告",
+   "name_en": "Flat color-block software promo",
+   "look_cn": "米白、钴蓝、明黄、深蓝平涂底一段换一个，大黑体靠左，白色界面卡斜放，蓝色小纸箱贯穿全片",
+   "uses": [
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "代码渲染",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "给小生意、小工具做二三十秒软件广告，要清楚、轻快、不花哨时用；要高级暗调、金属光感或真实场景时别用。",
+   "doc": "ownfilm/flat-color-ui-promo/风格.md",
+   "files": [
+    "ownfilm/flat-color-ui-promo/风格.md",
+    "ownfilm/flat-color-ui-promo/preview.mp4"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ownfilm/flat-color-ui-promo/preview.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/lixiaoshu125-lgtm/video-style-atlas/tree/main/tools/own_films/flat-color-ui-promo",
+   "preview_badge": "自家片的画面",
+   "preview_note": "出自『界面动效_只用框架』第9到14.5秒。产品和名字都是虚构的。",
+   "how_to_make": "网页画面逐帧截图加动态模糊。色号米白#f4f0e6、钴蓝#2f4dff、黄#ffc931、深蓝#0f1234；切点踩每分钟128拍的节奏，切前加速切后减速。代码在本机 `jiqiren-jiqun\\做片\\20261222_界面动效_只用框架\\代码\\`",
+   "aka": [
+    "扁平色块广告",
+    "大字彩色底",
+    "SaaS小广告",
+    "界面卡片快切",
+    "不发光的软件片"
+   ]
+  },
+  {
+   "id": "ownfilm-merge-bars-savings",
+   "name_cn": "两短条并成一长条",
+   "name_en": "Bars merge to show savings",
+   "look_cn": "实景桌面上叠扁横条：两段薄荷绿短条滑到一起并成长条，暗橘条缩没，下方大白字报省了多少",
+   "uses": [
+    "宣传广告",
+    "知识解说"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "两三个数相加、省时省钱要一眼看懂时用；数没有出处时别用",
+   "doc": "ownfilm/merge-bars-savings/风格.md",
+   "files": [
+    "ownfilm/merge-bars-savings/风格.md",
+    "ownfilm/merge-bars-savings/preview.mp4"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ownfilm/merge-bars-savings/preview.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/lixiaoshu125-lgtm/video-style-atlas/tree/main/tools/own_films/merge-bars-savings",
+   "preview_badge": "自家片的画面",
+   "preview_note": "桌面线收纳块二（片子代码在“一条龙_桌面线收纳块二”），第 14.5 到 18.5 秒。产品和名字都是虚构的。",
+   "how_to_make": "产品画面用 Blender 渲，横条和字是渲完后代码叠上去的平色图形：绿条先快后慢并拢，橘条匀速缩没。代码在本机该片的工作文件里，做片文件夹没有单独的代码目录。",
+   "aka": [
+    "省下多少的条形对比",
+    "两条合一条",
+    "进度条相加",
+    "叠在画面上的小图表",
+    "数字对比条"
+   ],
+   "part": true
+  },
+  {
+   "id": "ownfilm-night-desk-lamp",
+   "name_cn": "夜里暖灯照桌面",
+   "name_en": "Warm lamp on a night desk",
+   "look_cn": "没开大灯的屋子，窗外深蓝夜色和月亮，桌上小产品发暖黄光，照着水杯、书、橘子，有投影和虚实",
+   "uses": [
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "卖会发光、放在家里的小东西，想要温暖、安静、像实物摆拍时用；要明亮清爽或科技冷感时别用。",
+   "doc": "ownfilm/night-desk-lamp/风格.md",
+   "files": [
+    "ownfilm/night-desk-lamp/风格.md",
+    "ownfilm/night-desk-lamp/preview.mp4"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ownfilm/night-desk-lamp/preview.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/lixiaoshu125-lgtm/video-style-atlas/tree/main/tools/own_films/night-desk-lamp",
+   "preview_badge": "自家片的画面",
+   "preview_note": "出自『代码渲染广告』第3.5到9秒（定稿版）。产品和名字都是虚构的。",
+   "how_to_make": "Blender 用真实光线渲染：产品是暖色光源，冷蓝月光和窗光对着比，相机开景深；桌上道具全用代码建，动作和机位从代码里逐帧导出。代码在本机 `jiqiren-jiqun\\做片\\20261222_代码渲染广告\\代码_v2\\`",
+   "aka": [
+    "晚上台灯氛围",
+    "暖光静物",
+    "像实拍的三维桌面",
+    "夜灯广告那种",
+    "蓝窗黄灯"
+   ]
+  },
+  {
+   "id": "ownfilm-notice-blocks-coin",
+   "name_cn": "通知飞来拦住硬币",
+   "name_en": "Notification card stops a rolling coin",
+   "look_cn": "墨绿黑底上一排立体日历块，金币一格格滚向冒红光的扣钱日，白色通知卡从右飞入挡住它，再点一下",
+   "uses": [
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "演「到点前提醒你、拦下一件事」的功能时用；产品没有时间先后、或提醒只是告知不改变结果时别用。",
+   "doc": "ownfilm/notice-blocks-coin/风格.md",
+   "files": [
+    "ownfilm/notice-blocks-coin/风格.md",
+    "ownfilm/notice-blocks-coin/preview.mp4"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ownfilm/notice-blocks-coin/preview.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/lixiaoshu125-lgtm/video-style-atlas/tree/main/tools/own_films/notice-blocks-coin",
+   "preview_badge": "自家片的画面",
+   "preview_note": "出自『终考二_会员管家』第15.8到20.7秒（换配乐后的定稿版）。产品和名字都是虚构的。",
+   "how_to_make": "三维网页库画日历砖和金币，通知卡是网页卡片。硬币加速滚向缺口，卡片约半秒从右飞入挡住，硬币回弹、卡抖一下，再点按。代码在本机 `jiqiren-jiqun\\做片\\20261222_终考二_会员管家\\代码_v3\\`",
+   "aka": [
+    "消息弹出来挡住",
+    "日历方块滚硬币",
+    "到期提醒动画",
+    "扣费前一天提醒",
+    "通知拦截"
+   ],
+   "part": true
+  },
+  {
+   "id": "ownfilm-one-line-per-feature",
+   "name_cn": "一镜一优点底部短句",
+   "name_en": "One visible benefit, one short caption",
+   "look_cn": "实景画面当场演一个优点，底部居中一行七八个字的小白字，不另起字卡、不列参数",
+   "uses": [
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "混合",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "硬件或家用产品有几个看得见的好处时用；优点看不见（芯片、续航、算法）或需要报参数时别用。",
+   "doc": "ownfilm/one-line-per-feature/风格.md",
+   "files": [
+    "ownfilm/one-line-per-feature/风格.md",
+    "ownfilm/one-line-per-feature/preview.mp4"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ownfilm/one-line-per-feature/preview.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/lixiaoshu125-lgtm/video-style-atlas/tree/main/tools/own_films/one-line-per-feature",
+   "preview_badge": "自家片的画面",
+   "preview_note": "出自『投影仪整条』第6.3到11.3秒。产品和名字都是虚构的。",
+   "how_to_make": "先定几个能演出来的优点，一镜一个。字用思源黑体半粗，1080p里66像素、纵向中心在940像素，淡入并上移一点，带软黑影。代码在本机 `jiqiren-jiqun\\做片\\20261223_投影仪整条\\代码\\zheng\\`",
+   "aka": [
+    "画面下面一句大白话",
+    "一镜一卖点",
+    "底部小白字卖点",
+    "演给你看的字幕",
+    "产品优点短句"
+   ],
+   "part": true
+  },
+  {
+   "id": "ownfilm-paper-mini-town",
+   "name_cn": "纸搭小城一根橙线",
+   "name_en": "Paper miniature town with an orange route line",
+   "look_cn": "浅蓝绿纸海上的米黄小岛，纸房子一栋栋立起，小木人走动，一根橙红线串起各处，斜俯视、软影",
+   "uses": [
+    "宣传广告",
+    "产品发布"
+   ],
+   "method": "代码渲染",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "路线、行程、地点串联类软件产品片，想要温和的手工玩具感时用；要看清真实界面或要科技冷感时别用。",
+   "doc": "ownfilm/paper-mini-town/风格.md",
+   "files": [
+    "ownfilm/paper-mini-town/风格.md",
+    "ownfilm/paper-mini-town/preview.mp4"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ownfilm/paper-mini-town/preview.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/lixiaoshu125-lgtm/video-style-atlas/tree/main/tools/own_films/paper-mini-town",
+   "preview_badge": "自家片的画面",
+   "preview_note": "预览出自『60秒长片』第6秒到第11秒。产品和名字都是虚构的。",
+   "how_to_make": "three.js 写代码搭纸城，房子带回弹立起，橙线按进度画出，镜头由近正俯降到斜俯；每帧抖动渲 24 次平均出软影和景深，网页逐帧截图合成。下雨、停电靠换天色和关灯。代码在本机 jiqiren-jiqun\\做片\\20261223_60秒长片\\代码\\",
+   "aka": [
+    "黏土小世界",
+    "纸片立体城",
+    "微缩模型地图",
+    "沙盘动画",
+    "立体书小镇"
+   ]
+  },
+  {
+   "id": "ownfilm-person-shadow-wall-lamp",
+   "name_cn": "墙上人影伸手开灯",
+   "name_en": "Shadow figure switches on the lamp",
+   "look_cn": "夜里房间，门口光投到墙上，一个扎马尾的人影走进来、停下、低头伸手，碰到产品影子，灯亮",
+   "uses": [
+    "宣传广告",
+    "片头片尾"
+   ],
+   "method": "代码渲染",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "片头想交代「有人回家了」「怎么开」又不想让真人出镜时用；需要看脸、看表情或手部细节时别用。",
+   "doc": "ownfilm/person-shadow-wall-lamp/风格.md",
+   "files": [
+    "ownfilm/person-shadow-wall-lamp/风格.md",
+    "ownfilm/person-shadow-wall-lamp/preview.mp4"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ownfilm/person-shadow-wall-lamp/preview.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/lixiaoshu125-lgtm/video-style-atlas/tree/main/tools/own_films/person-shadow-wall-lamp",
+   "preview_badge": "自家片的画面",
+   "preview_note": "出自『代码渲染广告』第0到4.5秒（定稿版）。产品和名字都是虚构的。",
+   "how_to_make": "真人动作捕捉加现成三维人，只投影子不露人；按真实比例摆灯、人、墙，近实远虚；步子缩到0.6倍，手型固定、侧面对灯。代码在本机 `jiqiren-jiqun\\做片\\20261222_代码渲染广告\\代码_v3\\`",
+   "aka": [
+    "墙上影子走进来",
+    "剪影开灯",
+    "不露脸的人出场",
+    "人影片头",
+    "影子碰影子"
+   ],
+   "part": true
+  },
+  {
+   "id": "ownfilm-riverside-deadpan-comedy",
+   "name_cn": "河边正经干怪事",
+   "name_en": "Riverside deadpan comedy",
+   "look_cn": "白天河边乡间，绿草水面暖斜阳；真人中远景、机位不动；西装男人认真地坐着粉色火烈鸟过河",
+   "uses": [
+    "宣传广告",
+    "纪录叙事"
+   ],
+   "method": "视频模型",
+   "pace": "中",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "用一件离谱又一本正经的事讲产品功能时用；要看脸部表情、要说台词时别用",
+   "doc": "ownfilm/riverside-deadpan-comedy/风格.md",
+   "files": [
+    "ownfilm/riverside-deadpan-comedy/风格.md",
+    "ownfilm/riverside-deadpan-comedy/preview.mp4"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ownfilm/riverside-deadpan-comedy/preview.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/lixiaoshu125-lgtm/video-style-atlas/tree/main/tools/own_films/riverside-deadpan-comedy",
+   "preview_badge": "自家片的画面",
+   "preview_note": "过河，第 16.5 到 21.5 秒。产品和名字都是虚构的。",
+   "how_to_make": "先用生图模型出每镜首帧，再用视频模型出 4 秒片段（h3-lite 480p），提示词写明机位锁死、只有人和物动；脸只给侧面、背面、远景。本机 `jiqiren-jiqun\\做片\\20261223_过河\\代码\\`",
+   "aka": [
+    "生活小喜剧",
+    "像真人实拍的广告",
+    "一本正经搞笑",
+    "乡间河边故事",
+    "固定机位远景喜剧"
+   ]
+  },
+  {
+   "id": "ownfilm-sunlit-home-photoreal",
+   "name_cn": "窗光照进家里",
+   "name_en": "Sunlit home photoreal",
+   "look_cn": "粉墙老房子，窗光斜照出窗格叶影；木桌木柜、陶瓷花盆、玻璃蓝水、绿植白花；机位固定",
+   "uses": [
+    "宣传广告",
+    "品牌片"
+   ],
+   "method": "混合",
+   "pace": "慢",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "家居小物要给真客户、需要像真房子里拍的时候用；动作必须按路线精确走时别用",
+   "doc": "ownfilm/sunlit-home-photoreal/风格.md",
+   "files": [
+    "ownfilm/sunlit-home-photoreal/风格.md",
+    "ownfilm/sunlit-home-photoreal/preview.mp4"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ownfilm/sunlit-home-photoreal/preview.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/lixiaoshu125-lgtm/video-style-atlas/tree/main/tools/own_films/sunlit-home-photoreal",
+   "preview_badge": "自家片的画面",
+   "preview_note": "小花盆真实感对比，第 0 到 2.5 秒接第 6.7 到 9 秒（两段拼接）。产品和名字都是虚构的。",
+   "how_to_make": "先用代码渲染出构图和产品，改图模型改成照片当首帧，再出 4 秒视频（h3-lite 480p）；水色用代码统一。本机 `jiqiren-jiqun\\做片\\20261224_小花盆真实感对比\\代码\\`",
+   "aka": [
+    "像真房子里拍的",
+    "家居实景感",
+    "照片级窗光",
+    "温暖生活广告",
+    "渲染打底改照片"
+   ]
+  },
+  {
+   "id": "ownfilm-words-pop-one-highlight",
+   "name_cn": "词组蹦出末词变色",
+   "name_en": "Phrase-by-phrase pop with one colored word",
+   "look_cn": "米白纯底，大黑体靠左，一句话分三段蹦出，最后那个扎心的词更大并换成橙黄渐变",
+   "uses": [
+    "宣传广告",
+    "社媒短片"
+   ],
+   "method": "代码渲染",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "开头点痛点，一句短话要让人跟着节奏读时用；长句、信息说明、安静抒情的片子别用。",
+   "doc": "ownfilm/words-pop-one-highlight/风格.md",
+   "files": [
+    "ownfilm/words-pop-one-highlight/风格.md",
+    "ownfilm/words-pop-one-highlight/preview.mp4"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "ownfilm/words-pop-one-highlight/preview.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/lixiaoshu125-lgtm/video-style-atlas/tree/main/tools/own_films/words-pop-one-highlight",
+   "preview_badge": "自家片的画面",
+   "preview_note": "出自『界面动效_只用框架』第2.75到7.25秒。产品和名字都是虚构的。",
+   "how_to_make": "三个词组相隔14帧（30帧每秒）出现，后两段从右滑90像素、约8帧到位；末词字号从230加到330像素并上渐变。代码在本机 `jiqiren-jiqun\\做片\\20261222_界面动效_只用框架\\代码\\`",
+   "aka": [
+    "一个词一个词蹦",
+    "痛点大字",
+    "最后一个词变色",
+    "文字快闪",
+    "节奏字卡"
+   ],
+   "part": true
+  }
+ ]
+}

@@ -1,0 +1,278 @@
+{
+ "adcam-crash-zoom": {
+  "mentions": 2
+ },
+ "adcam-dolly-zoom": {
+  "mentions": 2
+ },
+ "adcam-follow": {
+  "films": 1,
+  "shots": 5,
+  "seen": 5,
+  "flagged": 5,
+  "about_it": 4
+ },
+ "adcam-handheld": {
+  "films": 1,
+  "shots": 1,
+  "seen": 1,
+  "flagged": 1,
+  "about_it": 0
+ },
+ "adcam-orbit": {
+  "mentions": 3
+ },
+ "adcam-pan": {
+  "films": 1,
+  "shots": 1,
+  "seen": 1,
+  "flagged": 1,
+  "about_it": 0
+ },
+ "adcam-pull-out": {
+  "films": 1,
+  "shots": 1,
+  "seen": 1,
+  "flagged": 0,
+  "about_it": 0,
+  "mentions": 19
+ },
+ "adcam-push-in": {
+  "films": 3,
+  "shots": 6,
+  "seen": 5,
+  "flagged": 2,
+  "about_it": 0,
+  "mentions": 37
+ },
+ "adcam-screen-zoom": {
+  "mentions": 14
+ },
+ "adcam-static": {
+  "films": 4,
+  "shots": 22,
+  "seen": 21,
+  "flagged": 5,
+  "about_it": 0,
+  "mentions": 26
+ },
+ "adcam-tilt": {
+  "films": 2,
+  "shots": 2,
+  "seen": 2,
+  "flagged": 1,
+  "about_it": 0,
+  "mentions": 1
+ },
+ "adcam-truck": {
+  "films": 2,
+  "shots": 3,
+  "seen": 3,
+  "flagged": 1,
+  "about_it": 0,
+  "mentions": 5
+ },
+ "adcam-zoom": {
+  "mentions": 2
+ },
+ "hf-liquid-glass-widgets": {
+  "mentions": 3
+ },
+ "hf-mk-progress-stat": {
+  "mentions": 2
+ },
+ "hfpart-headline-slam": {
+  "mentions": 11
+ },
+ "hfpart-notification-pileup": {
+  "films": 1,
+  "shots": 1,
+  "seen": 1,
+  "flagged": 0,
+  "about_it": 0,
+  "mentions": 1
+ },
+ "hfpart-press-ripple": {
+  "films": 1,
+  "shots": 1,
+  "seen": 1,
+  "flagged": 0,
+  "about_it": 0,
+  "mentions": 17
+ },
+ "hfpart-success-check": {
+  "mentions": 8
+ },
+ "hfpart-typed-prompt": {
+  "mentions": 6
+ },
+ "hfpart-typewriter": {
+  "mentions": 12
+ },
+ "huashu-keynote-ui": {
+  "mentions": 1
+ },
+ "launches-figma-launch": {
+  "mentions": 1
+ },
+ "launches-heygen-apple-motion": {
+  "mentions": 4
+ },
+ "mg-03-isometric": {
+  "mentions": 2
+ },
+ "opuscar-glass-product": {
+  "mentions": 1
+ },
+ "opuscar-paper-popup": {
+  "mentions": 2
+ },
+ "own-black-statement": {
+  "mentions": 8,
+  "note": "自家写的示意，没在成片里核实用过，用户没看过"
+ },
+ "own-end-lockup-clean": {
+  "note": "自家写的示意，没在成片里核实用过，用户没看过"
+ },
+ "own-lines-light-up": {
+  "mentions": 4,
+  "note": "自家写的示意，没在成片里核实用过，用户没看过"
+ },
+ "own-spec-bento-grid": {
+  "note": "自家写的示意，没在成片里核实用过，用户没看过"
+ },
+ "own-spec-number-card": {
+  "note": "自家写的示意，没在成片里核实用过，用户没看过"
+ },
+ "own-title-rise-behind-product": {
+  "note": "自家用过：1 条片里用了两处，用户看过两次都没点这一处"
+ },
+ "own-type-over-product-cut": {
+  "note": "自家写的示意，没在成片里核实用过，用户没看过"
+ },
+ "own-white-keyword-gradient": {
+  "note": "自家写的示意，没在成片里核实用过，用户没看过"
+ },
+ "own-word-by-word-bright-walk": {
+  "note": "自家写的，没在片子里用过，用户没看过"
+ },
+ "ownfilm-big-thin-type-on-closeup": {
+  "note": "自家用过：30秒虚构修老照片软件片用过；上一版黑底粗字被点设计感不够，改成这版后用户认可"
+ },
+ "ownfilm-bright-color-block-desk": {
+  "note": "自家用过：《亮底撞不倒的杯子》30 秒整条用过；用户看过整条，认为产品和故事可以，画面偏简单，这版定稿"
+ },
+ "ownfilm-button-press-closeup": {
+  "note": "自家用过：《界面动效》15 秒用过；用户看过整条，认可，没点要改的地方"
+ },
+ "ownfilm-calendar-stack-one-gap": {
+  "note": "自家用过：29 秒界面动效广告用过；用户看过整条，认可，没点要改的"
+ },
+ "ownfilm-dark-ui-macro-inserts": {
+  "note": "自家用过：《聚合平台》30 秒用过；用户看过多版，认可微距质感和定稿，提醒过不能整条全是近景"
+ },
+ "ownfilm-desk-product-name-endcard": {
+  "note": "自家用过：30 秒实物功能片用过；用户看过整条，认可，落版没被点问题"
+ },
+ "ownfilm-flat-color-ui-promo": {
+  "note": "自家用过：24.5秒虚构库存软件片用过；用户看过整条并认可，没点要改的地方"
+ },
+ "ownfilm-merge-bars-savings": {
+  "note": "自家用过：《桌面线收纳块二》20 秒用过；没见到用户看过这条的记录"
+ },
+ "ownfilm-night-desk-lamp": {
+  "note": "自家用过：30秒虚构产品广告《跟着跳》用过；用户看过整条，认可这种质感；点过开头人影和按灯的手，改完定稿"
+ },
+ "ownfilm-notice-blocks-coin": {
+  "note": "自家用过：30秒虚构会员管理软件片的核心一镜；用户看过整条并认可画面，没单独点这一镜"
+ },
+ "ownfilm-one-line-per-feature": {
+  "note": "自家用过：30秒虚构投影仪片用过；第一版分镜被点看不出优点，改成这套后分镜和整条都认可"
+ },
+ "ownfilm-paper-mini-town": {
+  "note": "自家用过：55 秒软件产品片用过；用户看过整条，认可，没点要改的地方"
+ },
+ "ownfilm-person-shadow-wall-lamp": {
+  "note": "自家用过：30秒虚构产品广告片头用过；用户看过，先点匀速和偏方块，再点手形怪，改两轮后认可"
+ },
+ "ownfilm-riverside-deadpan-comedy": {
+  "note": "自家用过：《过河》30 秒整条用过；用户看过整条，认可，没点任何一处"
+ },
+ "ownfilm-sunlit-home-photoreal": {
+  "note": "自家用过：《小花盆真实感对比》9 秒小样用过；用户看过和代码版的并排，认可画面真实感够给真客户"
+ },
+ "ownfilm-words-pop-one-highlight": {
+  "note": "自家用过：24.5秒虚构库存软件片的痛点段；用户看过整条并认可，没单独点这段"
+ },
+ "seedcam-ang01-extremewide": {
+  "mentions": 2
+ },
+ "seedcam-ang02-wide": {
+  "films": 2,
+  "shots": 3,
+  "seen": 2,
+  "flagged": 0,
+  "about_it": 0,
+  "mentions": 7
+ },
+ "seedcam-ang15-frombehind": {
+  "films": 1,
+  "shots": 1,
+  "seen": 1,
+  "flagged": 1,
+  "about_it": 0
+ },
+ "seedcam-ang32-groundlevelwalk": {
+  "films": 1,
+  "shots": 1,
+  "seen": 1,
+  "flagged": 1,
+  "about_it": 0
+ },
+ "seedcam-cam03-pushin": {
+  "films": 1,
+  "shots": 1,
+  "seen": 0,
+  "flagged": 0,
+  "about_it": 0,
+  "mentions": 5
+ },
+ "seedcam-cam10-steadicamlead": {
+  "films": 1,
+  "shots": 2,
+  "seen": 2,
+  "flagged": 1,
+  "about_it": 0
+ },
+ "seedcam-cam12-otspair": {
+  "films": 1,
+  "shots": 1,
+  "seen": 1,
+  "flagged": 0,
+  "about_it": 0
+ },
+ "seedcam-cam30-highangle": {
+  "mentions": 2
+ },
+ "seedcam-cam35-otspushin": {
+  "films": 1,
+  "shots": 1,
+  "seen": 1,
+  "flagged": 0,
+  "about_it": 0
+ },
+ "seedcam-cam45-lowfollow": {
+  "films": 1,
+  "shots": 1,
+  "seen": 1,
+  "flagged": 1,
+  "about_it": 0
+ },
+ "seedcam-obj07-rackfocus": {
+  "films": 1,
+  "shots": 1,
+  "seen": 1,
+  "flagged": 1,
+  "about_it": 0
+ }
+}

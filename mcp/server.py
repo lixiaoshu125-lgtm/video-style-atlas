@@ -29,7 +29,7 @@ def catalog():
 
 def brief(s):
     return {
-        "id": s["id"], "名字": s.get("name_cn"), "英文": s.get("name_en"), "长什么样": s.get("look_cn"),
+        "id": s["id"], "用过没": s.get("used") or "没有记录", "名字": s.get("name_cn"), "英文": s.get("name_en"), "长什么样": s.get("look_cn"),
         "用途": s.get("uses"), "做法": s.get("method"), "节奏": s.get("pace"),
         "能放数字人": s.get("can_avatar"), "来源": s.get("source_name"), "类型": s.get("kind"), "细分": s.get("sub"),
         **({"广告里出现次数": s["ad_count"]} if s.get("ad_count") is not None else {}),
@@ -37,12 +37,28 @@ def brief(s):
     }
 
 
+# 大白话说法 → 卡上实际写的词。搜左边的词，卡里有右边任何一个就算中（2026-12-28 加，来自查库测验里一条没中的说法）。
+ALIAS = {
+    "亮底": ("白底", "浅色", "米白", "奶油", "浅灰", "暖白", "纸底", "亮色"),
+    "黑底": ("纯黑", "近黑", "深色", "暗色", "黑色背景", "暗底"),
+    "落版": ("收尾", "结尾卡", "片尾", "结束卡", "lockup", "outro"),
+    "字卡": ("标题卡", "大字", "文字卡", "title card"),
+    "弹窗": ("通知", "toast"),
+    "实拍": ("写实", "实景"),
+    "手工": ("纸片", "剪纸", "积木", "手作"),
+    "卡通": ("手绘", "插画"),
+}
+
+
 def _full(s):
-    return " ".join(str(s.get(k) or "") for k in ("id", "name_cn", "name_en", "look_cn", "ad_tip_cn", "avatar_how_cn", "uses", "sub", "prompt_en"))
+    base = " ".join(str(s.get(k) or "") for k in ("id", "name_cn", "name_en", "look_cn", "ad_tip_cn", "avatar_how_cn", "uses", "sub", "prompt_en", "aka", "used_tag"))
+    low = base.lower()
+    also = [k for k, vs in ALIAS.items() if k not in base and any(v in low for v in vs)]
+    return base + (" 也叫：" + " ".join(also) if also else "")
 
 
 def _short(s):  # 单个字只在这里找：中英文名字
-    return f"{s.get('name_cn') or ''} {s.get('name_en') or ''}"
+    return f"{s.get('name_cn') or ''} {s.get('name_en') or ''} {' '.join(s.get('aka') or [])}"   # aka＝这张卡别的叫法（大白话），和名字同一档
 
 
 def score(s, words):
@@ -87,7 +103,7 @@ def search_styles(query="", use="", method="", can_avatar=None, source="", kind=
         rows, per = sou.rank(items, words, _full, _short)
         rows, all_hit = sou.pick(rows, words)
         tiers = lambda s: [_short(s), " ".join([s.get("look_cn") or "", " ".join(s.get("uses") or []), s.get("sub") or "", s.get("ad_tip_cn") or ""])]
-        rows = sou.order(rows, tiers)  # 名字里中的在前，再是长什么样 / 用途
+        rows = sou.order(rows, tiers, tie=lambda s: 0 if s.get("used_tag") == "自家用过" else 1)  # 名字里中的在前，再是长什么样 / 用途；一样时自家用过的在前
         wh = {s["id"]: sou.snip(_full(s), g, [_short(s), " ".join([s.get("look_cn") or "", " ".join(s.get("uses") or []), s.get("sub") or ""])]) for s, g in rows}  # 只要返回里看得到的字段没有这个词，就摘出在哪中的
         items = [s for s, _ in rows]   # 2026-12-22 改：没有命中就是 0 条，不再拿过滤后的全部凑数
         got = {s["id"]: g for s, g in rows}
@@ -150,6 +166,7 @@ def list_facets():
             "按做法": Counter(s.get("method") for s in c).most_common(),
             "按来源": Counter(s.get("source_name") for s in c).most_common(),
             "按类型": Counter(s.get("kind") for s in c).most_common(),
+            "按用过没": Counter(s.get("used_tag") for s in c).most_common(),
             "按细分": Counter(f"{s.get('kind')}·{s.get('sub')}" for s in c if s.get("sub")).most_common(),
             "能放数字人": sum(1 for s in c if s.get("can_avatar")),
             "在线看": ONLINE}
@@ -177,7 +194,7 @@ TOOLS = [
          "can_avatar": {"type": "boolean", "description": "只要能放数字人的风格"},
          "kind": {"type": "string", "enum": ["画面风格", "运镜", "脚本结构", "动效零件"], "description": "只看某一类（动效零件＝字幕样式、光标、转场、高亮、人名条这类能叠在任何画面上的小效果）；不填时脚本结构单独列在「可配的脚本结构」"},
          "sub": {"type": "string", "description": "细分（先定 kind）。画面风格：真人出镜/实拍写实/三维渲染/界面演示/排版大字/图形动效/数据图表/手绘插画/复古质感/抽象特效；动效零件：字幕/文字动效/人名条标题条/标注高亮/数据图表/界面元素/背景氛围/转场/Logo演绎/镜头效果；运镜：推拉变焦/摇移/环绕/跟拍/升降俯冲/固定与手持/角度构图/叙事组合"},
-         "source": {"type": "string", "description": "来源短名：opuscar / mg / huashu / launches / htmlvideo / koubo / seedcam / seedprompt / adcam（公司广告运镜库）/ launchtpl（公司 launch 脚本结构）/ hfreg（HyperFrames 官方模板：画面块 + 动效零件）"},
+         "source": {"type": "string", "description": "来源短名：opuscar / mg / huashu / launches / htmlvideo / koubo / seedcam / seedprompt / adcam（公司广告运镜库）/ launchtpl（公司 launch 脚本结构）/ hfreg（HyperFrames 官方模板：画面块 + 动效零件）/ ownfilm（自家片里定下来的样子）/ own（自家写的动效零件）"},
          "limit": {"type": "integer", "default": 20}}}},
     {"name": "get_style",
      "description": "按卡号取一种风格的完整做法：画面描述、广告用法、怎么放数字人、本地文件路径、怎么照着做片、许可，以及上游风格文档原文。用户说了卡名或你选定风格后调用，然后照文档按用户主题出片。",
@@ -214,7 +231,7 @@ def handle(req):
         ver = (req.get("params") or {}).get("protocolVersion") or "2025-06-18"
         reply(id_, {"protocolVersion": ver, "capabilities": {"tools": {}},
                     "serverInfo": {"name": "video-style-atlas", "version": "1.0.0"},
-                    "instructions": "视频风格图鉴：做宣传广告、产品发布片、数字人视频时，先 search_styles 挑候选给用户看预览，选定后 get_style 取完整做法照着做。"})
+                    "instructions": "视频风格图鉴：做宣传广告、产品发布片、数字人视频时，先 search_styles 挑候选给用户看预览，选定后 get_style 取完整做法照着做。每条结果的「用过没」写着自家片用过没有、用户看过没有；多数卡是开源模板、自家没试过，库里没有对口的就照实说没有。"})
     elif m == "ping":
         reply(id_, {})
     elif m == "tools/list":

@@ -158,6 +158,18 @@
    "credit": "",
    "what": "看到好的参考片、库里没有对应风格时，自己拆一张风格卡：画面长什么样（抽帧看过、量过色）、为什么好看、照着写的提示词骨架、翻车点。2026-12-17 第一张：《请慢一点》日本盛夏二维手绘。",
    "note": "源文件在本仓库 tools/ref_styles/<卡名>/（风格.md + preview.jpg），build_catalog.py 会同步到 sources/refstyle/。不转载参考片作者的提示词原文。"
+  },
+  {
+   "key": "ownfilm",
+   "name": "自家片里定下来的样子",
+   "repo": "lixiaoshu125-lgtm/video-style-atlas",
+   "dir": "ownfilm",
+   "internal": true,
+   "stars": null,
+   "license": "我们自己做的练手片（产品和名字都是虚构的），预览是成片里切的几秒，随便用",
+   "credit": "",
+   "what": "我们自己做过、用户看过整条的练手片里，被定下来的画面样子：整片长什么样、某一段字怎么出、某个界面小动效。每张写清长什么样、什么时候用 / 别用、怎么做出来的、翻车点、验过没。2026-12-28 第一批，起因是查库测验里 12 件真要找的样子有 11 件库里没有。",
+   "note": "源文件在本仓库 tools/own_films/<卡名>/（风格.md + preview.mp4），build_catalog.py 会同步到 sources/ownfilm/。新加一张：照 tools/add_own_film.py 开头的说明备好草稿文件夹再跑它。客户片、真人、真实品牌的画面不进；用户的原话不进，只写看过没有、点过什么。样本都只有 1 条片。"
   }
  ],
  "没收的": [

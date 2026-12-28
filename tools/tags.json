@@ -976,5 +976,21 @@
  "own-title-rise-behind-product": {"sub": "文字动效", "uses": ["产品发布"], "kind": "动效零件"},
  "refstyle-jp-summer-2d-avantgarde": {"sub": "手绘插画", "uses": ["艺术动画", "品牌片"]},
  "own-word-by-word-bright-walk": {"sub": "文字动效", "uses": ["产品发布"], "kind": "动效零件"},
- "refstyle-black-hardware-launch": {"sub": "三维渲染", "uses": ["产品发布", "宣传广告"]}
+ "refstyle-black-hardware-launch": {"sub": "三维渲染", "uses": ["产品发布", "宣传广告"]},
+ "ownfilm-night-desk-lamp": {"kind": "画面风格", "sub": "三维渲染", "uses": ["宣传广告", "产品发布"]},
+ "ownfilm-big-thin-type-on-closeup": {"kind": "动效零件", "sub": "文字动效", "uses": ["宣传广告", "产品发布"]},
+ "ownfilm-notice-blocks-coin": {"kind": "动效零件", "sub": "界面元素", "uses": ["宣传广告", "产品发布"]},
+ "ownfilm-person-shadow-wall-lamp": {"kind": "动效零件", "sub": "镜头效果", "uses": ["宣传广告", "片头片尾"]},
+ "ownfilm-flat-color-ui-promo": {"kind": "画面风格", "sub": "界面演示", "uses": ["宣传广告", "产品发布"]},
+ "ownfilm-one-line-per-feature": {"kind": "动效零件", "sub": "字幕", "uses": ["宣传广告", "产品发布"]},
+ "ownfilm-calendar-stack-one-gap": {"kind": "动效零件", "sub": "界面元素", "uses": ["宣传广告", "产品发布"]},
+ "ownfilm-paper-mini-town": {"kind": "画面风格", "sub": "三维渲染", "uses": ["宣传广告", "产品发布"]},
+ "ownfilm-desk-product-name-endcard": {"kind": "动效零件", "sub": "文字动效", "uses": ["宣传广告"]},
+ "ownfilm-bright-color-block-desk": {"kind": "画面风格", "sub": "三维渲染", "uses": ["宣传广告", "社媒短片"]},
+ "ownfilm-riverside-deadpan-comedy": {"kind": "画面风格", "sub": "实拍写实", "uses": ["宣传广告", "纪录叙事"]},
+ "ownfilm-sunlit-home-photoreal": {"kind": "画面风格", "sub": "实拍写实", "uses": ["宣传广告", "品牌片"]},
+ "ownfilm-dark-ui-macro-inserts": {"kind": "画面风格", "sub": "界面演示", "uses": ["产品发布", "宣传广告"]},
+ "ownfilm-button-press-closeup": {"kind": "动效零件", "sub": "界面元素", "uses": ["产品发布", "宣传广告"]},
+ "ownfilm-merge-bars-savings": {"kind": "动效零件", "sub": "数据图表", "uses": ["宣传广告", "知识解说"]},
+ "ownfilm-words-pop-one-highlight": {"kind": "动效零件", "sub": "文字动效", "uses": ["宣传广告", "社媒短片"]}
 }

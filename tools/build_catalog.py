@@ -36,6 +36,7 @@ HOW = {
     "shotcraft": "动效零件：读卡文件（意图、参数表、命门、已知坑）和 demos/ 里的 Remotion 参考实现，用 HyperFrames（HTML + GSAP，按帧算样式）照着做；不用 Remotion（公司商用按人头付费）。2026-12-13 用 HyperFrames 照 3 张卡重做过，和原版几乎一样。",
     "own": "动效零件（自家写的）：读 doc 指向的 说明.md（画面、什么时候用、参数、翻车点），直接改同文件夹的 index.html（HyperFrames 工程：改文案、颜色、时间点），在那个文件夹跑 `npx --yes hyperframes@0.10.43 render -o 输出.mp4 .` 渲成 MP4（本机免费），再叠到片子里。预览里的文案和产品是占位；这些卡没在片子里用过、用户没看过，第一次用先出几秒小样给用户看。",
     "refstyle": "画面风格（参考片拆出来的）：读 doc 指向的 风格.md（看到的色板、线条、透视、翻车点 + 提示词骨架），按用户的故事重写镜头，照 ai-film-generate 技能用视频模型出片；生成视频前先报价等用户同意。卡上写的是参考片作者出片验证过的样子，我们自己没用这个风格出过片，第一次用先出静图或 3–4 秒小样。",
+    "ownfilm": "自家片里定下来的样子：读 doc 指向的 风格.md（长什么样、什么时候用 / 别用、怎么做出来的、翻车点、验过没）。做法每张不一样（写代码渲染、三维渲染、生成图或视频），以卡上「怎么做」那段为准；代码在本机做片仓库对应的片文件夹里，换了电脑没有那个仓库就只照 风格.md 做。样本都只有 1 条片，第一次用先出静图或 3–4 秒小样。",
     "launchtpl": "脚本结构：这是一条发布片 / 宣传片的分段骨架，不管画面长什么样。先按文档的分段表和时长版本（30 / 60 / 90 秒）把用户的主题写成脚本，再另挑一张画面风格卡（search_styles kind=画面风格）照着出画面；代表样片是别家的发布片，只学结构不照搬画面。",
 }
 
@@ -124,9 +125,48 @@ def sync_refstyle():
                 shutil.copytree(d, SRC / "refstyle" / d.name, dirs_exist_ok=True)
 
 
+def sync_ownfilm():
+    """自家片里定下来的样子：源文件在 tools/own_films/（进仓库），同步一份到 sources/ownfilm/。2026-12-28 加。"""
+    import shutil
+    d0 = ROOT / "tools" / "own_films"
+    if d0.exists():
+        for d in d0.iterdir():
+            if d.is_dir() and not d.name.startswith("_"):
+                shutil.copytree(d, SRC / "ownfilm" / d.name, dirs_exist_ok=True)
+
+
+def used_of(s, u):
+    """搜索结果和看板上那句「自家用过没有」。数从 tools/used.json 来（tools/scan_used.py 生成，手写的在 note），没有记录的按来源写。
+    返回 (短标, 一句话)。短标只有四种：自家用过 / 自家做的没用过 / 记录里提到过 / 没试过。"""
+    m = f"；做片记录里另提到过 {u['mentions']} 处" if u.get("mentions") else ""
+    if u.get("films"):
+        t = f"自家用过：{u['films']} 条片 {u['shots']} 镜"
+        if not u.get("seen"):
+            t += "，没给用户看过"
+        elif not u.get("flagged"):
+            t += f"，用户看过 {u['seen']} 镜，没被点过问题"
+        elif u.get("about_it"):
+            t += f"，用户看过 {u['seen']} 镜，{u['flagged']} 镜被点过问题、有说到它的"
+        else:
+            t += f"，用户看过 {u['seen']} 镜，{u['flagged']} 镜被点过问题、点的不是它"
+        return "自家用过", t
+    if u.get("note"):
+        return ("自家用过" if u["note"].startswith("自家用过") else "自家做的没用过"), u["note"] + m
+    if u.get("mentions"):
+        return "记录里提到过", f"做片记录里提到过 {u['mentions']} 处，没核是不是真用上了；没有用户看后的记录"
+    if s["source"] == "refstyle":
+        return "没试过", "参考片拆出来的，自家没试过"
+    if s["source"] in ("adcam", "launchtpl"):
+        return "没试过", "公司内部资料整理的，自家没有用过的记录"
+    return "没试过", "开源的，自家没试过"
+
+
 def main():
     sync_own()
     sync_refstyle()
+    sync_ownfilm()
+    uf = ROOT / "tools" / "used.json"
+    used = json.loads(uf.read_text(encoding="utf-8")) if uf.exists() else {}
     src_info = {s["key"]: s for s in json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))["sources"]}
     styles, seen, problems = [], set(), []
     tags_file = ROOT / "tools" / "tags.json"
@@ -164,6 +204,7 @@ def main():
             s["source_name"] = info.get("name", key)
             s["license"] = info.get("license", "")
             s["credit"] = info.get("credit", "")
+            s["used_tag"], s["used"] = used_of(s, used.get(sid, {}))
             s["how_to_make"] = s.get("how_to_make") or HOW.get(key, "")  # 单张卡自己写了做法就用它的（如 own-title-rise-behind-product 是 Python 不是 HyperFrames）
             if "--no-media" not in sys.argv or (s.get("preview") or {}).get("type") == "card":
                 s["media"] = make_media(s)
@@ -177,7 +218,7 @@ def main():
     lite = [{k: s.get(k) for k in ("id", "name_cn", "name_en", "look_cn", "uses", "method", "pace", "can_avatar",
                                     "avatar_how_cn", "ad_tip_cn", "doc", "files", "upstream_url", "source",
                                     "source_name", "license", "credit", "media", "preview_url", "preview_note", "preview_badge",
-                                    "kind", "sub", "ad_count", "mood", "prompt_en", "variants")} for s in styles]
+                                    "kind", "sub", "ad_count", "mood", "prompt_en", "variants", "used_tag", "used", "aka")} for s in styles]
     (ROOT / "site" / "catalog.js").write_text("window.CATALOG = " + json.dumps(lite, ensure_ascii=False) + ";\n",
                                               encoding="utf-8")
     print(f"{len(styles)} 种风格 → catalog.json、site/catalog.js")
