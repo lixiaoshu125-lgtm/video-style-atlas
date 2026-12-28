@@ -27,7 +27,14 @@
    },
    "upstream_url": "https://github.com/lixiaoshu125-lgtm/video-style-atlas/tree/main/tools/own_parts/black-statement",
    "preview_badge": "自家示意",
-   "preview_note": "预览是我们 2026-12-15 用 HyperFrames 渲的示意，文案和产品是占位。没在片子里用过，用户没看过；参数是起点，不是量出来的。"
+   "preview_note": "预览是我们 2026-12-15 用 HyperFrames 渲的示意，文案和产品是占位。没在片子里用过，用户没看过；参数是起点，不是量出来的。",
+   "tested": [
+    {
+     "考": "2026-12-28 资源库十轮第 1 轮（代码画 3–8 秒小段）",
+     "数": "45 份看得到这张卡的答卷，没有一份被认定拿了它独有的东西",
+     "谁判": "AI，没有人看过"
+    }
+   ]
   },
   {
    "id": "own-white-keyword-gradient",
@@ -224,7 +231,19 @@
    "upstream_url": "https://github.com/lixiaoshu125-lgtm/video-style-atlas/tree/main/tools/own_parts/title-rise-behind-product",
    "preview_badge": "自家片子的做法",
    "preview_note": "预览是 2026-12-18 用这张卡的 title_behind.py 跑出来的：产品是我们自己的虚构保温杯 Heatstone 的 Blender 渲染帧（透明底序列，杯子在转，遮罩逐帧跟着变）。Heatstone 片里用过两次（1 条片），用户两次看片都没点这一处。",
-   "how_to_make": "动效零件（自家写的，Python，不是 HyperFrames）：读 doc 指向的 说明.md（画面、两种遮罩、参数表、翻车点、用户怎么说），跑同文件夹的 title_behind.py（只用 numpy + Pillow，装了 ffmpeg 出 mp4）：给一张透明底产品 PNG 或一个渲染帧文件夹，加一个词，本机免费。合成式子：字画在空画布上 ×（1 − 产品遮罩），再和产品画面取最大值。出自 iPhone 17 Pro 发布片 1.2–2.5 秒，我们在 Heatstone 保温杯片里用过两次（样本 1 条片），只当参考。"
+   "how_to_make": "动效零件（自家写的，Python，不是 HyperFrames）：读 doc 指向的 说明.md（画面、两种遮罩、参数表、翻车点、用户怎么说），跑同文件夹的 title_behind.py（只用 numpy + Pillow，装了 ffmpeg 出 mp4）：给一张透明底产品 PNG 或一个渲染帧文件夹，加一个词，本机免费。合成式子：字画在空画布上 ×（1 − 产品遮罩），再和产品画面取最大值。出自 iPhone 17 Pro 发布片 1.2–2.5 秒，我们在 Heatstone 保温杯片里用过两次（样本 1 条片），只当参考。",
+   "tested": [
+    {
+     "考": "2026-12-28 资源库十轮第 1 轮题 5（代码画 3–8 秒小段）",
+     "数": "用了这张卡的 8 份赢 7 / 24；没看任何卡的 3 份赢 8 / 9。每格只有几份，只当线索",
+     "谁判": "AI，没有人看过"
+    },
+    {
+     "考": "2026-12-28 第 7 轮查库测验「黑底轮廓光发布片」",
+     "数": "9 个考生都搜到它，两个判官看着预览判对口（判的是找不找得到，不是做出来好不好）",
+     "谁判": "AI，没有人看过"
+    }
+   ]
   },
   {
    "id": "own-word-by-word-bright-walk",
