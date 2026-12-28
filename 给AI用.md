@@ -1,6 +1,6 @@
 # 给 AI 用：视频风格图鉴
 
-写给 Claude（或别的 AI 助手）。插件名 `video-style-atlas`，本机仓库 `C:\Users\langh\repos\video-style-atlas`。插件不可用时，直接读仓库里的 `catalog.json` 和 `sources/` 下的原文，做法一样。
+写给 Claude（或别的 AI 助手）。插件名 `video-style-atlas`，本机仓库 `C:\Users\langh\repos\video-style-atlas`。插件不可用、或会话里的插件还看不到新加的卡时，用命令行（2026-12-27 加，和插件同一套搜法）：`python -I -X utf8 tools/search.py 黑底 硬件 发布片`（可加 `--kind` `--sub` `--use` `--limit`），取全文 `python -I -X utf8 tools/search.py --get <卡号>`；`mcp/server.py` 不能当命令行用（只收插件请求，不报错也不输出）。再不行才直接读 `catalog.json` 和 `sources/` 下的原文。
 
 ## 用户说了卡名或风格名（我挑你做）
 1. `get_style(id)`；用户说的是中文名或不全的名字，先 `search_styles(query=名字)` 找卡号。
