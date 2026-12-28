@@ -30,6 +30,37 @@
    "preview_note": "《请慢一点》原片第 0、7、10、16 秒抽帧拼的（露珠微距、超低机位盛夏街、急刹身体拉长、加速段色块撕裂）。原片是博主用可灵 4.5 文生视频一次出的；我们没用这个风格出过片。",
    "prompt_en": "Japanese 2D hand-drawn animation, experimental and playful, 16:9.\nLoose, slightly rough ink outlines that wobble a little; bold flat colors, almost no shading.\nHigh-summer palette: wide sky blue, huge white cumulus clouds, bright green street trees,\nsmall accents of lemon yellow and red; overhead power lines, old apartment blocks, a grey sunlit road.\nVery wide-angle lens, often from ground level or looking straight up; buildings and poles lean into frame.\nBodies are elastic: when a character stops suddenly, the body stretches forward and snaps back like rubber.\n{一个镜头一种运镜，写清从什么景别到什么景别}\nColors follow the story: {平静段 clear and bright} → {高潮段 colors tear into saturated blocks with speed lines} → {收尾 soft and clear again}.\nKeep the hand-drawn 2D style throughout, no drift to realism, no 3D shading. No subtitles, no logo, no watermark.",
    "ref_film": "《请慢一点》（45 秒，可灵 4.5 文生视频，博主出片；爆款库有这条）"
+  },
+  {
+   "id": "refstyle-black-hardware-launch",
+   "name_cn": "黑底硬件发布片",
+   "name_en": "Black-void Hardware Launch Film",
+   "look_cn": "纯黑底、产品悬空无影，一个强调色（铜橙）；产品多是局部微距，切进来快速转到位再停稳；超粗大字加细体逐词卖点字；平均一镜 1.6 秒，全硬切",
+   "uses": [
+    "产品发布",
+    "宣传广告"
+   ],
+   "method": "混合",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "硬件产品发布片的整片样子和结构：登场 → 一路往里看 →「卖点字卡 → 证明画面」成对 → 开场倒放 → 配色并排 → 落版。出处 iPhone 17 Pro 发布片，1 条样本。",
+   "doc": "refstyle/black-hardware-launch/风格.md",
+   "files": [
+    "refstyle/black-hardware-launch/风格.md",
+    "refstyle/black-hardware-launch/preview.jpg",
+    "refstyle/black-hardware-launch/make_preview.py"
+   ],
+   "preview": {
+    "type": "image",
+    "path": "refstyle/black-hardware-launch/preview.jpg",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/lixiaoshu125-lgtm/video-style-atlas/tree/main/tools/ref_styles/black-hardware-launch",
+   "preview_badge": "自己画的结构图",
+   "preview_note": "预览是我们自己画的结构时间条（每一镜是三维渲染、字卡还是实拍，四大段各在哪几秒），不含参考片画面。参考片是 Apple 官方的 iPhone 17 Pro 发布片；我们照它只做过一条 10.8 秒的虚构保温杯片的开头一段。",
+   "how_to_make": "整片风格（参考片拆出来的，不是视频模型提示词）：读 doc 指向的 风格.md（画面长什么样、按秒的结构、哪些是三维 / 字卡 / 实拍、我们照着做时用户认可和否定的地方、相关卡号）。产品镜头走代码 / 三维渲染，字卡用 own-* 那几张，配乐看声音库 gd-a51afbb9、gd-f5d650c7。出自 iPhone 17 Pro 发布片，1 条样本，只当参考。",
+   "ref_film": "Introducing iPhone 17 Pro（Apple 官方，59.55 秒；爆款库 tech-launch-classics-525a5e429e）"
   }
  ]
 }

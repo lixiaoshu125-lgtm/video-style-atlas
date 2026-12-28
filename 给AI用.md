@@ -19,11 +19,12 @@
 
 ## 找动效零件别只按用途筛（2026-12-15 加）
 - 动效零件多数不挂用途（规矩是 0–2 个）。`kind=动效零件, sub=文字动效, use=产品发布` 只有 11 张，不加 `use` 是 70 张。先用 `kind` + `sub` 看全，再用 `query` 写画面（如「黑底 大字 参数」）收窄。
-- 苹果发布片那种干净字卡是 `own-*` 七张（自家写的，HyperFrames 工程在 `tools/own_parts/`，照 说明.md 改文案直接渲）：`own-black-statement`、`own-white-keyword-gradient`、`own-spec-number-card`、`own-spec-bento-grid`、`own-lines-light-up`、`own-type-over-product-cut`、`own-end-lockup-clean`。预览是示意，没在片子里用过、用户没看过，第一次用先出小样。2026-12-18 加第 8 张 `own-title-rise-behind-product`（大字从产品背后升起、被产品挡住；这张是 Python 代码不是 HyperFrames，跑同文件夹 `title_behind.py`；Heatstone 保温杯片里用过两次、用户两次看片都没点这处，样本 1 条片）。库里另有现成的平静 / 沉稳标题卡（`hfpart-titlecard-calm`、`hfpart-titlecard-lockup`）、字距收紧入场（`hfpart-tracking-in`）、参数清单（`hf-mk-specs-list`）。
+- 苹果发布片那种干净字卡是 `own-*` 七张（自家写的，HyperFrames 工程在 `tools/own_parts/`，照 说明.md 改文案直接渲）：`own-black-statement`、`own-white-keyword-gradient`、`own-spec-number-card`、`own-spec-bento-grid`、`own-lines-light-up`、`own-type-over-product-cut`、`own-end-lockup-clean`。预览是示意，没在片子里用过、用户没看过，第一次用先出小样。2026-12-18 加第 8 张 `own-title-rise-behind-product`（大字从产品背后升起、被产品挡住；这张是 Python 代码不是 HyperFrames，跑同文件夹 `title_behind.py`；Heatstone 保温杯片里用过两次、用户两次看片都没点这处，样本 1 条片）。2026-12-27 加第 9 张 `own-word-by-word-bright-walk`（细体卖点字一个词一个词出、亮词从左走到右，带换字；Python + Pillow，跑同文件夹 `word_walk.py`；出自 iPhone 17 Pro 发布片，1 条样本，我们没在片子里用过、用户没看过）。库里另有现成的平静 / 沉稳标题卡（`hfpart-titlecard-calm`、`hfpart-titlecard-lockup`）、字距收紧入场（`hfpart-tracking-in`）、参数清单（`hf-mk-specs-list`）。
 
 ## 参考片拆出的风格（`refstyle-*`，2026-12-17 起）
 - 从别人出得好的片子里拆出来的画面风格，写的是参考片作者出片验证过的样子，**我们自己没用这个风格出过片**。第一张：`refstyle-jp-summer-2d-avantgarde` 日本盛夏二维手绘（《请慢一点》，可灵 4.5）。做二维动画、叙事短片时和 `seedprompt-sd25zh-078`、`mg-05-cel-boil` 一起拿出来给用户比。
 - 预览是参考片抽帧，只用来认风格，不能剪进自己的片子。
+- 第二张（2026-12-27）：`refstyle-black-hardware-launch` 黑底硬件发布片（iPhone 17 Pro 发布片，三维渲染为主，不是视频模型出的）。这张写的是整片的样子和按秒的结构（登场 → 一路往里看 →「卖点字卡 → 证明画面」成对 → 开场倒放 → 配色并排 → 落版），预览是我们自己画的结构时间条，没有参考片画面。做硬件产品发布片时先读它，再去拿它指到的运镜、组合效果、字卡、配乐卡。1 条样本。
 
 ## 混着用
 `mix_styles(ids, plan)`。代码渲染和视频模型混搭时：代码做字幕、版式、动效层，视频模型出实拍感画面，最后合成。先出 30 秒样片。

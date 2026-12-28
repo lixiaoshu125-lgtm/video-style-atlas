@@ -974,5 +974,7 @@
  "own-type-over-product-cut": {"sub": "文字动效", "uses": ["产品发布"], "kind": "动效零件"},
  "own-end-lockup-clean": {"sub": "Logo演绎", "uses": ["产品发布"], "kind": "动效零件"},
  "own-title-rise-behind-product": {"sub": "文字动效", "uses": ["产品发布"], "kind": "动效零件"},
- "refstyle-jp-summer-2d-avantgarde": {"sub": "手绘插画", "uses": ["艺术动画", "品牌片"]}
+ "refstyle-jp-summer-2d-avantgarde": {"sub": "手绘插画", "uses": ["艺术动画", "品牌片"]},
+ "own-word-by-word-bright-walk": {"sub": "文字动效", "uses": ["产品发布"], "kind": "动效零件"},
+ "refstyle-black-hardware-launch": {"sub": "三维渲染", "uses": ["产品发布", "宣传广告"]}
 }

@@ -34887,6 +34887,85 @@
   }
  },
  {
+  "id": "own-word-by-word-bright-walk",
+  "name_cn": "细体字逐词出、亮词走",
+  "name_en": "Word-by-word Reveal, Bright Word Walks Right",
+  "look_cn": "细体卖点字整句居中，约 0.1 秒出一个词；刚出来的词最亮，后面的词出来时它变暗一档，最亮的词从左走到右。可压在产品上或放黑底。换字时旧字淡掉、新字带模糊落下",
+  "uses": [
+   "产品发布"
+  ],
+  "method": "代码渲染",
+  "pace": "快",
+  "can_avatar": false,
+  "avatar_how_cn": "",
+  "ad_tip_cn": "硬件发布片里每个卖点的那一句字，全片统一用这一个出法；一句 3–6 个词。标题大字和落版不用它。",
+  "part": true,
+  "doc": "own/word-by-word-bright-walk/说明.md",
+  "files": [
+   "own/word-by-word-bright-walk/word_walk.py",
+   "own/word-by-word-bright-walk/说明.md"
+  ],
+  "preview": {
+   "type": "video",
+   "path": "own/word-by-word-bright-walk/preview.mp4",
+   "start": 0
+  },
+  "upstream_url": "https://github.com/lixiaoshu125-lgtm/video-style-atlas/tree/main/tools/own_parts/word-by-word-bright-walk",
+  "preview_badge": "自家示意",
+  "preview_note": "预览是 2026-12-27 用这张卡的 word_walk.py 在本机跑出来的（占位文案，黑底，第二句演示换字）。没在片子里用过，用户没看过；除了「0.1 秒一个词」是参考片逐帧量的，亮暗和渐变的数都是我们定的起点。",
+  "how_to_make": "动效零件（自家写的，Python，不是 HyperFrames）：读 doc 指向的 说明.md（画面、两种出法、参数表、翻车点），跑同文件夹的 word_walk.py（只用 Pillow，装了 ffmpeg 出 mp4）：给一句话（中文自己用空格分词），可加 --next 演示换字、--bg 压在底图上，本机免费，2026-12-27 跑通。出自 iPhone 17 Pro 发布片的细体卖点字（全片 9 处），1 条样本，只当参考；我们没在片子里用过。",
+  "source": "own",
+  "kind": "动效零件",
+  "sub": "文字动效",
+  "source_name": "自家做的动效零件",
+  "license": "我们自己写的，随便用（HyperFrames 是 Apache-2.0）",
+  "credit": "",
+  "media": {
+   "video": "media/own-word-by-word-bright-walk.mp4",
+   "poster": "media/own-word-by-word-bright-walk.jpg"
+  }
+ },
+ {
+  "id": "refstyle-black-hardware-launch",
+  "name_cn": "黑底硬件发布片",
+  "name_en": "Black-void Hardware Launch Film",
+  "look_cn": "纯黑底、产品悬空无影，一个强调色（铜橙）；产品多是局部微距，切进来快速转到位再停稳；超粗大字加细体逐词卖点字；平均一镜 1.6 秒，全硬切",
+  "uses": [
+   "产品发布",
+   "宣传广告"
+  ],
+  "method": "混合",
+  "pace": "快",
+  "can_avatar": false,
+  "avatar_how_cn": "",
+  "ad_tip_cn": "硬件产品发布片的整片样子和结构：登场 → 一路往里看 →「卖点字卡 → 证明画面」成对 → 开场倒放 → 配色并排 → 落版。出处 iPhone 17 Pro 发布片，1 条样本。",
+  "doc": "refstyle/black-hardware-launch/风格.md",
+  "files": [
+   "refstyle/black-hardware-launch/风格.md",
+   "refstyle/black-hardware-launch/preview.jpg",
+   "refstyle/black-hardware-launch/make_preview.py"
+  ],
+  "preview": {
+   "type": "image",
+   "path": "refstyle/black-hardware-launch/preview.jpg",
+   "start": 0
+  },
+  "upstream_url": "https://github.com/lixiaoshu125-lgtm/video-style-atlas/tree/main/tools/ref_styles/black-hardware-launch",
+  "preview_badge": "自己画的结构图",
+  "preview_note": "预览是我们自己画的结构时间条（每一镜是三维渲染、字卡还是实拍，四大段各在哪几秒），不含参考片画面。参考片是 Apple 官方的 iPhone 17 Pro 发布片；我们照它只做过一条 10.8 秒的虚构保温杯片的开头一段。",
+  "how_to_make": "整片风格（参考片拆出来的，不是视频模型提示词）：读 doc 指向的 风格.md（画面长什么样、按秒的结构、哪些是三维 / 字卡 / 实拍、我们照着做时用户认可和否定的地方、相关卡号）。产品镜头走代码 / 三维渲染，字卡用 own-* 那几张，配乐看声音库 gd-a51afbb9、gd-f5d650c7。出自 iPhone 17 Pro 发布片，1 条样本，只当参考。",
+  "ref_film": "Introducing iPhone 17 Pro（Apple 官方，59.55 秒；爆款库 tech-launch-classics-525a5e429e）",
+  "source": "refstyle",
+  "kind": "画面风格",
+  "sub": "三维渲染",
+  "source_name": "参考片拆出的风格",
+  "license": "我们自己归纳的写法，随便用；预览是参考片抽帧，只用来认风格，不能放进自己的片子",
+  "credit": "",
+  "media": {
+   "poster": "media/refstyle-black-hardware-launch.jpg"
+  }
+ },
+ {
   "id": "refstyle-jp-summer-2d-avantgarde",
   "name_cn": "日本盛夏二维手绘·先锋实验",
   "name_en": "Japanese High-Summer 2D Hand-drawn, Experimental",

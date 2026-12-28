@@ -225,6 +225,35 @@
    "preview_badge": "自家片子的做法",
    "preview_note": "预览是 2026-12-18 用这张卡的 title_behind.py 跑出来的：产品是我们自己的虚构保温杯 Heatstone 的 Blender 渲染帧（透明底序列，杯子在转，遮罩逐帧跟着变）。Heatstone 片里用过两次（1 条片），用户两次看片都没点这一处。",
    "how_to_make": "动效零件（自家写的，Python，不是 HyperFrames）：读 doc 指向的 说明.md（画面、两种遮罩、参数表、翻车点、用户怎么说），跑同文件夹的 title_behind.py（只用 numpy + Pillow，装了 ffmpeg 出 mp4）：给一张透明底产品 PNG 或一个渲染帧文件夹，加一个词，本机免费。合成式子：字画在空画布上 ×（1 − 产品遮罩），再和产品画面取最大值。出自 iPhone 17 Pro 发布片 1.2–2.5 秒，我们在 Heatstone 保温杯片里用过两次（样本 1 条片），只当参考。"
+  },
+  {
+   "id": "own-word-by-word-bright-walk",
+   "name_cn": "细体字逐词出、亮词走",
+   "name_en": "Word-by-word Reveal, Bright Word Walks Right",
+   "look_cn": "细体卖点字整句居中，约 0.1 秒出一个词；刚出来的词最亮，后面的词出来时它变暗一档，最亮的词从左走到右。可压在产品上或放黑底。换字时旧字淡掉、新字带模糊落下",
+   "uses": [
+    "产品发布"
+   ],
+   "method": "代码渲染",
+   "pace": "快",
+   "can_avatar": false,
+   "avatar_how_cn": "",
+   "ad_tip_cn": "硬件发布片里每个卖点的那一句字，全片统一用这一个出法；一句 3–6 个词。标题大字和落版不用它。",
+   "part": true,
+   "doc": "own/word-by-word-bright-walk/说明.md",
+   "files": [
+    "own/word-by-word-bright-walk/word_walk.py",
+    "own/word-by-word-bright-walk/说明.md"
+   ],
+   "preview": {
+    "type": "video",
+    "path": "own/word-by-word-bright-walk/preview.mp4",
+    "start": 0
+   },
+   "upstream_url": "https://github.com/lixiaoshu125-lgtm/video-style-atlas/tree/main/tools/own_parts/word-by-word-bright-walk",
+   "preview_badge": "自家示意",
+   "preview_note": "预览是 2026-12-27 用这张卡的 word_walk.py 在本机跑出来的（占位文案，黑底，第二句演示换字）。没在片子里用过，用户没看过；除了「0.1 秒一个词」是参考片逐帧量的，亮暗和渐变的数都是我们定的起点。",
+   "how_to_make": "动效零件（自家写的，Python，不是 HyperFrames）：读 doc 指向的 说明.md（画面、两种出法、参数表、翻车点），跑同文件夹的 word_walk.py（只用 Pillow，装了 ffmpeg 出 mp4）：给一句话（中文自己用空格分词），可加 --next 演示换字、--bg 压在底图上，本机免费，2026-12-27 跑通。出自 iPhone 17 Pro 发布片的细体卖点字（全片 9 处），1 条样本，只当参考；我们没在片子里用过。"
   }
  ]
 }
