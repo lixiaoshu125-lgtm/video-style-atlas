@@ -1,5 +1,7 @@
 # 给 AI 用：视频风格图鉴
 
+> **往后只收两种（2026-12-28 定）**：**经典**（值得借鉴的真广告、真片子）和**元素**（拆干净、换字换颜色就能和别的拼的零件）。旧的条目照用，不再大改；自家练手片的画面不再往里收。
+
 写给 Claude（或别的 AI 助手）。插件名 `video-style-atlas`，本机仓库 `C:\Users\langh\repos\video-style-atlas`。插件不可用、或会话里的插件还看不到新加的卡时，用命令行（2026-12-27 加，和插件同一套搜法）：`python -I -X utf8 tools/search.py 黑底 硬件 发布片`（可加 `--kind` `--sub` `--use` `--limit`），取全文 `python -I -X utf8 tools/search.py --get <卡号>`；`mcp/server.py` 不能当命令行用（只收插件请求，不报错也不输出）。再不行才直接读 `catalog.json` 和 `sources/` 下的原文。
 
 ## 先看「用过没」（2026-12-28 加）
