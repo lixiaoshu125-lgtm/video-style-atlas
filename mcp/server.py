@@ -103,7 +103,7 @@ def search_styles(query="", use="", method="", can_avatar=None, source="", kind=
         rows, per = sou.rank(items, words, _full, _short)
         rows, all_hit = sou.pick(rows, words)
         tiers = lambda s: [_short(s), " ".join([s.get("look_cn") or "", " ".join(s.get("uses") or []), s.get("sub") or "", s.get("ad_tip_cn") or ""])]
-        rows = sou.order(rows, tiers, tie=lambda s: 0 if s.get("used_tag") == "自家用过" else 1)  # 名字里中的在前，再是长什么样 / 用途；一样时自家用过的在前
+        rows = sou.order(rows, tiers, tie=lambda s: 0 if s.get("used_tag") == "自家用过" else 1)  # 名字里中的在前，再是长什么样 / 用途；一样时自家用过的在前（自家练手片的画面 ownfilm 不算，不排前）
         wh = {s["id"]: sou.snip(_full(s), g, [_short(s), " ".join([s.get("look_cn") or "", " ".join(s.get("uses") or []), s.get("sub") or ""])]) for s, g in rows}  # 只要返回里看得到的字段没有这个词，就摘出在哪中的
         items = [s for s, _ in rows]   # 2026-12-22 改：没有命中就是 0 条，不再拿过滤后的全部凑数
         got = {s["id"]: g for s, g in rows}
@@ -231,7 +231,7 @@ def handle(req):
         ver = (req.get("params") or {}).get("protocolVersion") or "2025-06-18"
         reply(id_, {"protocolVersion": ver, "capabilities": {"tools": {}},
                     "serverInfo": {"name": "video-style-atlas", "version": "1.0.0"},
-                    "instructions": "视频风格图鉴：做宣传广告、产品发布片、数字人视频时，先 search_styles 挑候选给用户看预览，选定后 get_style 取完整做法照着做。每条结果的「用过没」写着自家片用过没有、用户看过没有；多数卡是开源模板、自家没试过，库里没有对口的就照实说没有。"})
+                    "instructions": "视频风格图鉴：做宣传广告、产品发布片、数字人视频时，先 search_styles 挑候选给用户看预览，选定后 get_style 取完整做法照着做。每条结果的「用过没」写着自家片用过没有、用户看过没有；多数卡是开源模板、自家没试过，库里没有对口的就照实说没有。标「自家练手片」的只供看个样子，不当范本、不直接拿来拼。"})
     elif m == "ping":
         reply(id_, {})
     elif m == "tools/list":

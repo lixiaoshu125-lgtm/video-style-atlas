@@ -122,7 +122,7 @@ function nav(){
     for (const u of SUBS[f.kind]){ const n = cnt(s => s.kind===f.kind && s.sub===u); if(n) h += btn("sub",u,u,n) }
   }
   h += `<div class="grp">自家用过没有</div>` + btn("used","全部","全部",C.length);
-  for (const u of ["自家用过","自家做的没用过","记录里提到过","没试过"]){ const n = cnt(s => s.used_tag===u); if(n) h += btn("used",u,u==="没试过"?"没试过（开源模板为主）":u,n) }
+  for (const u of ["自家用过","自家练手片","自家做的没用过","记录里提到过","没试过"]){ const n = cnt(s => s.used_tag===u); if(n) h += btn("used",u,u==="没试过"?"没试过（开源模板为主）":u,n) }
   h += `<div class="grp">用途（做哪种片子）</div>` + btn("use","全部","全部",cnt(inKind));
   for (const u of USES){ const n = cnt(s => inKind(s) && (s.uses||[]).includes(u)); if(n) h += btn("use",u,u,n) }
   h += `<div class="grp">做法</div>` + btn("method","全部","全部",C.length);

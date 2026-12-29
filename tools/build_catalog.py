@@ -137,8 +137,10 @@ def sync_ownfilm():
 
 def used_of(s, u):
     """搜索结果和看板上那句「自家用过没有」。数从 tools/used.json 来（tools/scan_used.py 生成，手写的在 note），没有记录的按来源写。
-    返回 (短标, 一句话)。短标只有四种：自家用过 / 自家做的没用过 / 记录里提到过 / 没试过。"""
+    返回 (短标, 一句话)。短标只有五种：自家用过 / 自家练手片 / 自家做的没用过 / 记录里提到过 / 没试过。"""
     m = f"；做片记录里另提到过 {u['mentions']} 处" if u.get("mentions") else ""
+    if s["source"] == "ownfilm":  # 2026-12-28：自家练手片的画面作用有限，单独一个标，搜索时不排前
+        return "自家练手片", "自家练手片的画面，只供看个样子：不是经典范本，也不是拆好能直接拼的零件；" + u.get("note", "没有记录").removeprefix("自家用过：") + m
     if u.get("films"):
         t = f"自家用过：{u['films']} 条片 {u['shots']} 镜"
         if not u.get("seen"):
