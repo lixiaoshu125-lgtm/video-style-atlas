@@ -91,7 +91,7 @@ def forms(w):
     g = zb()["片种"].get(w)
     if g:
         return [x for x in [g, *(k for k, v in zb()["片种"].items() if v == g)] if x.lower() != w]
-    return [x for x in zb()["叫法"].get(w, []) if x != w] if LIB in ("图鉴", "爆款", "声音") else []
+    return [x for x in zb()["叫法"].get(w, []) if x != w] if LIB in ("图鉴", "爆款", "声音", "提示词") else []
 
 
 def cards(w, lib=None):
@@ -160,9 +160,10 @@ ROW = {
     "爆款": (("id", 0), ("片名", 40), ("品牌", 0), ("片种", 0), ("时长秒", 0), ("凭什么值得学", 60), ("看过片没有", 24), ("原片", 0),
            ("卡号", 0), ("片段", 0), ("景别", 0), ("运镜", 0), ("画面", 70), ("画面上的字", 40), ("声音", 40),
            ("学什么", 0), ("好在哪", 80), ("怎么照做", 80), ("段落", 0), ("内容", 70), ("复刻难度", 0), ("核对", 12), ("原片（跳到这一秒）", 0)),
+    "提示词": (("id", 0), ("标题", 0), ("结论", 0), ("凭什么", 0), ("照着写会得到", 80), ("起作用的几句", 0), ("小心", 70)),
     "声音": (("一行", 0), ("授权", 0), ("一句话", 60), ("提示词", 80), ("试听直链", 0), ("为什么否", 60)),
 }
-GET = {"运镜": "get_move", "转场": "get_fx", "组合": "get_combo", "图鉴": "get_style", "爆款": "get_video", "声音": "get_sound"}
+GET = {"运镜": "get_move", "转场": "get_fx", "组合": "get_combo", "图鉴": "get_style", "爆款": "get_video", "声音": "get_sound", "提示词": "get_prompt"}
 SITE = {"运镜": "camera-move-library", "转场": "transition-fx-library", "组合": "combo-effects-library", "图鉴": "video-style-atlas", "爆款": "baokuan-video-library"}
 MISS = Path(os.path.expanduser("~")) / ".claude" / "没搜到.jsonl"
 
