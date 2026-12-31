@@ -5,6 +5,9 @@
 import json, subprocess, sys, urllib.request
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import sou  # noqa: E402  总表：通用名、片种（原件在 repos\\ziyuanku-zongbiao，2026-12-31）
+
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "sources"
 MEDIA = ROOT / "site" / "media"
@@ -19,6 +22,7 @@ SUBS = {
     "运镜": ["推拉变焦", "摇移", "环绕", "跟拍", "升降俯冲", "固定与手持", "角度构图", "叙事组合"],
     "脚本结构": [],
 }
+SUBS["提示词例子"] = SUBS["画面风格"]
 METHODS = ["代码渲染", "视频模型", "数字人包装", "混合"]
 
 # 每个来源怎么照着做片（插件 get_style 会一起返回）
@@ -41,7 +45,9 @@ HOW = {
 }
 
 # 卡的类型：画面风格（整片长什么样）、运镜（一个镜头怎么动）、脚本结构（片子分几段、每段干什么）、动效零件（叠在任何画面上的小动效：字幕、光标、转场、高亮…）
-KINDS = ["画面风格", "运镜", "脚本结构", "动效零件"]
+# 2026-12-31 用户定「风格图鉴是风格图鉴，运镜是运镜，区分开」：运镜 157 张归运镜库，这里只留指路 归运镜库.json；
+# seedprompt 那 150 张是一条条提示词、不是风格，单独叫「提示词例子」，不点名要就不出现在搜索里。
+KINDS = ["画面风格", "动效零件", "脚本结构", "提示词例子"]
 
 
 def kind_of(s):
@@ -51,6 +57,8 @@ def kind_of(s):
         return "脚本结构"
     if s["source"] in ("seedcam", "adcam") or (s.get("uses") or [""])[0] == "运镜参考":
         return "运镜"
+    if s["source"] == "seedprompt":
+        return "提示词例子"
     return "画面风格"
 
 
@@ -170,7 +178,7 @@ def main():
     uf = ROOT / "tools" / "used.json"
     used = json.loads(uf.read_text(encoding="utf-8")) if uf.exists() else {}
     src_info = {s["key"]: s for s in json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))["sources"]}
-    styles, seen, problems = [], set(), []
+    styles, seen, problems, moved = [], set(), [], {}
     tags_file = ROOT / "tools" / "tags.json"
     tags = json.loads(tags_file.read_text(encoding="utf-8")) if tags_file.exists() else {}
     for f in sorted((ROOT / "tools" / "adapters").glob("*.json")):
@@ -192,8 +200,11 @@ def main():
                 problems.append(f"{sid}: 没在 tools/tags.json 里分类（照 tools/分类规则.md 补）")
                 s["uses"] = [u for u in s.get("uses", []) if u in USES][:2]
                 s["sub"] = ""
-            if s["kind"] not in ("画面风格", "脚本结构"):  # 字幕、转场、运镜放在哪种片子上都行，「可放数字人」对它们没有区分度，只会让这个筛选变成一大堆
+            if s["kind"] not in ("画面风格", "脚本结构", "提示词例子"):  # 字幕、转场、运镜放在哪种片子上都行，「可放数字人」对它们没有区分度，只会让这个筛选变成一大堆
                 s["can_avatar"] = False
+            if s["kind"] == "运镜":
+                moved[sid] = s["name_cn"]
+                continue
             bad = [u for u in s["uses"] if u not in USES]
             if bad or len(s["uses"]) > 2 or (s["sub"] and s["sub"] not in SUBS.get(s["kind"], [])):
                 problems.append(f"{sid}: 用途或细分不在清单里 {s['uses']} {s['sub']}")
@@ -216,6 +227,8 @@ def main():
             styles.append(s)
     order = {k: i for i, k in enumerate(src_info)}
     styles.sort(key=lambda s: (order.get(s["source"], 99), s["id"]))
+    problems += sou.unify("图鉴", styles)
+    (ROOT / "归运镜库.json").write_text(json.dumps(moved, ensure_ascii=False, indent=1), encoding="utf-8")
     (ROOT / "catalog.json").write_text(json.dumps(styles, ensure_ascii=False, indent=1), encoding="utf-8")
     lite = [{k: s.get(k) for k in ("id", "name_cn", "name_en", "look_cn", "uses", "method", "pace", "can_avatar",
                                     "avatar_how_cn", "ad_tip_cn", "doc", "files", "upstream_url", "source",

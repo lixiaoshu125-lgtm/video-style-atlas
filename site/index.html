@@ -83,7 +83,7 @@ pre.raw{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);b
       <div><b>① 我挑你做</b>看中一张卡，跟 AI 说「用风格图鉴里的 <code>卡号</code> 给我的产品做一条 15 秒广告」。</div>
       <div><b>② 你挑我看</b>把主题或脚本丢给 AI：「去风格图鉴挑 3 个合适的，列卡名和理由」，回这里看预览拍板。</div>
       <div><b>③ 混着用</b>「A 的文字 + B 的配色 + C 的动效」，或前半段 A、后半段 B。</div>
-      <div><b>④ 发布片配骨架</b>画面风格挑好，再从「脚本结构」里挑一种分段，镜头怎么动查「运镜」（按「广告里最常用」排）。</div>
+      <div><b>④ 发布片配骨架</b>画面风格挑好，再从「脚本结构」里挑一种分段，镜头怎么动去<a href="https://lixiaoshu125-lgtm.github.io/camera-move-library/">运镜库</a>。</div>
     </div>
     <div class="grid" id="grid"></div>
     <button class="more" id="more">再显示 60 张</button>
@@ -93,13 +93,13 @@ pre.raw{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);b
 <script src="catalog.js"></script>
 <script>
 const C = window.CATALOG || [];
-const USES = ["宣传广告","产品发布","品牌片","数字人口播","知识解说","数据新闻","社媒短片","MV音乐","游戏预告","片头片尾","艺术动画","纪录叙事"];
+const USES = ["产品宣传片","产品发布片","品牌片","数字人口播","解说片","数据新闻","社媒短片","MV音乐","游戏预告","片头片尾","艺术动画","纪录叙事"];
 // 细分、用途的定义见 tools/分类规则.md
 const SUBS = {"画面风格":["真人出镜","实拍写实","三维渲染","界面演示","排版大字","图形动效","数据图表","手绘插画","复古质感","抽象特效"],
   "动效零件":["字幕","文字动效","人名条标题条","标注高亮","数据图表","界面元素","背景氛围","转场","Logo演绎","镜头效果"],
   "运镜":["推拉变焦","摇移","环绕","跟拍","升降俯冲","固定与手持","角度构图","叙事组合"]};
 const METHODS = ["代码渲染","视频模型","数字人包装","混合"];
-const KINDS = ["画面风格","运镜","脚本结构","动效零件"];
+const KINDS = ["画面风格","动效零件","脚本结构","提示词例子"];
 const SORTS = [["默认","默认"],["hot","广告里最常用"],["video","有视频预览的先看"]];
 let f = {kind:"全部", sub:"全部", use:"全部", method:"全部", source:"全部", avatar:false, used:"全部"}, q = "", shown = 60, sortBy = "默认", list = [];
 const $ = s => document.querySelector(s);
@@ -107,16 +107,16 @@ const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;
 const sources = [...new Map(C.map(s => [s.source, s.source_name])).entries()];
 
 function match(s){
-  return (f.kind==="全部" || s.kind===f.kind) && (f.sub==="全部" || s.sub===f.sub) && (f.use==="全部" || (s.uses||[]).includes(f.use)) && (f.method==="全部" || s.method===f.method) && (f.used==="全部" || s.used_tag===f.used) &&
+  return (f.kind==="全部" ? s.kind!=="提示词例子" : s.kind===f.kind) && (f.sub==="全部" || s.sub===f.sub) && (f.use==="全部" || (s.uses||[]).includes(f.use)) && (f.method==="全部" || s.method===f.method) && (f.used==="全部" || s.used_tag===f.used) &&
     (f.source==="全部" || s.source===f.source) && (!f.avatar || s.can_avatar) &&
     (!q || q.toLowerCase().split(/\s+/).every(w => [s.id,s.name_cn,s.name_en,s.look_cn,s.ad_tip_cn,(s.uses||[]).join(" "),(s.mood||[]).join(" "),s.kind,s.sub,(s.aka||[]).join(" "),s.used_tag].join(" ").toLowerCase().includes(w)));
 }
 function btn(kind, val, label, n){ return `<button data-k="${kind}" data-v="${esc(val)}" class="${f[kind]===val?'on':''}">${esc(label)}<span class="n">${n}</span></button>` }
 function nav(){
   const cnt = fn => C.filter(fn).length;
-  let h = `<div class="grp">类型</div>` + btn("kind","全部","全部",C.length);
+  let h = `<div class="grp">类型</div>` + btn("kind","全部","全部",cnt(s => s.kind!=="提示词例子"));
   for (const k of KINDS){ const n = cnt(s => s.kind===k); if(n) h += btn("kind",k,k,n) }
-  const inKind = s => (f.kind==="全部" || s.kind===f.kind) && (f.sub==="全部" || s.sub===f.sub);
+  const inKind = s => (f.kind==="全部" ? s.kind!=="提示词例子" : s.kind===f.kind) && (f.sub==="全部" || s.sub===f.sub);
   if (SUBS[f.kind]){
     h += `<div class="grp">${esc(f.kind)} · 细分</div>` + btn("sub","全部","全部",cnt(s => s.kind===f.kind));
     for (const u of SUBS[f.kind]){ const n = cnt(s => s.kind===f.kind && s.sub===u); if(n) h += btn("sub",u,u,n) }
