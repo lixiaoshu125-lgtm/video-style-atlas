@@ -965,7 +965,7 @@
  },
  {
   "id": "opuscar-double-exposure",
-  "name_cn": "双重曝光",
+  "name_cn": "双重曝光（剪影里看画面）",
   "name_en": "Double Exposure",
   "look_cn": "剪影是一扇窗，里面是第二张照片，只有暖灯一点颜色，其余黑白，轮廓和内景各自运动。",
   "uses": [
@@ -1000,7 +1000,10 @@
   "media": {
    "video": "media/opuscar-double-exposure.mp4",
    "poster": "media/opuscar-double-exposure.jpg"
-  }
+  },
+  "aka": [
+   "双重曝光"
+  ]
  },
  {
   "id": "opuscar-engraving",
@@ -2733,7 +2736,7 @@
  },
  {
   "id": "opuscar-printed-long-take",
-  "name_cn": "刮版画长镜头",
+  "name_cn": "刮版画一镜到底",
   "name_en": "Scratchboard Long Take",
   "look_cn": "刮版画质感的 3D 世界，一道红，一个不断的镜头穿过画面，深度、天气、光都是刻线。",
   "uses": [
@@ -2769,7 +2772,10 @@
   "media": {
    "video": "media/opuscar-printed-long-take.mp4",
    "poster": "media/opuscar-printed-long-take.jpg"
-  }
+  },
+  "aka": [
+   "刮版画长镜头"
+  ]
  },
  {
   "id": "opuscar-risograph",
@@ -3416,7 +3422,7 @@
  },
  {
   "id": "opuscar-teardown",
-  "name_cn": "产品拆解",
+  "name_cn": "产品爆炸图（带真实参数）",
   "name_en": "Exploded Teardown",
   "look_cn": "用 CAD、PCB 和物料表造出真实产品，棚拍灯光下沿一条轴拆开，镜头在各层间穿行，零件标上真实参数，再合上。",
   "uses": [
@@ -3451,7 +3457,10 @@
   "media": {
    "video": "media/opuscar-teardown.mp4",
    "poster": "media/opuscar-teardown.jpg"
-  }
+  },
+  "aka": [
+   "产品拆解"
+  ]
  },
  {
   "id": "opuscar-telestrator",
@@ -3573,7 +3582,7 @@
  },
  {
   "id": "opuscar-tilt-shift",
-  "name_cn": "移轴微缩",
+  "name_cn": "移轴微缩（整片风格）",
   "name_en": "Tilt-Shift Miniature",
   "look_cn": "从高处用倾斜镜头和延时拍摄真实场景，整个世界像桌上模型。",
   "uses": [
@@ -3609,7 +3618,10 @@
   "media": {
    "video": "media/opuscar-tilt-shift.mp4",
    "poster": "media/opuscar-tilt-shift.jpg"
-  }
+  },
+  "aka": [
+   "移轴微缩"
+  ]
  },
  {
   "id": "opuscar-transit-map",
@@ -4053,7 +4065,7 @@
  },
  {
   "id": "mg-03-isometric",
-  "name_cn": "等轴微缩场景",
+  "name_cn": "等距微缩场景",
   "name_en": "Isometric 2.5D",
   "look_cn": "三十度等角投影，无灭点，微缩城市楼房逐座长出，平行滑轨式运镜",
   "uses": [
@@ -4087,7 +4099,10 @@
   "media": {
    "video": "media/mg-03-isometric.mp4",
    "poster": "media/mg-03-isometric.jpg"
-  }
+  },
+  "aka": [
+   "等轴微缩场景"
+  ]
  },
  {
   "id": "mg-04-3d-render",
@@ -4619,7 +4634,7 @@
  },
  {
   "id": "huashu-bauhaus",
-  "name_cn": "包豪斯几何",
+  "name_cn": "包豪斯几何（带人偶）",
   "name_en": "Bauhaus",
   "look_cn": "纯几何构成加红黄蓝，施莱默人偶关节盘，格子换色，红黄蓝几何旋转放大转场",
   "uses": [
@@ -4651,7 +4666,10 @@
   "how_to_make": "代码做片：按 huashu-art-motion 的 SKILL.md 流程（一帧先行 → 渲染器 → 让画活起来），风格细节读对应配方卡；口播整片看 references/12、13。可以直接把仓库当技能装进 ~/.claude/skills 用。",
   "media": {
    "poster": "media/huashu-bauhaus.jpg"
-  }
+  },
+  "aka": [
+   "包豪斯几何"
+  ]
  },
  {
   "id": "huashu-cave",
@@ -8627,7 +8645,7 @@
  },
  {
   "id": "hf-cinematic-zoom",
-  "name_cn": "电影感变焦模糊转场",
+  "name_cn": "变焦模糊转场（着色器）",
   "name_en": "Cinematic Zoom",
   "look_cn": "着色器转场，戏剧化的推近加模糊，切到下一镜头。",
   "uses": [],
@@ -8657,7 +8675,10 @@
   "media": {
    "video": "media/hf-cinematic-zoom.mp4",
    "poster": "media/hf-cinematic-zoom.jpg"
-  }
+  },
+  "aka": [
+   "电影感变焦模糊转场"
+  ]
  },
  {
   "id": "hf-code-3d-extrude",
@@ -9283,7 +9304,7 @@
  },
  {
   "id": "hf-domain-warp-dissolve",
-  "name_cn": "分形扭曲溶解",
+  "name_cn": "分形扭曲叠化",
   "name_en": "Domain Warp Dissolve",
   "look_cn": "着色器转场，用分形噪声把画面扭曲着溶解到下一个。",
   "uses": [],
@@ -9313,7 +9334,10 @@
   "media": {
    "video": "media/hf-domain-warp-dissolve.mp4",
    "poster": "media/hf-domain-warp-dissolve.jpg"
-  }
+  },
+  "aka": [
+   "分形扭曲溶解"
+  ]
  },
  {
   "id": "hf-editorial-flash-overlay",
@@ -9457,7 +9481,7 @@
  },
  {
   "id": "hf-flash-through-white",
-  "name_cn": "白闪交叉转场",
+  "name_cn": "闪白转场",
   "name_en": "Flash Through White",
   "look_cn": "着色器转场，画面闪白后淡入下一镜头。",
   "uses": [],
@@ -9487,7 +9511,10 @@
   "media": {
    "video": "media/hf-flash-through-white.mp4",
    "poster": "media/hf-flash-through-white.jpg"
-  }
+  },
+  "aka": [
+   "白闪交叉转场"
+  ]
  },
  {
   "id": "hf-flowchart",
@@ -9877,7 +9904,7 @@
  },
  {
   "id": "hf-glitch",
-  "name_cn": "故障转场",
+  "name_cn": "故障转场（着色器）",
   "name_en": "Glitch",
   "look_cn": "着色器转场，带数字故障撕裂和错位。",
   "uses": [],
@@ -9907,7 +9934,10 @@
   "media": {
    "video": "media/hf-glitch.mp4",
    "poster": "media/hf-glitch.jpg"
-  }
+  },
+  "aka": [
+   "故障转场"
+  ]
  },
  {
   "id": "hf-godrays",
@@ -10548,7 +10578,7 @@
  },
  {
   "id": "hf-lens-flare",
-  "name_cn": "镜头光晕",
+  "name_cn": "镜头光晕（黑底叠加）",
   "name_en": "Lens Flare",
   "look_cn": "黑底上一个明亮的星芒加淡淡的彩虹光晕，缓慢闪动。",
   "uses": [],
@@ -10578,7 +10608,10 @@
   "media": {
    "video": "media/hf-lens-flare.mp4",
    "poster": "media/hf-lens-flare.jpg"
-  }
+  },
+  "aka": [
+   "镜头光晕"
+  ]
  },
  {
   "id": "hf-light-edge",
@@ -10618,7 +10651,7 @@
  },
  {
   "id": "hf-light-leak",
-  "name_cn": "漏光转场",
+  "name_cn": "漏光转场（着色器）",
   "name_en": "Light Leak",
   "look_cn": "着色器转场，带电影胶片漏光的暖色光斑。",
   "uses": [],
@@ -10648,7 +10681,10 @@
   "media": {
    "video": "media/hf-light-leak.mp4",
    "poster": "media/hf-light-leak.jpg"
-  }
+  },
+  "aka": [
+   "漏光转场"
+  ]
  },
  {
   "id": "hf-liquid-glass-notification",
@@ -12122,7 +12158,7 @@
  },
  {
   "id": "hf-product-turntable",
-  "name_cn": "产品转盘",
+  "name_cn": "产品转台展示（匀速循环）",
   "name_en": "Product Turntable",
   "look_cn": "产品在影棚底座上整圈旋转，无缝循环，可换GLB模型。",
   "uses": [
@@ -12154,7 +12190,10 @@
   "media": {
    "video": "media/hf-product-turntable.mp4",
    "poster": "media/hf-product-turntable.jpg"
-  }
+  },
+  "aka": [
+   "产品转盘"
+  ]
  },
  {
   "id": "hf-rack-focus",
@@ -12333,7 +12372,7 @@
  },
  {
   "id": "hf-sdf-iris",
-  "name_cn": "圆形光圈转场",
+  "name_cn": "圈入圈出（着色器）",
   "name_en": "SDF Iris",
   "look_cn": "着色器转场，用距离场做出光圈式展开。",
   "uses": [],
@@ -12363,7 +12402,10 @@
   "media": {
    "video": "media/hf-sdf-iris.mp4",
    "poster": "media/hf-sdf-iris.jpg"
-  }
+  },
+  "aka": [
+   "圆形光圈转场"
+  ]
  },
  {
   "id": "hf-share-sheet-carousel",
@@ -13167,7 +13209,7 @@
  },
  {
   "id": "hf-transitions-dissolve",
-  "name_cn": "溶解转场合集",
+  "name_cn": "叠化转场合集",
   "name_en": "Dissolve Transitions",
   "look_cn": "溶解和淡入淡出转场示例集。",
   "uses": [],
@@ -13197,7 +13239,10 @@
   "media": {
    "video": "media/hf-transitions-dissolve.mp4",
    "poster": "media/hf-transitions-dissolve.jpg"
-  }
+  },
+  "aka": [
+   "溶解转场合集"
+  ]
  },
  {
   "id": "hf-transitions-distortion",
@@ -14141,7 +14186,7 @@
  },
  {
   "id": "hf-whip-pan",
-  "name_cn": "快速摇镜转场",
+  "name_cn": "甩镜转场（着色器）",
   "name_en": "Whip Pan",
   "look_cn": "模拟相机快速甩镜头的着色器转场",
   "uses": [],
@@ -14171,7 +14216,10 @@
   "media": {
    "video": "media/hf-whip-pan.mp4",
    "poster": "media/hf-whip-pan.jpg"
-  }
+  },
+  "aka": [
+   "快速摇镜转场"
+  ]
  },
  {
   "id": "hf-wireframe-portal-title",
@@ -14951,7 +14999,7 @@
  },
  {
   "id": "hfpart-before-after-wipe",
-  "name_cn": "前后对比划像",
+  "name_cn": "前后对比划像（代码零件）",
   "name_en": "Before After Wipe",
   "look_cn": "两个全屏内容槽，用分隔线把后画面擦在前画面上做对比。",
   "uses": [
@@ -15207,7 +15255,7 @@
  },
  {
   "id": "hfpart-camera-shake",
-  "name_cn": "镜头抖动",
+  "name_cn": "画面抖动（代码零件）",
   "name_en": "Camera Shake",
   "look_cn": "给任意画面加手持、长焦或摇臂式的抖动，九种实测参数",
   "uses": [],
@@ -15238,7 +15286,10 @@
   "media": {
    "video": "media/hfpart-camera-shake.mp4",
    "poster": "media/hfpart-camera-shake.jpg"
-  }
+  },
+  "aka": [
+   "镜头抖动"
+  ]
  },
  {
   "id": "hfpart-caption-blend-difference",
@@ -15312,7 +15363,7 @@
  },
  {
   "id": "hfpart-caption-clip-wipe",
-  "name_cn": "擦入字幕",
+  "name_cn": "划像入场字幕",
   "name_en": "Clip Wipe",
   "look_cn": "每个词从左到右擦入显现的字幕样式",
   "uses": [],
@@ -15343,7 +15394,10 @@
   "media": {
    "video": "media/hfpart-caption-clip-wipe.mp4",
    "poster": "media/hfpart-caption-clip-wipe.jpg"
-  }
+  },
+  "aka": [
+   "擦入字幕"
+  ]
  },
  {
   "id": "hfpart-caption-editorial-emphasis",
@@ -16061,7 +16115,7 @@
  },
  {
   "id": "hfpart-chromatic-aberration-wipe",
-  "name_cn": "色散擦除转场",
+  "name_cn": "色散划像",
   "name_en": "Chromatic Aberration Wipe",
   "look_cn": "带RGB通道分离的快速滑动擦除转场",
   "uses": [],
@@ -16092,7 +16146,10 @@
   "media": {
    "video": "media/hfpart-chromatic-aberration-wipe.mp4",
    "poster": "media/hfpart-chromatic-aberration-wipe.jpg"
-  }
+  },
+  "aka": [
+   "色散擦除转场"
+  ]
  },
  {
   "id": "hfpart-code-terminal-run",
@@ -16170,7 +16227,7 @@
  },
  {
   "id": "hfpart-comparison-split",
-  "name_cn": "前后对比划像（分屏版）",
+  "name_cn": "前后对比划像（鲜艳盖暗淡）",
   "name_en": "Comparison Split",
   "look_cn": "两整屏分别是前和后状态，分隔线把鲜艳的后层擦过暗淡的前层",
   "uses": [
@@ -16356,7 +16413,7 @@
  },
  {
   "id": "hfpart-cta-close",
-  "name_cn": "行动号召收尾",
+  "name_cn": "行动号召收尾（逐词落下）",
   "name_en": "CTA Close",
   "look_cn": "大号行动句逐词落下，下方弹出一个胶囊按钮。",
   "uses": [
@@ -16389,11 +16446,14 @@
   "media": {
    "video": "media/hfpart-cta-close.mp4",
    "poster": "media/hfpart-cta-close.jpg"
-  }
+  },
+  "aka": [
+   "行动号召收尾"
+  ]
  },
  {
   "id": "hfpart-cta-lockup",
-  "name_cn": "行动号召收尾",
+  "name_cn": "行动号召收尾（按钮加小字）",
   "name_en": "CTA Lockup",
   "look_cn": "收尾版面：行动语句出现，彩色CTA胶囊弹出，补充小字落定",
   "uses": [
@@ -16426,7 +16486,10 @@
   "media": {
    "video": "media/hfpart-cta-lockup.mp4",
    "poster": "media/hfpart-cta-lockup.jpg"
-  }
+  },
+  "aka": [
+   "行动号召收尾"
+  ]
  },
  {
   "id": "hfpart-cursor-annotate",
@@ -16724,7 +16787,7 @@
  },
  {
   "id": "hfpart-cut-the-curve",
-  "name_cn": "切曲线硬切",
+  "name_cn": "动作最快处硬切",
   "name_en": "Cut the Curve",
   "look_cn": "按速度匹配的方向性硬切：前一个主体加速冲出，在速度最高处切换",
   "uses": [],
@@ -16755,7 +16818,10 @@
   "media": {
    "video": "media/hfpart-cut-the-curve.mp4",
    "poster": "media/hfpart-cut-the-curve.jpg"
-  }
+  },
+  "aka": [
+   "切曲线硬切"
+  ]
  },
  {
   "id": "hfpart-dart-cursor",
@@ -16868,7 +16934,7 @@
  },
  {
   "id": "hfpart-directional-wipe",
-  "name_cn": "方向擦除转场",
+  "name_cn": "滑动覆盖转场（可选方向）",
   "name_en": "Directional Wipe",
   "look_cn": "一块面板从某一方向推过去盖住另一块。",
   "uses": [],
@@ -16899,7 +16965,10 @@
   "media": {
    "video": "media/hfpart-directional-wipe.mp4",
    "poster": "media/hfpart-directional-wipe.jpg"
-  }
+  },
+  "aka": [
+   "方向擦除转场"
+  ]
  },
  {
   "id": "hfpart-drift-hold",
@@ -16973,7 +17042,7 @@
  },
  {
   "id": "hfpart-echo-smear",
-  "name_cn": "回声拖影",
+  "name_cn": "残影（沿轨迹拖尾）",
   "name_en": "Echo Smear",
   "look_cn": "按元素真实运动轨迹生成时间错位的拖影，像 AE 里的拖尾。",
   "uses": [],
@@ -17004,11 +17073,14 @@
   "media": {
    "video": "media/hfpart-echo-smear.mp4",
    "poster": "media/hfpart-echo-smear.jpg"
-  }
+  },
+  "aka": [
+   "回声拖影"
+  ]
  },
  {
   "id": "hfpart-echo-trail",
-  "name_cn": "残影拖尾",
+  "name_cn": "残影（几个渐淡副本）",
   "name_en": "Echo Trail",
   "look_cn": "运动元素带多个依次变淡的残影。",
   "uses": [],
@@ -17039,7 +17111,10 @@
   "media": {
    "video": "media/hfpart-echo-trail.mp4",
    "poster": "media/hfpart-echo-trail.jpg"
-  }
+  },
+  "aka": [
+   "残影拖尾"
+  ]
  },
  {
   "id": "hfpart-extended-keyframe",
@@ -17115,7 +17190,7 @@
  },
  {
   "id": "hfpart-fade-through",
-  "name_cn": "穿透淡入淡出",
+  "name_cn": "过白淡出淡入",
   "name_en": "Fade Through",
   "look_cn": "一层淡出，经过一层洗白，再露出下一层。",
   "uses": [],
@@ -17146,7 +17221,10 @@
   "media": {
    "video": "media/hfpart-fade-through.mp4",
    "poster": "media/hfpart-fade-through.jpg"
-  }
+  },
+  "aka": [
+   "穿透淡入淡出"
+  ]
  },
  {
   "id": "hfpart-filmed-screen",
@@ -17332,7 +17410,7 @@
  },
  {
   "id": "hfpart-gloss-sweep",
-  "name_cn": "光泽扫过",
+  "name_cn": "卡片扫光",
   "name_en": "Gloss Sweep",
   "look_cn": "卡片克制地砸下，一道斜向高光扫过，随后完全静止。",
   "uses": [],
@@ -17363,7 +17441,10 @@
   "media": {
    "video": "media/hfpart-gloss-sweep.mp4",
    "poster": "media/hfpart-gloss-sweep.jpg"
-  }
+  },
+  "aka": [
+   "光泽扫过"
+  ]
  },
  {
   "id": "hfpart-grade-split-reveal",
@@ -17509,7 +17590,7 @@
  },
  {
   "id": "hfpart-grid-pixelate-wipe",
-  "name_cn": "方格像素擦除",
+  "name_cn": "方格像素划像",
   "name_en": "Grid Pixelate Wipe",
   "look_cn": "画面分成方格，按错开时间逐格消失，切到下一场景。",
   "uses": [],
@@ -17540,11 +17621,14 @@
   "media": {
    "video": "media/hfpart-grid-pixelate-wipe.mp4",
    "poster": "media/hfpart-grid-pixelate-wipe.jpg"
-  }
+  },
+  "aka": [
+   "方格像素擦除"
+  ]
  },
  {
   "id": "hfpart-halftone-dissolve",
-  "name_cn": "半调网点溶解",
+  "name_cn": "半调网点叠化",
   "name_en": "Halftone Dissolve",
   "look_cn": "画面A通过逐渐变大的网点场溶解成画面B，强调色墨点从小到大冒出。",
   "uses": [],
@@ -17575,7 +17659,10 @@
   "media": {
    "video": "media/hfpart-halftone-dissolve.mp4",
    "poster": "media/hfpart-halftone-dissolve.jpg"
-  }
+  },
+  "aka": [
+   "半调网点溶解"
+  ]
  },
  {
   "id": "hfpart-headline-slam",
@@ -17980,7 +18067,7 @@
  },
  {
   "id": "hfpart-iris-reveal",
-  "name_cn": "圆形光圈揭示",
+  "name_cn": "圈入圈出（从指定位置打开）",
   "name_en": "Iris Reveal",
   "look_cn": "圆形裁切从指定位置打开，露出B状态盖过A。",
   "uses": [],
@@ -18011,7 +18098,10 @@
   "media": {
    "video": "media/hfpart-iris-reveal.mp4",
    "poster": "media/hfpart-iris-reveal.jpg"
-  }
+  },
+  "aka": [
+   "圆形光圈揭示"
+  ]
  },
  {
   "id": "hfpart-keyframe-scrub-stack",
@@ -18124,7 +18214,7 @@
  },
  {
   "id": "hfpart-light-sweep-pass",
-  "name_cn": "扫光掠过",
+  "name_cn": "画面扫光",
   "name_en": "Light Sweep Pass",
   "look_cn": "行进的主光重新给场景打光：柔和斜向渐变光带掠过画面一次",
   "uses": [
@@ -18157,7 +18247,10 @@
   "media": {
    "video": "media/hfpart-light-sweep-pass.mp4",
    "poster": "media/hfpart-light-sweep-pass.jpg"
-  }
+  },
+  "aka": [
+   "扫光掠过"
+  ]
  },
  {
   "id": "hfpart-line-by-line-slide",
@@ -18488,7 +18581,7 @@
  },
  {
   "id": "hfpart-match-cut",
-  "name_cn": "匹配剪辑",
+  "name_cn": "匹配剪辑（圆对圆）",
   "name_en": "Match Cut",
   "look_cn": "暗色卡片里一个紫色圆形加速、一帧硬切到新场景、对上同一个圆，最后变成打勾的「Complete」图标。",
   "uses": [],
@@ -18519,7 +18612,10 @@
   "media": {
    "video": "media/hfpart-match-cut.mp4",
    "poster": "media/hfpart-match-cut.jpg"
-  }
+  },
+  "aka": [
+   "匹配剪辑"
+  ]
  },
  {
   "id": "hfpart-matrix-decode",
@@ -18595,7 +18691,7 @@
  },
  {
   "id": "hfpart-mesh-gradient-bg",
-  "name_cn": "网格渐变背景",
+  "name_cn": "网格渐变背景（多层径向）",
   "name_en": "Mesh Gradient Background",
   "look_cn": "用多层动态径向渐变做的网格渐变背景。",
   "uses": [],
@@ -18626,7 +18722,10 @@
   "media": {
    "video": "media/hfpart-mesh-gradient-bg.mp4",
    "poster": "media/hfpart-mesh-gradient-bg.jpg"
-  }
+  },
+  "aka": [
+   "网格渐变背景"
+  ]
  },
  {
   "id": "hfpart-micro-transitions",
@@ -18774,7 +18873,7 @@
  },
  {
   "id": "hfpart-morph-swap",
-  "name_cn": "形变替换",
+  "name_cn": "变形转场（一个变另一个）",
   "name_en": "Morph Swap",
   "look_cn": "两个叠在同一中心的元素：A保持，然后压缩或变形为B",
   "uses": [
@@ -18807,7 +18906,10 @@
   "media": {
    "video": "media/hfpart-morph-swap.mp4",
    "poster": "media/hfpart-morph-swap.jpg"
-  }
+  },
+  "aka": [
+   "形变替换"
+  ]
  },
  {
   "id": "hfpart-morph-text",
@@ -19426,7 +19528,7 @@
  },
  {
   "id": "hfpart-pan-stations",
-  "name_cn": "平移展台",
+  "name_cn": "横移展台",
   "name_en": "Pan Stations",
   "look_cn": "镜头横向平移过一排带标签的功能展台，每站稳定停留再走",
   "uses": [
@@ -19459,7 +19561,10 @@
   "media": {
    "video": "media/hfpart-pan-stations.mp4",
    "poster": "media/hfpart-pan-stations.jpg"
-  }
+  },
+  "aka": [
+   "平移展台"
+  ]
  },
  {
   "id": "hfpart-panel-reveal",
@@ -20004,7 +20109,7 @@
  },
  {
   "id": "hfpart-push-in",
-  "name_cn": "缓慢推近标题",
+  "name_cn": "标题缓慢推近",
   "name_en": "Push In",
   "look_cn": "居中标题靠一次缓慢连续的镜头推近获得聚焦，再轻柔淡出。",
   "uses": [
@@ -20037,7 +20142,10 @@
   "media": {
    "video": "media/hfpart-push-in.mp4",
    "poster": "media/hfpart-push-in.jpg"
-  }
+  },
+  "aka": [
+   "缓慢推近标题"
+  ]
  },
  {
   "id": "hfpart-radial-surround",
@@ -20545,7 +20653,7 @@
  },
  {
   "id": "hfpart-shimmer-sweep",
-  "name_cn": "流光扫过",
+  "name_cn": "文字或元素扫光",
   "name_en": "Shimmer Sweep",
   "look_cn": "CSS 渐变蒙版的亮光从文字或元素上扫过。",
   "uses": [],
@@ -20576,7 +20684,10 @@
   "media": {
    "video": "media/hfpart-shimmer-sweep.mp4",
    "poster": "media/hfpart-shimmer-sweep.jpg"
-  }
+  },
+  "aka": [
+   "流光扫过"
+  ]
  },
  {
   "id": "hfpart-shutter-slam",
@@ -21810,7 +21921,7 @@
  },
  {
   "id": "hfpart-text-shimmer",
-  "name_cn": "文字闪光",
+  "name_cn": "文字扫光（镜面渐变）",
   "name_en": "Text Shimmer",
   "look_cn": "静态标题被一道干净的镜面渐变扫过字形，然后恢复本色",
   "uses": [],
@@ -21841,7 +21952,10 @@
   "media": {
    "video": "media/hfpart-text-shimmer.mp4",
    "poster": "media/hfpart-text-shimmer.jpg"
-  }
+  },
+  "aka": [
+   "文字闪光"
+  ]
  },
  {
   "id": "hfpart-text-stagger",
@@ -22468,7 +22582,7 @@
  },
  {
   "id": "hfpart-typewriter",
-  "name_cn": "打字机",
+  "name_cn": "打字机（带光标）",
   "name_en": "Typewriter",
   "look_cn": "逐字符显示文字，带确定性闪烁光标",
   "uses": [],
@@ -22499,7 +22613,10 @@
   "media": {
    "video": "media/hfpart-typewriter.mp4",
    "poster": "media/hfpart-typewriter.jpg"
-  }
+  },
+  "aka": [
+   "打字机"
+  ]
  },
  {
   "id": "hfpart-typing-indicator",
@@ -22540,7 +22657,7 @@
  },
  {
   "id": "hfpart-ui-focus-zoom",
-  "name_cn": "界面聚焦放大",
+  "name_cn": "界面放大（停在一处）",
   "name_en": "UI Focus Zoom",
   "look_cn": "整个App界面落定后，镜头在提示点放大平移到指定区域并停住。",
   "uses": [
@@ -22573,7 +22690,10 @@
   "media": {
    "video": "media/hfpart-ui-focus-zoom.mp4",
    "poster": "media/hfpart-ui-focus-zoom.jpg"
-  }
+  },
+  "aka": [
+   "界面聚焦放大"
+  ]
  },
  {
   "id": "hfpart-variable-axis-type",
@@ -22797,7 +22917,7 @@
  },
  {
   "id": "hfpart-whip-pan-cut",
-  "name_cn": "快速摇镜切换",
+  "name_cn": "甩镜转场（整屏横移模糊）",
   "name_en": "Whip Pan Cut",
   "look_cn": "整屏摇镜：场景A带方向性运动模糊横向甩出，场景B同向进入",
   "uses": [],
@@ -22828,7 +22948,10 @@
   "media": {
    "video": "media/hfpart-whip-pan-cut.mp4",
    "poster": "media/hfpart-whip-pan-cut.jpg"
-  }
+  },
+  "aka": [
+   "快速摇镜切换"
+  ]
  },
  {
   "id": "hfpart-whiteboard-ink",
@@ -22943,7 +23066,7 @@
  },
  {
   "id": "hfpart-yt-camera-move",
-  "name_cn": "镜头突推",
+  "name_cn": "画面突然推近（带 3D 倾斜）",
   "name_en": "Camera Punch-In",
   "look_cn": "对任意容器做动态推近、滑动和 3D 倾斜摇动，带边缘虚化。",
   "uses": [],
@@ -22974,7 +23097,10 @@
   "media": {
    "video": "media/hfpart-yt-camera-move.mp4",
    "poster": "media/hfpart-yt-camera-move.jpg"
-  }
+  },
+  "aka": [
+   "镜头突推"
+  ]
  },
  {
   "id": "hfpart-yt-circle-pointer",
@@ -23083,7 +23209,7 @@
  },
  {
   "id": "hfpart-zoom-through-transition",
-  "name_cn": "穿越卡片转场",
+  "name_cn": "穿越转场（穿过卡片）",
   "name_en": "Zoom Through Transition",
   "look_cn": "镜头穿过一张焦点卡片，进入下一个场景。",
   "uses": [],
@@ -23114,7 +23240,10 @@
   "media": {
    "video": "media/hfpart-zoom-through-transition.mp4",
    "poster": "media/hfpart-zoom-through-transition.jpg"
-  }
+  },
+  "aka": [
+   "穿越卡片转场"
+  ]
  },
  {
   "id": "koubo-finance-explainer",
