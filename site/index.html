@@ -155,6 +155,7 @@ function render(){
   nav();
 }
 async function openCard(id){
+  id = (window.REDIRECT||{})[id] || id;
   const s = C.find(x => x.id===id); if(!s) return;
   const m = s.media || {};
   let pv = m.video ? `<video src="${m.video}" autoplay muted loop playsinline controls></video>` : m.poster ? `<img src="${m.poster}">` : "";
@@ -167,6 +168,8 @@ async function openCard(id){
     <div class="tags" style="margin-top:8px"><span class="tag kd">${esc(s.kind)}${s.sub?" · "+esc(s.sub):""}</span>${(s.uses||[]).map(u=>`<span class="tag">${u}</span>`).join("")}</div>
     ${s.ad_count!=null?`<h4>广告里多常见</h4><p>公司运镜库 78 个真实广告片段里出现 ${s.ad_count} 次${(s.mood||[]).length?" · 情绪："+esc(s.mood.join("、")):""}</p>`:""}
     ${row("自家用过没有", s.used)}${row("长什么样", s.look_cn)}${(s.aka||[]).length?row("也叫", s.aka.join("、")):""}${(s.variants||[]).length>1?`<h4>同系列变体（文件夹名）</h4><p>${esc(s.variants.join("、"))}</p>`:""}${row("做广告 / 数字人片怎么用", s.ad_tip_cn)}${s.can_avatar?row("怎么放数字人", s.avatar_how_cn||"可以"):""}
+    ${(s.merged||[]).map(v=>`<h4>另一种做法：${esc(v.name_cn)}（旧卡号 ${esc(v.id)}，效果一样所以并进来）</h4>${(v.media||{}).video?`<video src="${v.media.video}" poster="${v.media.poster||""}" muted loop playsinline controls preload="none" style="max-width:360px;width:100%"></video>`:""}<p>${esc(v.why)}</p>${window.ATLAS_PUBLIC?"":`<p><code>sources/${esc(v.doc||"")}</code></p>`}<p><a href="${esc(v.upstream_url)}" target="_blank" rel="noopener">在 GitHub 上看这一份 ↗</a></p>`).join("")}
+    ${(s.near||[]).length?`<h4>相近的卡（像，但不是同一个）</h4><p>${s.near.map(x=>{const i=x.indexOf(" ");return `<a href="#${esc(x.slice(0,i))}">${esc(x.slice(i+1))}</a>`}).join("、")}</p>`:""}
     ${s.prompt_en?`<h4>${s.source==="adcam"?"提示词套用句（[subject] 换成画面主体）":"提示词原文"}</h4><pre class="raw">${esc(s.prompt_en)}</pre>`:""}
     ${window.ATLAS_PUBLIC?"":`<h4>文件</h4><p><code>sources/${esc(s.doc||"")}</code></p>${(s.files||[]).filter(x=>x!==s.doc).map(x=>`<p><code>sources/${esc(x)}</code></p>`).join("")}`}
     <p><a href="${esc(s.upstream_url)}" target="_blank" rel="noopener">${/github\.com/.test(s.upstream_url)?"在 GitHub 上看原作 ↗":"在原站看（公司内部站）↗"}</a></p>

@@ -1,0 +1,69 @@
+{
+ "_说明": "「合」：真正重复的，同一个效果出现两次、名字不同（尺度见运镜库 data/SCHEMA.md 末尾，用户 2026-12-10 定；拿不准就不并）。键是留下的主卡，merge 里的卡号并进去：名字进主卡的「也叫」，代码文件、预览、出处留在主卡的 merged 里当另一种做法，旧卡号用 get_style / 网页 #卡号 都会转到主卡。想拆回来把卡号从 merge 里删掉再 build。「相近」：看过示意片、像但不是同一个（或拿不准）的，不合，只在卡上互相指路。2026-12-31 建。",
+ "合": {
+  "hfpart-before-after-wipe": {
+   "merge": [
+    "hfpart-comparison-split"
+   ],
+   "why": "都是一条带圆把手的竖线从左扫过去、左边露出「之后」、停住给人比；主卡的代码注释写着就是从它搬过来的。主卡能放自己的两张图或视频；要横着的分隔线、或自带的示意画面就用这一份（orientation 可改）"
+  },
+  "hf-code-snippet-dark": {
+   "merge": [
+    "hf-code-snippet-dark-modern"
+   ],
+   "why": "同一份代码，只有主题名和配色数值不同（VS Code 的 Dark 2026 和 Dark Modern 两套深色主题）"
+  }
+ },
+ "相近": [
+  [
+   "hf-whip-pan",
+   "hfpart-whip-pan-cut"
+  ],
+  [
+   "hf-sdf-iris",
+   "hfpart-iris-reveal"
+  ],
+  [
+   "hf-mesh-gradient",
+   "hfpart-mesh-gradient-bg"
+  ],
+  [
+   "hfpart-cta-close",
+   "hfpart-cta-lockup"
+  ],
+  [
+   "opuscar-ink-wash",
+   "huashu-ink"
+  ],
+  [
+   "opuscar-bauhaus-shapes",
+   "huashu-bauhaus",
+   "mg-09-bauhaus"
+  ],
+  [
+   "mg-20-pixel",
+   "huashu-8bit",
+   "opuscar-pixel-rpg"
+  ],
+  [
+   "opuscar-rubber-hose",
+   "huashu-rubberhose"
+  ],
+  [
+   "hfpart-testimonial-card",
+   "hfpart-testimonial-proof-card"
+  ],
+  [
+   "hfpart-notification-pileup",
+   "hfpart-notification-stack"
+  ],
+  [
+   "hf-hw-title",
+   "hf-hw-write-title"
+  ],
+  [
+   "hfpart-blur-in",
+   "hfpart-soft-blur-in"
+  ]
+ ]
+}

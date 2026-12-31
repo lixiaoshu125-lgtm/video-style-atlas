@@ -240,7 +240,11 @@
   "media": {
    "video": "media/opuscar-bauhaus-shapes.mp4",
    "poster": "media/opuscar-bauhaus-shapes.jpg"
-  }
+  },
+  "near": [
+   "huashu-bauhaus 包豪斯几何（带人偶）",
+   "mg-09-bauhaus 包豪斯几何构成"
+  ]
  },
  {
   "id": "opuscar-blueprint",
@@ -1527,7 +1531,10 @@
   "media": {
    "video": "media/opuscar-ink-wash.mp4",
    "poster": "media/opuscar-ink-wash.jpg"
-  }
+  },
+  "near": [
+   "huashu-ink 水墨写意"
+  ]
  },
  {
   "id": "opuscar-instruction-manual",
@@ -2651,7 +2658,11 @@
   "media": {
    "video": "media/opuscar-pixel-rpg.mp4",
    "poster": "media/opuscar-pixel-rpg.jpg"
-  }
+  },
+  "near": [
+   "mg-20-pixel 像素风",
+   "huashu-8bit 8 位像素"
+  ]
  },
  {
   "id": "opuscar-pop-art",
@@ -2857,7 +2868,10 @@
   "media": {
    "video": "media/opuscar-rubber-hose.mp4",
    "poster": "media/opuscar-rubber-hose.jpg"
-  }
+  },
+  "near": [
+   "huashu-rubberhose 橡皮管老卡通"
+  ]
  },
  {
   "id": "opuscar-satellite-briefing",
@@ -4330,7 +4344,11 @@
   "media": {
    "video": "media/mg-09-bauhaus.mp4",
    "poster": "media/mg-09-bauhaus.jpg"
-  }
+  },
+  "near": [
+   "opuscar-bauhaus-shapes 包豪斯几何",
+   "huashu-bauhaus 包豪斯几何（带人偶）"
+  ]
  },
  {
   "id": "mg-10-synthwave",
@@ -4518,7 +4536,11 @@
   "media": {
    "video": "media/mg-20-pixel.mp4",
    "poster": "media/mg-20-pixel.jpg"
-  }
+  },
+  "near": [
+   "huashu-8bit 8 位像素",
+   "opuscar-pixel-rpg 16-bit 像素RPG"
+  ]
  },
  {
   "id": "mg-22-hud",
@@ -4630,7 +4652,11 @@
   "media": {
    "video": "media/huashu-8bit.mp4",
    "poster": "media/huashu-8bit.jpg"
-  }
+  },
+  "near": [
+   "mg-20-pixel 像素风",
+   "opuscar-pixel-rpg 16-bit 像素RPG"
+  ]
  },
  {
   "id": "huashu-bauhaus",
@@ -4669,6 +4695,10 @@
   },
   "aka": [
    "包豪斯几何"
+  ],
+  "near": [
+   "opuscar-bauhaus-shapes 包豪斯几何",
+   "mg-09-bauhaus 包豪斯几何构成"
   ]
  },
  {
@@ -5211,7 +5241,10 @@
   "how_to_make": "代码做片：按 huashu-art-motion 的 SKILL.md 流程（一帧先行 → 渲染器 → 让画活起来），风格细节读对应配方卡；口播整片看 references/12、13。可以直接把仓库当技能装进 ~/.claude/skills 用。",
   "media": {
    "poster": "media/huashu-ink.jpg"
-  }
+  },
+  "near": [
+   "opuscar-ink-wash 中国水墨"
+  ]
  },
  {
   "id": "huashu-keynote-ui",
@@ -5900,7 +5933,10 @@
   "how_to_make": "代码做片：按 huashu-art-motion 的 SKILL.md 流程（一帧先行 → 渲染器 → 让画活起来），风格细节读对应配方卡；口播整片看 references/12、13。可以直接把仓库当技能装进 ~/.claude/skills 用。",
   "media": {
    "poster": "media/huashu-rubberhose.jpg"
-  }
+  },
+  "near": [
+   "opuscar-rubber-hose 1930s 橡皮管卡通"
+  ]
  },
  {
   "id": "huashu-seurat",
@@ -9018,41 +9054,36 @@
   "media": {
    "video": "media/hf-code-snippet-dark.mp4",
    "poster": "media/hf-code-snippet-dark.jpg"
-  }
- },
- {
-  "id": "hf-code-snippet-dark-modern",
-  "name_cn": "VS Code代码打字",
-  "name_en": "Code Snippet - Dark Modern",
-  "look_cn": "VS Code暗色主题编辑器，带完整界面，逐字符打出代码",
-  "uses": [],
-  "method": "代码渲染",
-  "pace": "中",
-  "can_avatar": false,
-  "avatar_how_cn": "",
-  "ad_tip_cn": "讲开发工具、API的片子，演示几行代码就能用上",
-  "doc": "hyperframes/registry/blocks/code-snippet-dark-modern/code-snippet-dark-modern.html",
-  "files": [
-   "hyperframes/registry/blocks/code-snippet-dark-modern/registry-item.json"
-  ],
-  "preview": {
-   "type": "none"
   },
-  "preview_url": "https://static.heygen.ai/hyperframes-oss/docs/images/catalog/blocks/code-snippet-dark-modern.mp4",
-  "upstream_url": "https://github.com/heygen-com/hyperframes/tree/main/registry/blocks/code-snippet-dark-modern",
-  "source": "hfreg",
-  "kind": "动效零件",
-  "sub": "界面元素",
-  "source_name": "HyperFrames 官方模板库",
-  "license": "Apache-2.0（个别着色器块另带 MIT，见各自 registry-item.json）",
-  "credit": "HyperFrames by HeyGen, https://github.com/heygen-com/hyperframes",
-  "used_tag": "没试过",
-  "used": "开源的，自家没试过",
-  "how_to_make": "代码做片：HyperFrames 官方模板（HTML + GSAP，逐帧渲成 MP4）。画面块是一整段场景，动效零件是叠在画面上的小效果（字幕样式、光标、转场、高亮、人名条），可以混进任何风格。照 doc 指向的 HTML 改文案、颜色、素材；正式渲染用 HyperFrames（`npx hyperframes render`，要先装），或本仓库 tools/render_html_previews.py 的逐帧截图做法。变体见 variants。",
-  "media": {
-   "video": "media/hf-code-snippet-dark-modern.mp4",
-   "poster": "media/hf-code-snippet-dark-modern.jpg"
-  }
+  "merged": [
+   {
+    "why": "同一份代码，只有主题名和配色数值不同（VS Code 的 Dark 2026 和 Dark Modern 两套深色主题）",
+    "id": "hf-code-snippet-dark-modern",
+    "name_cn": "VS Code代码打字",
+    "name_en": "Code Snippet - Dark Modern",
+    "look_cn": "VS Code暗色主题编辑器，带完整界面，逐字符打出代码",
+    "ad_tip_cn": "讲开发工具、API的片子，演示几行代码就能用上",
+    "doc": "hyperframes/registry/blocks/code-snippet-dark-modern/code-snippet-dark-modern.html",
+    "files": [
+     "hyperframes/registry/blocks/code-snippet-dark-modern/registry-item.json"
+    ],
+    "preview_url": "https://static.heygen.ai/hyperframes-oss/docs/images/catalog/blocks/code-snippet-dark-modern.mp4",
+    "upstream_url": "https://github.com/heygen-com/hyperframes/tree/main/registry/blocks/code-snippet-dark-modern",
+    "source": "hfreg",
+    "source_name": "HyperFrames 官方模板库",
+    "license": "Apache-2.0（个别着色器块另带 MIT，见各自 registry-item.json）",
+    "credit": "HyperFrames by HeyGen, https://github.com/heygen-com/hyperframes",
+    "used": "开源的，自家没试过",
+    "media": {
+     "video": "media/hf-code-snippet-dark-modern.mp4",
+     "poster": "media/hf-code-snippet-dark-modern.jpg"
+    }
+   }
+  ],
+  "aka": [
+   "VS Code代码打字",
+   "Code Snippet - Dark Modern"
+  ]
  },
  {
   "id": "hf-code-typing",
@@ -10466,7 +10497,10 @@
   "media": {
    "video": "media/hf-hw-title.mp4",
    "poster": "media/hf-hw-title.jpg"
-  }
+  },
+  "near": [
+   "hf-hw-write-title 手写书写标题"
+  ]
  },
  {
   "id": "hf-hw-write-title",
@@ -10502,7 +10536,10 @@
   "media": {
    "video": "media/hf-hw-write-title.mp4",
    "poster": "media/hf-hw-write-title.jpg"
-  }
+  },
+  "near": [
+   "hf-hw-title 手写标题"
+  ]
  },
  {
   "id": "hf-instagram-follow",
@@ -11448,7 +11485,10 @@
   "media": {
    "video": "media/hf-mesh-gradient.mp4",
    "poster": "media/hf-mesh-gradient.jpg"
-  }
+  },
+  "near": [
+   "hfpart-mesh-gradient-bg 网格渐变背景（多层径向）"
+  ]
  },
  {
   "id": "hf-message-thread-reveal",
@@ -12405,6 +12445,9 @@
   },
   "aka": [
    "圆形光圈转场"
+  ],
+  "near": [
+   "hfpart-iris-reveal 圈入圈出（从指定位置打开）"
   ]
  },
  {
@@ -14219,6 +14262,9 @@
   },
   "aka": [
    "快速摇镜转场"
+  ],
+  "near": [
+   "hfpart-whip-pan-cut 甩镜转场（整屏横移模糊）"
   ]
  },
  {
@@ -15033,8 +15079,36 @@
    "video": "media/hfpart-before-after-wipe.mp4",
    "poster": "media/hfpart-before-after-wipe.jpg"
   },
+  "merged": [
+   {
+    "why": "都是一条带圆把手的竖线从左扫过去、左边露出「之后」、停住给人比；主卡的代码注释写着就是从它搬过来的。主卡能放自己的两张图或视频；要横着的分隔线、或自带的示意画面就用这一份（orientation 可改）",
+    "id": "hfpart-comparison-split",
+    "name_cn": "前后对比划像（鲜艳盖暗淡）",
+    "name_en": "Comparison Split",
+    "look_cn": "两整屏分别是前和后状态，分隔线把鲜艳的后层擦过暗淡的前层",
+    "ad_tip_cn": "做前后效果对比：使用前后、改造前后，一眼看出差别",
+    "doc": "hyperframes/registry/components/comparison-split/comparison-split.html",
+    "files": [
+     "hyperframes/registry/components/comparison-split/registry-item.json"
+    ],
+    "preview_url": "https://static.heygen.ai/hyperframes-oss/docs/images/catalog/components/comparison-split.mp4",
+    "upstream_url": "https://github.com/heygen-com/hyperframes/tree/main/registry/components/comparison-split",
+    "source": "hfreg",
+    "source_name": "HyperFrames 官方模板库",
+    "license": "Apache-2.0（个别着色器块另带 MIT，见各自 registry-item.json）",
+    "credit": "HyperFrames by HeyGen, https://github.com/heygen-com/hyperframes",
+    "used": "开源的，自家没试过",
+    "media": {
+     "video": "media/hfpart-comparison-split.mp4",
+     "poster": "media/hfpart-comparison-split.jpg"
+    }
+   }
+  ],
   "aka": [
-   "前后对比擦除"
+   "前后对比擦除",
+   "前后对比划像（鲜艳盖暗淡）",
+   "Comparison Split",
+   "前后对比分屏"
   ]
  },
  {
@@ -15070,7 +15144,10 @@
   "media": {
    "video": "media/hfpart-blur-in.mp4",
    "poster": "media/hfpart-blur-in.jpg"
-  }
+  },
+  "near": [
+   "hfpart-soft-blur-in 柔和模糊浮现"
+  ]
  },
  {
   "id": "hfpart-blur-out-up",
@@ -16226,46 +16303,6 @@
   }
  },
  {
-  "id": "hfpart-comparison-split",
-  "name_cn": "前后对比划像（鲜艳盖暗淡）",
-  "name_en": "Comparison Split",
-  "look_cn": "两整屏分别是前和后状态，分隔线把鲜艳的后层擦过暗淡的前层",
-  "uses": [
-   "产品宣传片"
-  ],
-  "method": "代码渲染",
-  "pace": "中",
-  "can_avatar": false,
-  "avatar_how_cn": "",
-  "ad_tip_cn": "做前后效果对比：使用前后、改造前后，一眼看出差别",
-  "doc": "hyperframes/registry/components/comparison-split/comparison-split.html",
-  "files": [
-   "hyperframes/registry/components/comparison-split/registry-item.json"
-  ],
-  "preview": {
-   "type": "none"
-  },
-  "preview_url": "https://static.heygen.ai/hyperframes-oss/docs/images/catalog/components/comparison-split.mp4",
-  "upstream_url": "https://github.com/heygen-com/hyperframes/tree/main/registry/components/comparison-split",
-  "part": true,
-  "source": "hfreg",
-  "kind": "动效零件",
-  "sub": "转场",
-  "source_name": "HyperFrames 官方模板库",
-  "license": "Apache-2.0（个别着色器块另带 MIT，见各自 registry-item.json）",
-  "credit": "HyperFrames by HeyGen, https://github.com/heygen-com/hyperframes",
-  "used_tag": "没试过",
-  "used": "开源的，自家没试过",
-  "how_to_make": "代码做片：HyperFrames 官方模板（HTML + GSAP，逐帧渲成 MP4）。画面块是一整段场景，动效零件是叠在画面上的小效果（字幕样式、光标、转场、高亮、人名条），可以混进任何风格。照 doc 指向的 HTML 改文案、颜色、素材；正式渲染用 HyperFrames（`npx hyperframes render`，要先装），或本仓库 tools/render_html_previews.py 的逐帧截图做法。变体见 variants。",
-  "media": {
-   "video": "media/hfpart-comparison-split.mp4",
-   "poster": "media/hfpart-comparison-split.jpg"
-  },
-  "aka": [
-   "前后对比分屏"
-  ]
- },
- {
   "id": "hfpart-confetti",
   "name_cn": "彩带庆祝",
   "name_en": "Confetti",
@@ -16449,6 +16486,9 @@
   },
   "aka": [
    "行动号召收尾"
+  ],
+  "near": [
+   "hfpart-cta-lockup 行动号召收尾（按钮加小字）"
   ]
  },
  {
@@ -16489,6 +16529,9 @@
   },
   "aka": [
    "行动号召收尾"
+  ],
+  "near": [
+   "hfpart-cta-close 行动号召收尾（逐词落下）"
   ]
  },
  {
@@ -18101,6 +18144,9 @@
   },
   "aka": [
    "圆形光圈揭示"
+  ],
+  "near": [
+   "hf-sdf-iris 圈入圈出（着色器）"
   ]
  },
  {
@@ -18725,6 +18771,9 @@
   },
   "aka": [
    "网格渐变背景"
+  ],
+  "near": [
+   "hf-mesh-gradient 网格渐变背景"
   ]
  },
  {
@@ -19164,7 +19213,10 @@
   "media": {
    "video": "media/hfpart-notification-pileup.mp4",
    "poster": "media/hfpart-notification-pileup.jpg"
-  }
+  },
+  "near": [
+   "hfpart-notification-stack 通知卡堆叠"
+  ]
  },
  {
   "id": "hfpart-notification-stack",
@@ -19199,7 +19251,10 @@
   "media": {
    "video": "media/hfpart-notification-stack.mp4",
    "poster": "media/hfpart-notification-stack.jpg"
-  }
+  },
+  "near": [
+   "hfpart-notification-pileup 通知堆叠"
+  ]
  },
  {
   "id": "hfpart-number-pop-in",
@@ -20977,7 +21032,10 @@
   "media": {
    "video": "media/hfpart-soft-blur-in.mp4",
    "poster": "media/hfpart-soft-blur-in.jpg"
-  }
+  },
+  "near": [
+   "hfpart-blur-in 模糊浮现文字"
+  ]
  },
  {
   "id": "hfpart-split-tilt-cards",
@@ -21845,7 +21903,10 @@
   "media": {
    "video": "media/hfpart-testimonial-card.mp4",
    "poster": "media/hfpart-testimonial-card.jpg"
-  }
+  },
+  "near": [
+   "hfpart-testimonial-proof-card 客户评价卡"
+  ]
  },
  {
   "id": "hfpart-testimonial-proof-card",
@@ -21882,7 +21943,10 @@
   "media": {
    "video": "media/hfpart-testimonial-proof-card.mp4",
    "poster": "media/hfpart-testimonial-proof-card.jpg"
-  }
+  },
+  "near": [
+   "hfpart-testimonial-card 用户评价卡"
+  ]
  },
  {
   "id": "hfpart-text-match-cut",
@@ -22951,6 +23015,9 @@
   },
   "aka": [
    "快速摇镜切换"
+  ],
+  "near": [
+   "hf-whip-pan 甩镜转场（着色器）"
   ]
  },
  {

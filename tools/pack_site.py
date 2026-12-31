@@ -37,14 +37,15 @@ def main():
 
     # 目录：去掉 NEVER 的预览
     js = (SITE / "catalog.js").read_text(encoding="utf-8")
-    lite = json.loads(js[js.index("=") + 1:].strip().rstrip(";"))
+    lite, end = json.JSONDecoder().raw_decode(js, js.index("[", js.index("=")))
+    rest = js[end:].lstrip(";\n")  # window.REDIRECT：旧卡号转主卡
     used = set()
     for s in lite:
         if s["id"] in NEVER:
             s["media"] = {}
-        for v in (s.get("media") or {}).values():
+        for v in [*(s.get("media") or {}).values(), *(x for m in s.get("merged") or [] for x in (m.get("media") or {}).values())]:
             used.add(v)
-    (OUT / "catalog.js").write_text("window.CATALOG = " + json.dumps(lite, ensure_ascii=False) + ";\n", encoding="utf-8")
+    (OUT / "catalog.js").write_text("window.CATALOG = " + json.dumps(lite, ensure_ascii=False) + ";\n" + rest, encoding="utf-8")
 
     missing = 0
     for rel in sorted(used):

@@ -134,13 +134,19 @@ def search_styles(query="", use="", method="", can_avatar=None, source="", kind=
 
 def get_style(id, include_doc=True):
     s = next((x for x in catalog() if x["id"] == id), None)
+    old = None
+    if not s:  # 被并进主卡的旧卡号
+        s = next((x for x in catalog() if any(v["id"] == id for v in x.get("merged") or [])), None)
+        old = s and f"{id} 已并进 {s['id']}，它那份代码在 merged 里"
     if not s:
         p = ROOT / "归运镜库.json"
         if p.exists() and id in json.loads(p.read_text(encoding="utf-8")):
             return {"这张在运镜库": id, "怎么取": f"camera-move-library 的 get_move('{id}')"}
         cands = [x["id"] for x in catalog() if id.lower() in x["id"].lower() or id in (x.get("name_cn") or "")]
         return {"错误": f"没有卡号 {id}", "可能是": cands[:10]}
-    out = {k: v for k, v in s.items() if k != "media"}
+    out = {**({"旧卡号": old} if old else {}), **{k: v for k, v in s.items() if k != "media"}}
+    if s.get("merged"):
+        out["merged"] = [{**{k: x for k, x in v.items() if k != "media"}, "本地文件": [str(SRC / f) for f in [v.get("doc"), *(v.get("files") or [])] if f]} for v in s["merged"]]
     out["看预览"] = f"{ONLINE}#{s['id']}"
     out["本地文件"] = {"文档": str(SRC / s["doc"]) if s.get("doc") else None,
                      "关键文件": [str(SRC / f) for f in s.get("files") or []]}

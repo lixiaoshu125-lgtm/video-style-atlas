@@ -227,16 +227,38 @@ def main():
             styles.append(s)
     order = {k: i for i, k in enumerate(src_info)}
     styles.sort(key=lambda s: (order.get(s["source"], 99), s["id"]))
+    # 合并重复的卡、给相近的卡互相指路（tools/merge.json，2026-12-31）
+    mf = json.loads((ROOT / "tools" / "merge.json").read_text(encoding="utf-8"))
+    by, redirect = {s["id"]: s for s in styles}, {}
+    for head, cfg in mf["合"].items():
+        c = by.get(head)
+        for m in cfg["merge"]:
+            v = by.get(m)
+            if not c or not v or m in redirect or m == head:
+                problems.append(f"merge.json: {head} 要并的 {m} 不对（主卡或旧卡不存在，或已被并）")
+                continue
+            redirect[m] = head
+            c.setdefault("merged", []).append({"why": cfg["why"], **{k: v[k] for k in ("id", "name_cn", "name_en", "look_cn", "ad_tip_cn", "avatar_how_cn",
+                                              "doc", "files", "preview_url", "upstream_url", "source", "source_name", "license", "credit", "used", "media") if v.get(k)}})
+            c["aka"] = list(dict.fromkeys((c.get("aka") or []) + [v["name_cn"], v["name_en"], *(v.get("aka") or [])]))
+            c["uses"] = list(dict.fromkeys(c["uses"] + v["uses"]))[:2]
+    styles = [s for s in styles if s["id"] not in redirect]
     problems += sou.unify("图鉴", styles)
+    for g in mf["相近"]:
+        for i in g:
+            if i not in by or i in redirect:
+                problems.append(f"merge.json: 相近里的 {i} 不存在或已被并")
+            else:
+                by[i]["near"] = (by[i].get("near") or []) + [f"{j} {by[j]['name_cn']}" for j in g if j != i and j in by]
     (ROOT / "归运镜库.json").write_text(json.dumps(moved, ensure_ascii=False, indent=1), encoding="utf-8")
     (ROOT / "catalog.json").write_text(json.dumps(styles, ensure_ascii=False, indent=1), encoding="utf-8")
     lite = [{k: s.get(k) for k in ("id", "name_cn", "name_en", "look_cn", "uses", "method", "pace", "can_avatar",
                                     "avatar_how_cn", "ad_tip_cn", "doc", "files", "upstream_url", "source",
                                     "source_name", "license", "credit", "media", "preview_url", "preview_note", "preview_badge",
-                                    "kind", "sub", "ad_count", "mood", "prompt_en", "variants", "used_tag", "used", "aka")} for s in styles]
-    (ROOT / "site" / "catalog.js").write_text("window.CATALOG = " + json.dumps(lite, ensure_ascii=False) + ";\n",
+                                    "kind", "sub", "ad_count", "mood", "prompt_en", "variants", "used_tag", "used", "aka", "merged", "near")} for s in styles]
+    (ROOT / "site" / "catalog.js").write_text("window.CATALOG = " + json.dumps(lite, ensure_ascii=False) + ";\nwindow.REDIRECT = " + json.dumps(redirect) + ";\n",
                                               encoding="utf-8")
-    print(f"{len(styles)} 种风格 → catalog.json、site/catalog.js")
+    print(f"{len(styles)} 种风格（另有 {len(redirect)} 张重复的并进了主卡）→ catalog.json、site/catalog.js")
     for p in problems[:40]:
         print("  问题：", p)
     if len(problems) > 40:

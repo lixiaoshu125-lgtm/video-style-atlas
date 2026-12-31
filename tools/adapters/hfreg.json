@@ -5971,7 +5971,8 @@
   },
   {
    "id": "hfpart-comparison-split",
-   "name_cn": "前后对比分屏",
+   "name_cn": "前后对比划像（鲜艳盖暗淡）",
+   "aka": ["前后对比分屏"],
    "name_en": "Comparison Split",
    "look_cn": "两整屏分别是前和后状态，分隔线把鲜艳的后层擦过暗淡的前层",
    "uses": [
